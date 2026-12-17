@@ -158,7 +158,7 @@ def triage_darkweb_mention(
     rationale = f"Matched selector '{mention.selector_matched}' via {mention.source} (SecureBERT sim={sim})."
     used_llm = False
 
-    if enable_llm and (_is_live_llm(ai) or getattr(ai.llm, "handler", None) is not None or getattr(ai.llm, "responses", None)):
+    if enable_llm and is_relevant and (_is_live_llm(ai) or getattr(ai.llm, "handler", None) is not None or getattr(ai.llm, "responses", None)):
         prompt_user = (
             f"Target organization: AU Small Finance Bank (selectors: {', '.join(bank_selectors[:6])})\n"
             f"Matched selector: {mention.selector_matched} ({'Phase-3 vendor' if is_vendor_selector else 'bank selector'})\n"
