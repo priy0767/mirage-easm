@@ -1,0 +1,6 @@
+# Phase 1 optional/recommended packages (pure-Python/NumPy fallbacks included for imagehash & mmh3)
+Pillow>=10.0
+dnspython>=2.4
+networkx>=3.0
+imagehash>=4.3
+mmh3>=4.1
