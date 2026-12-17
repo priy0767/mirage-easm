@@ -1,0 +1,9 @@
+# --- required for Phase 0 core ---
+pydantic>=2.5
+PyYAML>=6.0
+pytest>=8.0
+
+# --- live local AI (optional: core/local_ai.py falls back to its mock backends without these) ---
+numpy>=1.26
+onnxruntime>=1.17
+tokenizers>=0.19,<1.0   # NER needs Encoding.offsets (absent in tokenizers 1.x)

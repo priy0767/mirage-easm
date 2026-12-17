@@ -1,0 +1,29 @@
+{
+  "policy_version": "1.0.0",
+  "scopes": {
+    "au_bank_real": {
+      "mode": "passive_readonly",
+      "allowed_phases": [0, 1, 2, 3, 4],
+      "allow_active_probes": false,
+      "allow_live_ticketing": false,
+      "primary_apexes": ["au.bank.in"],
+      "legacy_apexes": ["aubank.in"],
+      "org_selectors": [
+        "AU Small Finance Bank",
+        "AU SFB",
+        "AU 0101",
+        "AU 0101 NetBanking",
+        "AU 0101 Business"
+      ],
+      "banned_bare_selectors": ["AU", "au", "AUB"],
+      "max_passive_vendor_hops": 2
+    },
+    "mock_bank_sandbox": {
+      "mode": "sandbox_operational",
+      "allowed_phases": [0, 1, 2, 3, 4, 5, 6],
+      "allow_active_probes": true,
+      "allow_live_ticketing": true,
+      "allowed_targets": ["localhost:8080", "127.0.0.1:8080", "demo.testfire.net"]
+    }
+  }
+}

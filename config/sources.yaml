@@ -1,0 +1,389 @@
+# =====================================================================
+# Mirage — Master Passive Data Sources Registry (Phase 0 §5)
+#
+# Every external API and offline ruleset is governed from this one file:
+# token-bucket rate limits, daily quota guards, cache TTLs, and offline
+# snapshot replay. Connectors must (1) call core.policy_guard.check_and_log()
+# with the `policy_action` declared here, (2) honour `rate_limit` / `daily_quota`,
+# (3) write raw responses to the replay cache and cite them via
+# core.evidence_store.add_evidence() using the declared `source_group`.
+#
+# NOTE ON NUMBERS: only the AbuseIPDB daily quota (1,000), the Hudson Rock rate
+# (50 requests / 10 s) and the abuse.ch Auth-Key requirement come from the specs.
+# Every other rate limit / quota / TTL below is a CONSERVATIVE CLIENT-SIDE DEFAULT,
+# not a vendor guarantee — tune it to your account tier.
+#
+# Phase-specific additions (BBOT, CertStream, cloud CIDR datasets from Phase1.md,
+# OSV distro feeds / Red Hat CSAF from Phase2) are intentionally not listed: the
+# Phase 0 registry does not include them. Add them here when those phases land.
+# =====================================================================
+
+version: 1
+
+# Independence families used by the Conflict-Aware Belief Engine (must match
+# core.evidence_store.SOURCE_GROUPS). `visual:phash` is derived locally from
+# archived URLScan screenshots, so it has no external source entry below.
+source_groups:
+  - ct_logs
+  - dns_records
+  - urlscan_render
+  - wayback_archive
+  - ip_asn
+  - visual:phash
+  - vuln_db
+  - offline_capture
+  - cti_feed
+  - darkweb_cti
+
+defaults:
+  user_agent: "Mirage-EASM/1.0 (passive-only; authorized AU Bank assessment)"
+  timeout_seconds: 20
+  rate_limit_algorithm: token_bucket        # capacity = burst size, refill_per_second = sustained rate
+  retry:
+    max_attempts: 4
+    backoff_base_seconds: 1.5
+    backoff_factor: 2.0
+    backoff_max_seconds: 60
+    jitter: true
+    retry_on_status: [429, 500, 502, 503, 504]
+  cache:
+    dir: data/replay_cache
+    hash_algorithm: sha256
+    store_raw_payload: true
+
+# Offline snapshot replay (Phase 0 guardrail "Offline-First Reproducibility").
+replay:
+  cache_dir: data/replay_cache
+  default_mode: live                        # live | replay
+  env_override: MIRAGE_REPLAY_MODE          # set to "replay" for judging / demos
+  on_cache_miss_in_replay: fail_closed      # replay mode NEVER falls back to a live network call
+  scans_replay_mode_column: scans.replay_mode
+
+# ---------------------------------------------------------------------
+# Sources. Fields:
+#   phases          phases that consume the source
+#   source_group    independence family (see source_groups)
+#   access_mode     passive_rest_api | passive_dns | archive_read | local_offline | clearnet_metadata
+#   policy_action   action_type to log through policy_guard (passive_query | offline_scan)
+#   requires_network false for local/offline tools
+#   auth            env var holding the key/token; required=false means anonymous access works
+#   rate_limit      token bucket; daily_quota: hard client-side cap per UTC day (null = none)
+#   cache_ttl_seconds  how long a cached response may be served in live mode
+#   replay          behavior when running offline: serve_cache | offline_native | stub
+# ---------------------------------------------------------------------
+sources:
+
+  # ---- Phase 1 : certificate transparency --------------------------------
+  certspotter:
+    name: CertSpotter
+    phases: [1]
+    source_group: ct_logs
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://api.certspotter.com/v1
+    auth: {env: CERTSPOTTER_API_KEY, required: false}
+    rate_limit: {capacity: 2, refill_per_second: 0.03}
+    daily_quota: 500
+    cache_ttl_seconds: 86400
+    replay: {behavior: serve_cache, fallback: "Serve cached CT rows from SQLite"}
+    notes: "Org-based (O=) and SAN lookups for au.bank.in / aubank.in. Rate-limited with exponential backoff."
+
+  crtsh:
+    name: crt.sh
+    phases: [1]
+    source_group: ct_logs
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://crt.sh
+    auth: {env: null, required: false}
+    rate_limit: {capacity: 1, refill_per_second: 0.1}
+    daily_quota: 200
+    cache_ttl_seconds: 86400
+    replay: {behavior: serve_cache, fallback: "Serve cached CT rows from SQLite"}
+    notes: "Best-effort mirror of the same CT data as CertSpotter: same independence group, so it never double-counts."
+
+  # ---- Phase 1 & 3 : DNS ---------------------------------------------------
+  dnspython:
+    name: dnspython recursive DNS / SPF / CNAME
+    phases: [1, 3]
+    source_group: dns_records
+    access_mode: passive_dns
+    policy_action: passive_query
+    requires_network: true
+    resolvers: ["1.1.1.1", "8.8.8.8", "9.9.9.9"]
+    record_types: [A, AAAA, CNAME, MX, NS, TXT]
+    max_hops: 3                              # SPF include / CNAME chain depth cap (Phase 3 uses 2-3)
+    auth: {env: null, required: false}
+    rate_limit: {capacity: 20, refill_per_second: 10}
+    daily_quota: null
+    cache_ttl_seconds: 3600
+    replay: {behavior: serve_cache, fallback: "Replay cached DNS snapshots"}
+    notes: "Public recursive resolvers only; no direct queries to bank nameservers."
+
+  # ---- Phase 1 & 3 : IP / ASN ---------------------------------------------
+  ripestat:
+    name: RIPEstat Data API
+    phases: [1, 3]
+    source_group: ip_asn
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://stat.ripe.net/data
+    auth: {env: null, required: false}
+    rate_limit: {capacity: 5, refill_per_second: 1}
+    daily_quota: 2000
+    cache_ttl_seconds: 604800
+    replay: {behavior: serve_cache, fallback: "Cached ASN-to-org lookup table"}
+
+  shodan_internetdb:
+    name: Shodan InternetDB
+    phases: [1, 2]
+    source_group: ip_asn
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://internetdb.shodan.io
+    endpoint: "/{ip}"
+    auth: {env: null, required: false}
+    rate_limit: {capacity: 5, refill_per_second: 1}
+    daily_quota: 1000
+    cache_ttl_seconds: 86400
+    replay: {behavior: serve_cache, fallback: "Cached JSON snapshot"}
+    notes: "Free passive IP/port/CPE lookup. Shares the ip_asn family with RIPEstat."
+
+  # ---- Phase 1-3 : web archives -------------------------------------------
+  urlscan:
+    name: URLScan.io (archive reads only)
+    phases: [1, 2, 3]
+    source_group: urlscan_render
+    access_mode: archive_read
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://urlscan.io
+    allowed_endpoints:
+      - "GET /api/v1/search"
+      - "GET /api/v1/result/{uuid}/"
+      - "GET /screenshots/{uuid}.png"
+      - "GET /dom/{uuid}/"
+    forbidden_endpoints:
+      - "POST /api/v1/scan"                 # would make urlscan visit the bank: never allowed
+    auth: {env: URLSCAN_API_KEY, required: false}
+    rate_limit: {capacity: 3, refill_per_second: 0.5}
+    daily_quota: 900
+    cache_ttl_seconds: 604800
+    replay: {behavior: serve_cache, fallback: "Offline local capture directory (DOM / JS / screenshots)"}
+
+  wayback_cdx:
+    name: Wayback Machine CDX
+    phases: [1, 2, 3]
+    source_group: wayback_archive
+    access_mode: archive_read
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://web.archive.org/cdx/search/cdx
+    auth: {env: null, required: false}
+    rate_limit: {capacity: 2, refill_per_second: 0.5}
+    daily_quota: 2000
+    cache_ttl_seconds: 604800
+    replay: {behavior: serve_cache, fallback: "Offline local capture directory"}
+    notes: "Passive archive reads only; captured files are saved locally for Phase 2 scanners."
+
+  # ---- Phase 2 : fully offline engines --------------------------------------
+  grype:
+    name: "Grype (offline DB: NVD + OSV + EPSS + KEV)"
+    phases: [2]
+    source_group: vuln_db
+    access_mode: local_offline
+    policy_action: offline_scan
+    requires_network: false
+    command: "grype sbom:./host.cdx.json -o json"
+    auth: {env: null, required: false}
+    rate_limit: null
+    daily_quota: null
+    db_refresh_hours: 24                     # keeps KEV/EPSS within the Phase 6 freshness SLA (<= 24 h)
+    cache_ttl_seconds: null
+    replay: {behavior: offline_native, fallback: "Always offline-capable"}
+    notes: "Runs on synthetic CycloneDX SBOMs built from versioned CPEs/PURLs only."
+
+  webappanalyzer:
+    name: enthec/webappanalyzer rules
+    phases: [2]
+    source_group: vuln_db
+    access_mode: local_offline
+    policy_action: offline_scan
+    requires_network: false
+    auth: {env: null, required: false}
+    rate_limit: null
+    daily_quota: null
+    cache_ttl_seconds: null
+    replay: {behavior: offline_native, fallback: "Always offline-capable"}
+    notes: "technologies.json executed against locally saved URLScan/Wayback headers, DOM and JS only."
+
+  retirejs:
+    name: Retire.js signatures
+    phases: [2]
+    source_group: vuln_db
+    access_mode: local_offline
+    policy_action: offline_scan
+    requires_network: false
+    auth: {env: null, required: false}
+    rate_limit: null
+    daily_quota: null
+    cache_ttl_seconds: null
+    replay: {behavior: offline_native, fallback: "Always offline-capable"}
+
+  trufflehog:
+    name: TruffleHog (filesystem, --no-verification)
+    phases: [2]
+    source_group: offline_capture
+    access_mode: local_offline
+    policy_action: offline_scan
+    requires_network: false
+    command: "trufflehog filesystem --no-verification --json"
+    auth: {env: null, required: false}
+    rate_limit: null
+    daily_quota: null
+    cache_ttl_seconds: null
+    replay: {behavior: offline_native, fallback: "Always offline-capable"}
+    notes: "Live credential verification is forbidden: it would send found secrets to third parties."
+
+  nuclei_passive:
+    name: Nuclei (-passive on saved responses)
+    phases: [2, 3]
+    source_group: offline_capture
+    access_mode: local_offline
+    policy_action: offline_scan
+    requires_network: false
+    command: "nuclei -passive"
+    auth: {env: null, required: false}
+    rate_limit: null
+    daily_quota: null
+    cache_ttl_seconds: null
+    replay: {behavior: offline_native, fallback: "Always offline-capable"}
+    notes: "Archived HTTP responses only; active templates and takeover probes are forbidden."
+
+  # ---- Phase 4 : threat-intelligence feeds ----------------------------------
+  urlhaus:
+    name: abuse.ch URLhaus
+    phases: [4]
+    source_group: cti_feed
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://urlhaus-api.abuse.ch/v1
+    auth: {env: ABUSECH_AUTH_KEY, required: true, header: Auth-Key}   # keyless endpoints return HTTP 410
+    rate_limit: {capacity: 5, refill_per_second: 1}
+    daily_quota: 2000
+    cache_ttl_seconds: 21600
+    replay: {behavior: serve_cache, fallback: "Replay cached IOC fixtures"}
+
+  threatfox:
+    name: abuse.ch ThreatFox
+    phases: [4]
+    source_group: cti_feed
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://threatfox-api.abuse.ch/api/v1
+    auth: {env: ABUSECH_AUTH_KEY, required: true, header: Auth-Key}
+    rate_limit: {capacity: 5, refill_per_second: 1}
+    daily_quota: 2000
+    cache_ttl_seconds: 21600
+    replay: {behavior: serve_cache, fallback: "Replay cached IOC fixtures"}
+
+  otx:
+    name: AlienVault OTX
+    phases: [4]
+    source_group: cti_feed
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://otx.alienvault.com/api/v1
+    auth: {env: OTX_API_KEY, required: true, header: X-OTX-API-KEY}
+    rate_limit: {capacity: 5, refill_per_second: 1}
+    daily_quota: 5000
+    cache_ttl_seconds: 21600
+    replay: {behavior: serve_cache, fallback: "Replay cached IOC fixtures"}
+
+  abuseipdb:
+    name: AbuseIPDB
+    phases: [4]
+    source_group: cti_feed
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://api.abuseipdb.com/api/v2
+    auth: {env: ABUSEIPDB_API_KEY, required: true, header: Key}
+    rate_limit: {capacity: 5, refill_per_second: 0.5}
+    daily_quota: 1000                        # free tier: 1,000 IP checks per day (spec)
+    cache_ttl_seconds: 86400
+    replay: {behavior: serve_cache, fallback: "Replay cached IOC fixtures"}
+
+  greynoise:
+    name: GreyNoise Community API
+    phases: [4]
+    source_group: cti_feed
+    access_mode: passive_rest_api
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://api.greynoise.io/v3/community
+    endpoint: "/{ip}"
+    auth: {env: GREYNOISE_API_KEY, required: false, header: key}
+    rate_limit: {capacity: 2, refill_per_second: 0.1}
+    daily_quota: 100
+    cache_ttl_seconds: 86400
+    replay: {behavior: serve_cache, fallback: "Replay cached IOC fixtures"}
+    notes: "Labels NOISE (mass scanners) and RIOT (benign shared services) so CDN IPs never raise compromise alerts."
+
+  # ---- Phase 4 : lawful dark-web / leak-site / infostealer metadata ----------
+  ransomware_live:
+    name: Ransomware.live API v2
+    phases: [4]
+    source_group: darkweb_cti
+    access_mode: clearnet_metadata
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://api.ransomware.live/v2
+    endpoint: "/searchvictims/{keyword}"
+    auth: {env: RANSOMWARE_LIVE_API_KEY, required: false, header: X-API-KEY}
+    selectors_from: config/target_policy.json#scopes.au_bank_real.org_selectors   # never bare "AU"
+    rate_limit: {capacity: 2, refill_per_second: 0.2}
+    daily_quota: 500
+    cache_ttl_seconds: 21600
+    replay: {behavior: stub, fallback: "Pluggable CTIProvider stub / cache"}
+    notes: "Claims stay UNVERIFIED_CLAIM until independently corroborated. Swap for a licensed feed behind CTIProvider."
+
+  hudson_rock_cavalier:
+    name: Hudson Rock Cavalier OSINT API
+    phases: [4]
+    source_group: darkweb_cti
+    access_mode: clearnet_metadata
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://cavalier.hudsonrock.com/api/json/v2/osint-tools
+    endpoint: "/search-by-domain?domain={domain}"
+    auth: {env: null, required: false}
+    rate_limit: {capacity: 10, refill_per_second: 2}     # spec ceiling: 50 requests / 10 s; kept well below it
+    daily_quota: 1000
+    cache_ttl_seconds: 86400
+    replay: {behavior: stub, fallback: "Pluggable CTIProvider stub / cache"}
+    notes: "Aggregate infection counts only: no raw passwords, no PII are ever stored."
+
+  ahmia:
+    name: Ahmia.fi (clearnet Tor index)
+    phases: [4]
+    source_group: darkweb_cti
+    access_mode: clearnet_metadata
+    policy_action: passive_query
+    requires_network: true
+    base_url: https://ahmia.fi
+    endpoint: "/search/?q={selector}"
+    auth: {env: null, required: false}
+    forbid_onion_connections: true           # Mirage never connects to .onion hosts directly
+    rate_limit: {capacity: 1, refill_per_second: 0.1}
+    daily_quota: 200
+    cache_ttl_seconds: 86400
+    replay: {behavior: stub, fallback: "Pluggable CTIProvider stub / cache"}
+    notes: "Titles/snippets only; illegal-material filtering is Ahmia's, and nothing is downloaded."
