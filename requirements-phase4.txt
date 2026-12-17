@@ -1,0 +1,2 @@
+# Phase 4 uses only stdlib + Phase 0/3 packages (pydantic, networkx)
+networkx>=3.0

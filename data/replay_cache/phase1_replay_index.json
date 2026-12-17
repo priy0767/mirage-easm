@@ -662,6 +662,34 @@
     },
     "sha256": "3fdf0a1cae9ab3f6c06ff175d1fa641484c6a08da46fac2543754361a3d1d4e6"
   },
+  "urlquery_report:4e552e52-0626-4b25-acc9-747ef84d5ac2": {
+    "meta": {
+      "source": "urlquery",
+      "url": "https://api.urlquery.net/public/v2/reports/4e552e52-0626-4b25-acc9-747ef84d5ac2"
+    },
+    "sha256": "bad9117908b2b5ce79bcb78cff85a1e19914ec078d2a886553dc9c468e5fb8ac"
+  },
+  "urlquery_search:au.bank.in": {
+    "meta": {
+      "source": "urlquery",
+      "url": "https://api.urlquery.net/public/v2/reports/search?query=url.domain%3Aau.bank.in&limit=15"
+    },
+    "sha256": "98d4d49840a9293bd4bf30a9eed542baa129bcbf26f3168f46dc42a1e70de420"
+  },
+  "urlquery_search:aubank.in": {
+    "meta": {
+      "source": "urlquery",
+      "url": "https://api.urlquery.net/public/v2/reports/search?query=url.domain%3Aaubank.in&limit=15"
+    },
+    "sha256": "5f7b43b84e56b14308ff733007b771bcf03c26e6f02bb37616f1dee1d86e4089"
+  },
+  "urlquery_shot:4e552e52-0626-4b25-acc9-747ef84d5ac2": {
+    "meta": {
+      "source": "urlquery",
+      "url": "https://api.urlquery.net/public/v2/reports/4e552e52-0626-4b25-acc9-747ef84d5ac2/screenshot"
+    },
+    "sha256": "41855d00f44a1f51404e46bb83642f6a5afe000cb05267f6c2467046553b4880"
+  },
   "urlscan_search:au.bank.in": {
     "meta": {
       "source": "urlscan",
@@ -675,5 +703,75 @@
       "url": "https://urlscan.io/api/v1/search/?q=domain:aubank.in&size=25"
     },
     "sha256": "b681934d6761dcb76e3c4ec9f9ee3c72e677c0d12f1d992f6c330f9361701eef"
+  },
+  "urlscan_shot:01a20863-4acb-76c7-9313-1a8bd7ee990b": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a20863-4acb-76c7-9313-1a8bd7ee990b.png"
+    },
+    "sha256": "1d4cbd5ba50879b6fa788ab278f2d1ad3c9e921b3b6fd9c12e7c2de0e156c4e9"
+  },
+  "urlscan_shot:01a20da8-9fcd-7286-8fe0-f36edd9e6e63": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a20da8-9fcd-7286-8fe0-f36edd9e6e63.png"
+    },
+    "sha256": "4a9e6dd5c33e42447341ffa35451cea95ea4ea56d9efa6f2b5b7603a7029f5c2"
+  },
+  "urlscan_shot:01a211dd-23d3-7636-a9c7-39e94ee6f7f7": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a211dd-23d3-7636-a9c7-39e94ee6f7f7.png"
+    },
+    "sha256": "66d3e83bc16fdb894ca770a56ecd4b27049da33487d42f950176cfeddebe004c"
+  },
+  "urlscan_shot:01a21882-15ad-7478-b221-75a6535b75a7": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a21882-15ad-7478-b221-75a6535b75a7.png"
+    },
+    "sha256": "644842d9729b8daaf98052e1e179efd93a7f174b90e2c61fd0c8f343aead927c"
+  },
+  "urlscan_shot:01a23666-9c5b-7119-9835-48bfb3d0fa10": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a23666-9c5b-7119-9835-48bfb3d0fa10.png"
+    },
+    "sha256": "219c9749ae5cf7031fb756ffa506ef95c847c3a5d4fc57af3c8504b1c9dee708"
+  },
+  "urlscan_shot:01a23ed6-1281-725b-b924-c8c53156b51b": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a23ed6-1281-725b-b924-c8c53156b51b.png"
+    },
+    "sha256": "69733079a50e53da5b992efb0e77200f04cca4a30483d921959022b7d6262835"
+  },
+  "urlscan_shot:01a23ee5-5c99-721e-b64c-3fb6aab97fff": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a23ee5-5c99-721e-b64c-3fb6aab97fff.png"
+    },
+    "sha256": "dc8034ff3b0dd8df875fe96807289055daf81a2fffd4a8d4fbbbbad081412c93"
+  },
+  "urlscan_shot:01a25bdc-8557-743c-93d4-ffd3708dc1f1": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a25bdc-8557-743c-93d4-ffd3708dc1f1.png"
+    },
+    "sha256": "e2f1718e6a0be970751bc00d44c53cf1d7a86468930e5cf5e9f970fd75ca6255"
+  },
+  "urlscan_shot:01a274d5-f661-75ac-9ed6-93058942f28f": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a274d5-f661-75ac-9ed6-93058942f28f.png"
+    },
+    "sha256": "e2f670929020e351c9e26a0cacd03c15a9d07e93553fd101da605b392d6e67f6"
+  },
+  "urlscan_shot:01a27d98-2d61-77c6-9810-6cb9a14368ed": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a27d98-2d61-77c6-9810-6cb9a14368ed.png"
+    },
+    "sha256": "035059b7e5b0495e896350a05b1de7e2e0d7495296666ff90fdca130166b5762"
   }
 }
