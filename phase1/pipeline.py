@@ -331,9 +331,9 @@ def run_phase1(
                 if len(candidates) < cfg.max_subdomains or host in candidates:
                     register_host(host, "ct_san_brand_token")
 
-    # 2b. Archived URLScan Search + Result + DOM + Screenshot (GET archives ONLY)
+    # 2b. Archived Web Captures: URLScan.io (GET archives + anonymous screenshots) + urlquery.net v2 (GET reports)
     for apex in seed_apexes:
-        archived_list = collector.fetch_urlscan_archives(apex)
+        archived_list = collector.fetch_urlscan_archives(apex) + collector.fetch_urlquery_archives(apex)
         for arc in archived_list:
             if len(candidates) >= cfg.max_subdomains and arc.page_host not in candidates:
                 continue
@@ -341,6 +341,17 @@ def run_phase1(
             channel = "ct_san_brand_token" if under_bank else "reverse_ip_neighbor"
             register_host(arc.page_host, channel)
             candidates[arc.page_host]["urlscans"].append(arc)
+
+    # Prefer rich captures (full HTTP transactions / screenshots) first for each host
+    for info in candidates.values():
+        if len(info["urlscans"]) > 1:
+            info["urlscans"].sort(
+                key=lambda a: (
+                    0 if not a.is_search_summary_only else 1,
+                    0 if a.screenshot_bytes else 1,
+                    0 if a.dom_html else 1,
+                )
+            )
 
     # 2c. Wayback Machine CDX Archive
     for apex in seed_apexes:
@@ -713,7 +724,7 @@ def run_phase1(
                 db_conn,
                 scan_id=scan_id,
                 asset_id=asset_id,
-                source_name="urlscan",
+                source_name=arc.source_name,
                 source_group="urlscan_render",
                 source_url=arc.result_url or f"https://urlscan.io/api/v1/result/{arc.uuid}/",
                 source_observed_at=arc.observed_at or now_iso,
@@ -735,7 +746,7 @@ def run_phase1(
                     db_conn,
                     scan_id=scan_id,
                     asset_id=asset_id,
-                    source_name="urlscan",
+                    source_name=arc.source_name,
                     source_group="urlscan_render",
                     source_url=arc.dom_url or f"https://urlscan.io/dom/{arc.uuid}/",
                     source_observed_at=arc.observed_at or now_iso,

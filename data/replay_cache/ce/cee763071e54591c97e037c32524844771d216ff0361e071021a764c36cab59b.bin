@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:envoyproxy:envoy","cpe:/a:f5:big-ip_application_security_manager"],"hostnames":["aufilecompressor.au.bank.in","auuat.bank.in","apic.aubank.in","eservices.aubank.in"],"ip":"159.60.134.138","ports":[80,443,7001,8443],"tags":["pqc"],"vulns":[]}

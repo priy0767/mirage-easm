@@ -1,0 +1,731 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "au.bank.in"
+        },
+        "page": {
+          "url": "au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "time": "2026-12-16T06:44:25.393Z",
+        "uuid": "01a27d98-2d61-77c6-9810-6cb9a14368ed",
+        "url": "https://www.au.bank.in/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 136021,
+        "encodedDataLength": 49864,
+        "requests": 10
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.7.127",
+        "apexDomainAgeDays": 473,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://www.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 63,
+        "domainAgeDays": 415,
+        "tlsValidFrom": "2026-10-14T00:00:00.000Z",
+        "domain": "www.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a27d98-2d61-77c6-9810-6cb9a14368ed",
+      "_score": null,
+      "sort": [
+        1797403465393,
+        "01a27d98-2d61-77c6-9810-6cb9a14368ed"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27d98-2d61-77c6-9810-6cb9a14368ed/",
+      "screenshot": "https://urlscan.io/screenshots/01a27d98-2d61-77c6-9810-6cb9a14368ed.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cc-managecard.aubank.in"
+        },
+        "page": {
+          "url": "cc-managecard.au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "cc-managecard.aubank.in",
+        "apexDomain": "aubank.in",
+        "time": "2026-12-14T13:55:23.502Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a274d5-f661-75ac-9ed6-93058942f28f",
+        "url": "https://cc-managecard.aubank.in/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 138235,
+        "encodedDataLength": 51040,
+        "requests": 10
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "104.18.6.127",
+        "apexDomainAgeDays": 471,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://cc-managecard.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 68,
+        "domainAgeDays": 428,
+        "tlsValidFrom": "2026-10-07T00:00:00.000Z",
+        "domain": "cc-managecard.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a274d5-f661-75ac-9ed6-93058942f28f",
+      "_score": null,
+      "sort": [
+        1797256523502,
+        "01a274d5-f661-75ac-9ed6-93058942f28f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a274d5-f661-75ac-9ed6-93058942f28f/",
+      "screenshot": "https://urlscan.io/screenshots/01a274d5-f661-75ac-9ed6-93058942f28f.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "aumf.au.bank.in"
+        },
+        "page": {
+          "url": "aumf.au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "aumf.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "time": "2026-12-09T17:31:58.939Z",
+        "uuid": "01a25bdc-8557-743c-93d4-ffd3708dc1f1",
+        "url": "https://aumf.au.bank.in/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 135113,
+        "encodedDataLength": 48760,
+        "requests": 10
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.6.127",
+        "apexDomainAgeDays": 467,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://aumf.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 67,
+        "domainAgeDays": 426,
+        "tlsValidFrom": "2026-10-03T00:00:00.000Z",
+        "domain": "aumf.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a25bdc-8557-743c-93d4-ffd3708dc1f1",
+      "_score": null,
+      "sort": [
+        1796837518939,
+        "01a25bdc-8557-743c-93d4-ffd3708dc1f1"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25bdc-8557-743c-93d4-ffd3708dc1f1/",
+      "screenshot": "https://urlscan.io/screenshots/01a25bdc-8557-743c-93d4-ffd3708dc1f1.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "aubank.co.in"
+        },
+        "page": {
+          "url": "au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "www.aubank.co.in",
+        "apexDomain": "aubank.co.in",
+        "time": "2026-12-04T02:32:38.205Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a23ee5-5c99-721e-b64c-3fb6aab97fff",
+        "url": "https://www.aubank.co.in/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 2,
+        "dataLength": 135265,
+        "encodedDataLength": 49241,
+        "requests": 10
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "104.18.6.127",
+        "apexDomainAgeDays": 461,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://www.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 51,
+        "domainAgeDays": 403,
+        "tlsValidFrom": "2026-10-14T00:00:00.000Z",
+        "domain": "www.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a23ee5-5c99-721e-b64c-3fb6aab97fff",
+      "_score": null,
+      "sort": [
+        1796351558205,
+        "01a23ee5-5c99-721e-b64c-3fb6aab97fff"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23ee5-5c99-721e-b64c-3fb6aab97fff/",
+      "screenshot": "https://urlscan.io/screenshots/01a23ee5-5c99-721e-b64c-3fb6aab97fff.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "aubank.co.in"
+        },
+        "page": {
+          "url": "au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "aubank.co.in",
+        "apexDomain": "aubank.co.in",
+        "time": "2026-12-04T02:15:57.949Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a23ed6-1281-725b-b924-c8c53156b51b",
+        "url": "https://aubank.co.in/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 2,
+        "dataLength": 134068,
+        "encodedDataLength": 48661,
+        "requests": 10
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "104.18.6.127",
+        "apexDomainAgeDays": 461,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://www.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 51,
+        "domainAgeDays": 403,
+        "tlsValidFrom": "2026-10-14T00:00:00.000Z",
+        "domain": "www.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a23ed6-1281-725b-b924-c8c53156b51b",
+      "_score": null,
+      "sort": [
+        1796350557949,
+        "01a23ed6-1281-725b-b924-c8c53156b51b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23ed6-1281-725b-b924-c8c53156b51b/",
+      "screenshot": "https://urlscan.io/screenshots/01a23ed6-1281-725b-b924-c8c53156b51b.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "creditcardpath.in"
+        },
+        "page": {
+          "url": "creditcardpath.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "creditcardpath.in",
+        "apexDomain": "creditcardpath.in",
+        "time": "2026-12-02T10:57:15.920Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a23666-9c5b-7119-9835-48bfb3d0fa10",
+        "url": "https://creditcardpath.in/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 5,
+        "dataLength": 11885004,
+        "encodedDataLength": 2819782,
+        "requests": 109
+      },
+      "page": {
+        "country": "DE",
+        "server": "GSE",
+        "redirected": "parent-domain",
+        "ip": "2a00:1450:4001:c17::79",
+        "apexDomainAgeDays": 583,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Credit Card Path",
+        "url": "https://www.creditcardpath.in/",
+        "tlsValidDays": 45,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 583,
+        "tlsValidFrom": "2026-11-24T02:42:02.000Z",
+        "domain": "www.creditcardpath.in",
+        "apexDomain": "creditcardpath.in",
+        "asnname": "GOOGLE - Google LLC, US",
+        "asn": "AS15169",
+        "tlsIssuer": "WR3",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23666-9c5b-7119-9835-48bfb3d0fa10",
+      "_score": null,
+      "sort": [
+        1796209035920,
+        "01a23666-9c5b-7119-9835-48bfb3d0fa10"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23666-9c5b-7119-9835-48bfb3d0fa10/",
+      "screenshot": "https://urlscan.io/screenshots/01a23666-9c5b-7119-9835-48bfb3d0fa10.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "pwa-cf-credit-card.aubank.in"
+        },
+        "page": {
+          "url": "pwa-cf-credit-card.au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "pwa-cf-credit-card.aubank.in",
+        "apexDomain": "aubank.in",
+        "time": "2026-11-26T15:38:38.286Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a21882-15ad-7478-b221-75a6535b75a7",
+        "url": "https://pwa-cf-credit-card.aubank.in/"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 5,
+        "dataLength": 2305470,
+        "encodedDataLength": 673080,
+        "requests": 23
+      },
+      "page": {
+        "country": "US",
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "2606:4700::6812:67f",
+        "apexDomainAgeDays": 453,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "AU LIT",
+        "url": "https://pwa-cf-credit-card.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 50,
+        "domainAgeDays": 410,
+        "tlsValidFrom": "2026-10-07T00:00:00.000Z",
+        "domain": "pwa-cf-credit-card.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21882-15ad-7478-b221-75a6535b75a7",
+      "_score": null,
+      "sort": [
+        1795707518286,
+        "01a21882-15ad-7478-b221-75a6535b75a7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21882-15ad-7478-b221-75a6535b75a7/",
+      "screenshot": "https://urlscan.io/screenshots/01a21882-15ad-7478-b221-75a6535b75a7.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "creditcardpath.in"
+        },
+        "page": {
+          "url": "creditcardpath.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "www.creditcardpath.in",
+        "apexDomain": "creditcardpath.in",
+        "time": "2026-11-25T08:40:46.152Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a211dd-23d3-7636-a9c7-39e94ee6f7f7",
+        "url": "https://www.creditcardpath.in/"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 5,
+        "dataLength": 11711418,
+        "encodedDataLength": 2631386,
+        "requests": 96
+      },
+      "page": {
+        "country": "DE",
+        "server": "GSE",
+        "ip": "2a00:1450:4001:c1f::79",
+        "apexDomainAgeDays": 576,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Credit Card Path",
+        "url": "https://www.creditcardpath.in/",
+        "tlsValidDays": 45,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 576,
+        "tlsValidFrom": "2026-11-24T02:42:02.000Z",
+        "domain": "www.creditcardpath.in",
+        "apexDomain": "creditcardpath.in",
+        "asnname": "GOOGLE - Google LLC, US",
+        "asn": "AS15169",
+        "tlsIssuer": "WR3",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a211dd-23d3-7636-a9c7-39e94ee6f7f7",
+      "_score": null,
+      "sort": [
+        1795596046152,
+        "01a211dd-23d3-7636-a9c7-39e94ee6f7f7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a211dd-23d3-7636-a9c7-39e94ee6f7f7/",
+      "screenshot": "https://urlscan.io/screenshots/01a211dd-23d3-7636-a9c7-39e94ee6f7f7.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cbdt.aubank.in"
+        },
+        "page": {
+          "url": "cbdt.au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "cbdt.aubank.in",
+        "apexDomain": "aubank.in",
+        "time": "2026-11-24T13:04:51.012Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a20da8-9fcd-7286-8fe0-f36edd9e6e63",
+        "url": "https://cbdt.aubank.in/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 127264,
+        "encodedDataLength": 49327,
+        "requests": 12
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "104.18.7.127",
+        "apexDomainAgeDays": 451,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://cbdt.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 41,
+        "domainAgeDays": 402,
+        "tlsValidFrom": "2026-10-14T00:00:00.000Z",
+        "domain": "cbdt.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a20da8-9fcd-7286-8fe0-f36edd9e6e63",
+      "_score": null,
+      "sort": [
+        1795525491012,
+        "01a20da8-9fcd-7286-8fe0-f36edd9e6e63"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a20da8-9fcd-7286-8fe0-f36edd9e6e63/",
+      "screenshot": "https://urlscan.io/screenshots/01a20da8-9fcd-7286-8fe0-f36edd9e6e63.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "au.bank.in"
+        },
+        "page": {
+          "url": "au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "au.bank.in",
+        "apexDomain": "au.bank.in",
+        "time": "2026-11-23T12:31:00.441Z",
+        "uuid": "01a20863-4acb-76c7-9313-1a8bd7ee990b",
+        "url": "http://au.bank.in/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 112766,
+        "encodedDataLength": 43192,
+        "requests": 10
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "104.18.7.127",
+        "apexDomainAgeDays": 450,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://www.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 40,
+        "domainAgeDays": 393,
+        "tlsValidFrom": "2026-10-14T00:00:00.000Z",
+        "domain": "www.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a20863-4acb-76c7-9313-1a8bd7ee990b",
+      "_score": null,
+      "sort": [
+        1795437060441,
+        "01a20863-4acb-76c7-9313-1a8bd7ee990b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a20863-4acb-76c7-9313-1a8bd7ee990b/",
+      "screenshot": "https://urlscan.io/screenshots/01a20863-4acb-76c7-9313-1a8bd7ee990b.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cconboarding.au.bank.in/auccself"
+        },
+        "page": {
+          "url": "cconboarding.au.bank.in/auccself"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cconboarding.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "time": "2026-11-23T08:03:01.164Z",
+        "uuid": "01a2076d-ef72-77ae-b778-ba8d5c33a72b",
+        "url": "https://cconboarding.au.bank.in/auccself/#/landing?utm_source=DCC&utm_medium=VB&utm_campaign=DCC_IVR"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 81221,
+        "encodedDataLength": 48340,
+        "requests": 9
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "same-domain",
+        "ip": "104.18.7.127",
+        "apexDomainAgeDays": 450,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://cconboarding.au.bank.in/auccself/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 51,
+        "domainAgeDays": 410,
+        "tlsValidFrom": "2026-10-03T00:00:00.000Z",
+        "domain": "cconboarding.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a2076d-ef72-77ae-b778-ba8d5c33a72b",
+      "_score": null,
+      "sort": [
+        1795420981164,
+        "01a2076d-ef72-77ae-b778-ba8d5c33a72b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2076d-ef72-77ae-b778-ba8d5c33a72b/",
+      "screenshot": "https://urlscan.io/screenshots/01a2076d-ef72-77ae-b778-ba8d5c33a72b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "au.bank.in"
+        },
+        "page": {
+          "url": "au.bank.in"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "au.bank.in",
+        "apexDomain": "au.bank.in",
+        "time": "2026-11-22T11:47:23.922Z",
+        "uuid": "01a20314-e27d-75d2-b6e1-ec05a54cae49",
+        "url": "https://au.bank.in/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 115818,
+        "encodedDataLength": 43121,
+        "requests": 10
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "104.18.7.127",
+        "apexDomainAgeDays": 449,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://www.au.bank.in/",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 39,
+        "domainAgeDays": 392,
+        "tlsValidFrom": "2026-10-14T00:00:00.000Z",
+        "domain": "www.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a20314-e27d-75d2-b6e1-ec05a54cae49",
+      "_score": null,
+      "sort": [
+        1795348043922,
+        "01a20314-e27d-75d2-b6e1-ec05a54cae49"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a20314-e27d-75d2-b6e1-ec05a54cae49/",
+      "screenshot": "https://urlscan.io/screenshots/01a20314-e27d-75d2-b6e1-ec05a54cae49.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cconboarding.au.bank.in/auccself"
+        },
+        "page": {
+          "url": "cconboarding.au.bank.in/auccself"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cconboarding.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "time": "2026-11-20T08:00:32.664Z",
+        "uuid": "01a1f7f8-98d8-773a-843c-4439f31790ce",
+        "url": "http://cconboarding.au.bank.in/auccself"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 81330,
+        "encodedDataLength": 48207,
+        "requests": 9
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.18.6.127",
+        "apexDomainAgeDays": 447,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Attention Required! | Cloudflare",
+        "url": "https://cconboarding.au.bank.in/auccself",
+        "tlsValidDays": 198,
+        "tlsAgeDays": 48,
+        "domainAgeDays": 407,
+        "tlsValidFrom": "2026-10-03T00:00:00.000Z",
+        "domain": "cconboarding.au.bank.in",
+        "apexDomain": "au.bank.in",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "GeoTrust EV RSA CA G2",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1f7f8-98d8-773a-843c-4439f31790ce",
+      "_score": null,
+      "sort": [
+        1795161632664,
+        "01a1f7f8-98d8-773a-843c-4439f31790ce"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1f7f8-98d8-773a-843c-4439f31790ce/",
+      "screenshot": "https://urlscan.io/screenshots/01a1f7f8-98d8-773a-843c-4439f31790ce.png"
+    }
+  ],
+  "total": 13,
+  "took": 5887,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

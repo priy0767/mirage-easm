@@ -1,0 +1,1 @@
+{"cname_rcode":null,"dangling_provider":null,"dmarc":[],"name":"sr.au.bank.in","rcode":"NOERROR","records":{"A":["104.18.6.127","104.18.7.127"],"AAAA":["2606:4700::6812:67f","2606:4700::6812:77f"],"CNAME":[],"MX":[],"NS":[],"TXT":[]}}

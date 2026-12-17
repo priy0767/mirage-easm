@@ -1,0 +1,1 @@
+{"dns_names":["uat-cards.aubank.in"],"hostname":"uat-cards.aubank.in","issuer":"Let's Encrypt Staging CA","key_bits":256,"key_type":"ECDSA","not_after":"2027-01-30T00:00:00Z","not_before":"2026-11-01T00:00:00Z","org":"","sha256":"4444444444444444444444444444444444444444444444444444444444444444","signature_algorithm":"ecdsa-with-SHA256"}

@@ -1,0 +1,1 @@
+{"dns_names":["aubank.in","savingsplus.aubank.in"],"hostname":"aubank.in","issuer":"Google Trust Services","key_bits":2048,"key_type":"RSA","not_after":"2026-12-18T04:10:27Z","not_before":"2026-09-19T03:10:29Z","org":"","sha256":"fa5558ce6bfed1b99b1d63ebdf9f632e14308cdf200c29ab2bd8751c43f0b0f2","signature_algorithm":"sha256WithRSAEncryption"}

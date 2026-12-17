@@ -1,0 +1,1 @@
+{"name": "strapi-netbanking.cug.au.bank.in", "rcode": "NOERROR", "records": {"A": ["104.18.18.242", "104.18.19.242"], "AAAA": ["2606:4700::6812:12f2", "2606:4700::6812:13f2"], "CNAME": [], "MX": [], "NS": [], "TXT": []}, "dmarc": [], "cname_rcode": null, "dangling_provider": null}

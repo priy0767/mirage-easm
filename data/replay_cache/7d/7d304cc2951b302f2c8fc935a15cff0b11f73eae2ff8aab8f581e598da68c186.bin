@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:adobe:experience_manager","cpe:/a:oracle:jre"],"hostnames":["app-support.palfinger.com","stage-annexdemo.menarini.com"],"ip":"151.101.131.10","ports":[80,443],"tags":["pqc","cdn"],"vulns":[]}

@@ -1,0 +1,1 @@
+<!doctype html><html><head><title>AU 0101 NetBanking Login</title></head><body><form action='/api/v2/auth/login'><input name='user'/><input type='password'/></form><script src='https://checkout.razorpay.com/v1/checkout.js'></script><script src='https://netbanking.au.bank.in/static/app.js'></script></body></html>

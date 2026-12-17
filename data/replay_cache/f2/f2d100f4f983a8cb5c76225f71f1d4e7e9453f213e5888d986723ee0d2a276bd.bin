@@ -1,0 +1,1 @@
+{"name": "media.arrow.com", "rcode": "NOERROR", "records": {"A": ["23.55.106.43", "23.55.106.97"], "AAAA": ["2600:1417:56::174c:9d11", "2600:1417:56::174c:9d10"], "CNAME": ["vsan-ion.scene7.com.edgekey.net"], "MX": [], "NS": [], "TXT": []}, "dmarc": [], "cname_rcode": "NOERROR", "dangling_provider": null}

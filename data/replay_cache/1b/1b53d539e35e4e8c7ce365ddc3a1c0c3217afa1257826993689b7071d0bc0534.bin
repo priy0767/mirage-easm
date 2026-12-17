@@ -1,0 +1,1 @@
+{"dns_names":["metaintegration.au.bank.in"],"hostname":"metaintegration.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-01-22T23:59:59Z","not_before":"2026-01-23T00:00:00Z","org":"","sha256":"26a56ad8f7610de8a9022f3f8a609d17d4f432a84dd2c46a64111f262c39d86b","signature_algorithm":"sha256WithRSAEncryption"}

@@ -1,0 +1,1 @@
+{"dns_names":["smtprelay.au.bank.in","smtprelay.aubank.in"],"hostname":"smtprelay.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-02-09T23:59:59Z","not_before":"2026-02-10T00:00:00Z","org":"","sha256":"138aedbb3ba4fb5145eb6b34c1ba337e0c851569cdbc115f0ba7841da5194900","signature_algorithm":"sha256WithRSAEncryption"}

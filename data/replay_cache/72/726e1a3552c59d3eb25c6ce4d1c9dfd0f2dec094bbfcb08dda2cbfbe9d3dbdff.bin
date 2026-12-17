@@ -1,0 +1,1 @@
+{"dns_names":["mupiadmin.au.bank.in"],"hostname":"mupiadmin.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-01-19T23:59:59Z","not_before":"2026-01-20T00:00:00Z","org":"","sha256":"0b66a4005d7ac3f5c79d3231db1d4b86450383962c8428ae2b74e432d847aa1b","signature_algorithm":"sha256WithRSAEncryption"}

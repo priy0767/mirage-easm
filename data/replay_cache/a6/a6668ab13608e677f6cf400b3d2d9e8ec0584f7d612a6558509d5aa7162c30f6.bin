@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:oracle:jre","cpe:/a:jquery:jquery:1.12.4","cpe:/a:getbootstrap:bootstrap","cpe:/a:cloudflare:cloudflare"],"hostnames":["helpdesk.metisoft.it","mtcportal.metisoft.it"],"ip":"104.18.18.242","ports":[80,443,2052,2053,2082,2083,2086,2087,2095,2096,8080,8443,8880],"tags":["pqc","cdn"],"vulns":["CVE-2015-9251","CVE-2020-11023","CVE-2019-11358","CVE-2020-11022"]}

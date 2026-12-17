@@ -1,0 +1,1 @@
+{"name": "assets.missionsquare.com", "rcode": "NOERROR", "records": {"A": ["151.101.3.10", "151.101.67.10", "151.101.131.10", "151.101.195.10"], "AAAA": [], "CNAME": ["cdn.adobeaemcloud.com"], "MX": [], "NS": [], "TXT": []}, "dmarc": [], "cname_rcode": "NOERROR", "dangling_provider": null}

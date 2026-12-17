@@ -1,0 +1,1 @@
+{"dns_names":["aemassets.au.bank.in"],"hostname":"aemassets.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-01-04T23:59:59Z","not_before":"2026-01-05T00:00:00Z","org":"","sha256":"aeccde2e9a39f55e112d9f662ebc2194090397c2d8b11e85b234397858f953ba","signature_algorithm":"sha256WithRSAEncryption"}

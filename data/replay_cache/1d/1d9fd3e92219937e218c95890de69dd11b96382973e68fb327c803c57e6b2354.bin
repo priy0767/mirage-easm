@@ -1,0 +1,1 @@
+{"cname_rcode":"NXDOMAIN","dangling_provider":"Azure App Service / TrafficManager","dmarc":[],"name":"uat-cards.aubank.in","rcode":"NOERROR","records":{"A":[],"AAAA":[],"CNAME":["au-uat-cards.azurewebsites.net"],"MX":[],"NS":[],"TXT":[]}}

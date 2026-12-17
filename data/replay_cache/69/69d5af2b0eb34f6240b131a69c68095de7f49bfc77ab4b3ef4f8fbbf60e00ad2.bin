@@ -1,0 +1,1 @@
+{"dns_names":["dcvpn.au.bank.in"],"hostname":"dcvpn.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-02-02T23:59:59Z","not_before":"2026-02-03T00:00:00Z","org":"","sha256":"5e044c8a0dc28cd30b1f28a381f166e592d111eea9942b19412203a62a83878f","signature_algorithm":"sha256WithRSAEncryption"}

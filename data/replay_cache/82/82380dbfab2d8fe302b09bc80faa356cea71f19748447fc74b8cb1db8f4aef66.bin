@@ -1,0 +1,1 @@
+{"dns_names":["aubank.in","aubank.in"],"hostname":"aubank.in","issuer":"GoDaddy","key_bits":2048,"key_type":"RSA","not_after":"2027-03-08T10:14:03Z","not_before":"2026-02-04T10:14:03Z","org":"","sha256":"d7dffacf0bca7cb2a10b38e4d09eaadff0eea17c7b7abd58864fa3e2de8080a3","signature_algorithm":"sha256WithRSAEncryption"}

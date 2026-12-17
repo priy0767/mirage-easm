@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:oracle:jre","cpe:/a:jquery:jquery","cpe:/a:adobe:experience_manager"],"hostnames":["lavidanosmueve.chec.com.co","www.utcourts.gov","utcourts.gov"],"ip":"151.101.195.10","ports":[80,443],"tags":["pqc","cdn"],"vulns":[]}

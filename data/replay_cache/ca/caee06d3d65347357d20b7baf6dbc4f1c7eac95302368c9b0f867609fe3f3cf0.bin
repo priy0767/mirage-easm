@@ -1,0 +1,1 @@
+{"dns_names":["website-logs.au.bank.in"],"hostname":"website-logs.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-01-06T23:59:59Z","not_before":"2026-01-07T00:00:00Z","org":"","sha256":"f85a8150dc786b26c1939ed601179a9c0d78ef416a23000ff8783926ed9c3c9f","signature_algorithm":"sha256WithRSAEncryption"}

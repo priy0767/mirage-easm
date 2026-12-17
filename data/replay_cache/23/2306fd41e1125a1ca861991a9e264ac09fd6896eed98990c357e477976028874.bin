@@ -1,0 +1,1 @@
+{"dns_names":["aeps.au.bank.in"],"hostname":"aeps.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-01-13T23:59:59Z","not_before":"2026-01-14T00:00:00Z","org":"","sha256":"3a6206c0d574ebbf281ffeb4341c44a11a2930106338b2a5285400eda6a3fd48","signature_algorithm":"sha256WithRSAEncryption"}

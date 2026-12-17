@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:oracle:jre","cpe:/a:getbootstrap:bootstrap:4.3.1","cpe:/a:adobe:experience_manager","cpe:/a:jquery:jquery"],"hostnames":["www.menarini-berlin.de","www.logista.com"],"ip":"151.101.3.10","ports":[80,443],"tags":["pqc","cdn"],"vulns":[]}

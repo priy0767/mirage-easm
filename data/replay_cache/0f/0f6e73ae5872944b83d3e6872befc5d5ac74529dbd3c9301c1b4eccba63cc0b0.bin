@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:cloudflare:cloudflare"],"hostnames":["portalrh.todeschinisa.com.br","www.todeschinisa.com.br","todeschinisa.com.br"],"ip":"2606:4700::6812:77f","ports":[80,443],"tags":["pqc","cdn"],"vulns":[]}

@@ -1,0 +1,1 @@
+{"dns_names":["aubank.in","auhfstatic.aubank.in"],"hostname":"aubank.in","issuer":"Google Trust Services","key_bits":2048,"key_type":"RSA","not_after":"2026-12-18T05:45:06Z","not_before":"2026-09-19T04:45:10Z","org":"","sha256":"c3fdeeb958b19747a6af2f5604fc2c066b949aae7b47bf7d5efa06ad3fba116c","signature_algorithm":"sha256WithRSAEncryption"}

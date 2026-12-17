@@ -296,3 +296,170 @@ def test_end_to_end_integration_phase1_to_phase2_and_phase3(tmp_path: Path):
     assert len(scripts) >= 1
     assert conn.execute("SELECT * FROM v_ungrounded_citations").fetchall() == []
     assert conn.execute("SELECT active_probes_sent FROM v_au_bank_active_probes_sent").fetchone()[0] == 0
+
+
+def test_urlscan_anonymous_search_metadata_and_screenshot_fallback(tmp_path: Path):
+    """Without URLSCAN_API_KEY, anonymous URLScan skips gated /result/ (zero 403s) and still grabs screenshots!"""
+    conn = open_db(":memory:")
+    scan_id = start_scan(conn, "p1-anon-us-001", "au_bank_real", replay_mode=False)
+    cfg = Phase1Config(cache_dir=tmp_path / "cache", disable_rate_limit_sleep=True)
+    au_png = _make_png("au_official")
+    uuid = "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"
+
+    requested_urls: list[str] = []
+
+    def fake_http(url: str, headers: dict[str, str], timeout: float) -> bytes:
+        requested_urls.append(url)
+        if "/api/v1/search/" in url:
+            return json.dumps({
+                "results": [{
+                    "_id": uuid,
+                    "task": {"uuid": uuid, "domain": "au.bank.in", "url": "https://au.bank.in/", "time": "2026-12-16T08:00:00Z"},
+                    "page": {"domain": "au.bank.in", "url": "https://au.bank.in/", "title": "AU Small Finance Bank", "status": "200", "server": "nginx/1.24.0"},
+                    "screenshot": f"https://urlscan.io/screenshots/{uuid}.png",
+                }]
+            }).encode("utf-8")
+        if f"/screenshots/{uuid}.png" in url:
+            return au_png
+        raise AssertionError(f"Should not have requested key-gated endpoint anonymously: {url}")
+
+    # Ensure URLSCAN_API_KEY is unset for this collector check
+    cfg.sources_doc = {"sources": {"urlscan": {"auth": {"env": "MIRAGE_UNSET_TEST_KEY"}}}}
+    collector = PassiveCollector(conn, scan_id, cfg, replay_mode=False, http_get=fake_http)
+    arcs = collector.fetch_urlscan_archives("au.bank.in")
+
+    assert len(arcs) == 1
+    assert arcs[0].is_search_summary_only is True
+    assert arcs[0].screenshot_bytes == au_png
+    assert any("/screenshots/" in u for u in requested_urls)
+    assert not any("/api/v1/result/" in u for u in requested_urls)
+    assert not any("/dom/" in u for u in requested_urls)
+
+
+def test_urlquery_v2_passive_archives_feed_phase2_and_phase3(tmp_path: Path):
+    """urlquery.net Public API v2 passive reports convert cleanly into Phase 2 captures & Phase 3 supply-chain graph!"""
+    from phase2.captures import load_captures
+    from phase3.extract import extract as phase3_extract
+    from phase3.pipeline import run_phase3
+
+    conn = open_db(":memory:")
+    cache_dir = tmp_path / "cache"
+    cfg = Phase1Config(cache_dir=cache_dir, disable_rate_limit_sleep=True)
+    au_png = _make_png("au_official")
+    rep_id = "uq-rep-9999"
+
+    fixtures = {
+        "http": {
+            "certspotter:au.bank.in": [{
+                "dns_names": ["au.bank.in", "netbanking.au.bank.in"],
+                "issuer": {"friendly_name": "DigiCert Global G2"},
+                "org": "AU Small Finance Bank Limited",
+                "not_before": "2026-06-01T00:00:00Z",
+                "not_after": "2027-06-01T00:00:00Z",
+            }],
+            "urlquery_search:au.bank.in": {
+                "data": {
+                    "items": [{
+                        "report_id": rep_id,
+                        "url": {"addr": "https://netbanking.au.bank.in/login", "domain": "netbanking.au.bank.in"},
+                        "date": "2026-12-16T09:00:00Z",
+                    }]
+                }
+            },
+            f"urlquery_report:{rep_id}": {
+                "overview": {
+                    "url": {"addr": "https://netbanking.au.bank.in/login"},
+                    "final_url": {"addr": "https://netbanking.au.bank.in/login"},
+                    "title": "AU 0101 NetBanking Login",
+                    "status_code": 200,
+                    "date": "2026-12-16T09:00:00Z",
+                },
+                "http": [
+                    {
+                        "request": {"url": "https://netbanking.au.bank.in/login", "method": "GET"},
+                        "response": {
+                            "status_code": 200,
+                            "headers": {"Server": "nginx/1.24.0 (Ubuntu)", "Strict-Transport-Security": "max-age=31536000; preload", "Content-Type": "text/html"},
+                        },
+                    },
+                    {
+                        "request": {"url": "https://netbanking.au.bank.in/api/v2/session/init", "method": "POST"},
+                        "response": {"status_code": 200, "headers": {"Content-Type": "application/json"}},
+                    },
+                ],
+                "javascript": [
+                    {
+                        "url": "https://checkout.razorpay.com/v1/checkout.js",
+                        "sha256": "c" * 64,
+                        "content": "console.log('razorpay');",
+                    }
+                ],
+            },
+            f"urlquery_shot:{rep_id}": au_png,
+        },
+        "dns": {
+            "au.bank.in": {"rcode": "NOERROR", "records": {"A": ["104.18.12.34"], "AAAA": [], "CNAME": [], "MX": [], "NS": [], "TXT": []}},
+            "netbanking.au.bank.in": {"rcode": "NOERROR", "records": {"A": ["23.45.67.89"], "AAAA": [], "CNAME": [], "MX": [], "NS": [], "TXT": []}},
+        },
+    }
+
+    scan_id = start_scan(conn, "p1-uq-001", "au_bank_real", replay_mode=True)
+    rep = run_phase1(scan_id, conn, replay_mode=True, config=cfg, ai=load_local_ai("mock"), fixtures=fixtures, now=FIXED_NOW)
+
+    assert rep.visual_fingerprints >= 1
+    assert rep.apis_discovered >= 1
+    ev_sources = {r[0] for r in conn.execute("SELECT DISTINCT source_name FROM evidence WHERE scan_id = ?", (scan_id,)).fetchall()}
+    assert "urlquery" in ev_sources
+
+    # Phase 2 ingests urlquery HTTP headers cleanly
+    captures, problems = load_captures(conn, scan_id, cache_dir, FIXED_NOW)
+    assert problems == []
+    assert any(c.kind == "http" and "netbanking.au.bank.in" in c.url for c in captures)
+
+    # Phase 3 ingests urlquery script transactions seamlessly
+    assets_by_host = {
+        r["canonical_key"]: dict(r)
+        for r in conn.execute("SELECT * FROM assets WHERE entity_type = 'fqdn'").fetchall()
+    }
+    ext = phase3_extract(conn, [scan_id], cache_dir, ("au.bank.in", "aubank.in"), assets_by_host)
+    assert any("razorpay.com" in s.url for s in ext.scripts)
+
+    p3_scan = start_scan(conn, "p3-uq-001", "au_bank_real", replay_mode=True)
+    run_phase3(conn, p3_scan, input_scan_ids=[scan_id], cache_dir=cache_dir, ai=load_local_ai("mock"))
+    vendors = [r["vendor_domain"] for r in conn.execute("SELECT vendor_domain FROM vendors WHERE scan_id = ?", (p3_scan,)).fetchall()]
+    assert any("razorpay" in v for v in vendors)
+    assert conn.execute("SELECT * FROM v_ungrounded_citations").fetchall() == []
+    assert conn.execute("SELECT active_probes_sent FROM v_au_bank_active_probes_sent").fetchone()[0] == 0
+
+
+def test_urlquery_submissions_endpoint_is_strictly_forbidden(tmp_path: Path):
+    conn = open_db(":memory:")
+    scan_id = start_scan(conn, "p1-uq-forbid-001", "au_bank_real", replay_mode=False)
+    cfg = Phase1Config(cache_dir=tmp_path / "cache", disable_rate_limit_sleep=True)
+    collector = PassiveCollector(conn, scan_id, cfg, replay_mode=False)
+    for bad_url in (
+        "https://api.urlquery.net/public/v2/submissions",
+        "https://api.urlquery.net/public/v2/monitoring/pages",
+    ):
+        try:
+            collector._fetch_bytes(source_key="urlquery", target="au.bank.in", cache_key="bad", url=bad_url)
+            raise AssertionError(f"Expected ForbiddenEndpointError for {bad_url}")
+        except ForbiddenEndpointError:
+            pass
+
+
+def test_internetdb_skips_ipv6_cleanly(tmp_path: Path):
+    conn = open_db(":memory:")
+    scan_id = start_scan(conn, "p1-ipv6-001", "au_bank_real", replay_mode=False)
+    cfg = Phase1Config(cache_dir=tmp_path / "cache", disable_rate_limit_sleep=True)
+    urls_called: list[str] = []
+
+    def fake_http(url: str, headers: dict[str, str], timeout: float) -> bytes:
+        urls_called.append(url)
+        return json.dumps({"data": {"asns": ["20940"], "prefix": "2600:140f::/32"}}).encode("utf-8")
+
+    collector = PassiveCollector(conn, scan_id, cfg, replay_mode=False, http_get=fake_http)
+    intel = collector.fetch_ip_intel("2600:140f:a800::6011:a818")
+    assert intel.asn == "AS20940"
+    assert not any("internetdb.shodan.io" in u for u in urls_called)
+    assert any("stat.ripe.net" in u for u in urls_called)

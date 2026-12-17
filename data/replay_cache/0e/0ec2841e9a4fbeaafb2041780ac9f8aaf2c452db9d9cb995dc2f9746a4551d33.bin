@@ -1,0 +1,1 @@
+{"dns_names":["au.bank.in"],"hostname":"au.bank.in","issuer":"Google Trust Services","key_bits":2048,"key_type":"RSA","not_after":"2026-12-27T12:29:39Z","not_before":"2026-09-28T11:29:42Z","org":"","sha256":"605a8bedf52d1d8d3041e9a05029c4d55bb44377c9b8cc93421ceeff9657b103","signature_algorithm":"sha256WithRSAEncryption"}

@@ -175,6 +175,7 @@ class Phase1Config:
     sources_path: Path = DEFAULT_SOURCES_PATH
     max_subdomains: int = 80
     max_urlscan_results: int = 25
+    max_urlquery_reports: int = 15
     max_wayback_rows: int = 200
     max_dns_hosts: int = 80
     max_ip_lookups: int = 40
@@ -204,11 +205,20 @@ class Phase1Config:
     def api_key(self, source_key: str) -> Optional[str]:
         src = (self.sources_doc.get("sources") or {}).get(source_key) or {}
         env_name = (src.get("auth") or {}).get("env")
-        return os.environ.get(env_name) if env_name else None
+        if not env_name:
+            fallback_envs = {
+                "urlquery": "URLQUERY_API_KEY",
+                "urlscan": "URLSCAN_API_KEY",
+                "certspotter": "CERTSPOTTER_API_KEY",
+            }
+            env_name = fallback_envs.get(source_key)
+        val = os.environ.get(env_name) if env_name else None
+        return val.strip() if isinstance(val, str) and val.strip() else None
 
     def bucket_for(self, source_key: str) -> TokenBucket:
         src = (self.sources_doc.get("sources") or {}).get(source_key) or {}
-        rl = src.get("rate_limit") or {"capacity": 5, "refill_per_second": 2.0}
+        default_rl = {"capacity": 2, "refill_per_second": 0.5} if source_key == "urlquery" else {"capacity": 5, "refill_per_second": 2.0}
+        rl = src.get("rate_limit") or default_rl
         return TokenBucket(rl.get("capacity", 5), rl.get("refill_per_second", 2.0))
 
 

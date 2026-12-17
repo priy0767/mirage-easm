@@ -1,0 +1,1 @@
+{"cname_rcode":null,"dangling_provider":null,"dmarc":["v=DMARC1; p=reject; rua=mailto:dmarc@au.bank.in"],"name":"au.bank.in","rcode":"NOERROR","records":{"A":["104.18.12.34"],"AAAA":[],"CNAME":[],"MX":["au-bank-in.mail.protection.outlook.com"],"NS":["ns1.cloudflare.com","ns2.cloudflare.com"],"TXT":["v=spf1 include:spf.protection.outlook.com -all"]}}

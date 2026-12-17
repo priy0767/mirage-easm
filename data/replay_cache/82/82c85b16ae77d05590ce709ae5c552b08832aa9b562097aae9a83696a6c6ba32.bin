@@ -1,0 +1,1 @@
+{"dns_names":["strapi-netbanking.cug.au.bank.in"],"hostname":"strapi-netbanking.cug.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-02-11T23:59:59Z","not_before":"2026-02-12T00:00:00Z","org":"","sha256":"b0903973b5dc4b7b10e97b790493f48ec07f1afa799c4d470f21c538376dfa29","signature_algorithm":"sha256WithRSAEncryption"}

@@ -1,0 +1,1 @@
+{"name": "assets.corteva.com", "rcode": "NOERROR", "records": {"A": ["23.55.106.97", "23.55.106.89"], "AAAA": ["2600:1417:56::174c:9d09", "2600:1417:56::174c:9d08"], "CNAME": ["san5-ion.scene7.com.edgekey.net"], "MX": [], "NS": [], "TXT": []}, "dmarc": [], "cname_rcode": "NOERROR", "dangling_provider": null}

@@ -1,0 +1,1 @@
+{"name": "assets.newyorklifeinvestments.com", "rcode": "NOERROR", "records": {"A": ["23.46.207.90", "23.46.207.107"], "AAAA": ["2600:140f:a800::6011:a818", "2600:140f:a800::6011:a81a"], "CNAME": ["san5-ion.scene7.com.edgekey.net"], "MX": [], "NS": [], "TXT": []}, "dmarc": [], "cname_rcode": "NOERROR", "dangling_provider": null}

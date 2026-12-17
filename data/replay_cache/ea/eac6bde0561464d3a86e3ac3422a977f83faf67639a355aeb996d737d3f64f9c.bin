@@ -1,0 +1,1 @@
+{"name": "media.tiffany.com", "rcode": "NOERROR", "records": {"A": ["23.55.106.89", "23.55.106.97"], "AAAA": ["2600:140f:a800::6011:a81a", "2600:140f:a800::6011:a818"], "CNAME": ["san5-ion.scene7.com.edgekey.net"], "MX": [], "NS": [], "TXT": []}, "dmarc": [], "cname_rcode": "NOERROR", "dangling_provider": null}

@@ -1,0 +1,1 @@
+{"dns_names":["boardpac.au.bank.in"],"hostname":"boardpac.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-01-20T23:59:59Z","not_before":"2026-01-21T00:00:00Z","org":"","sha256":"b1dbac08ba64ea5c2827f0bc3b0ae94c7550b2e0c4b87b836e4a91605b29d39c","signature_algorithm":"sha256WithRSAEncryption"}

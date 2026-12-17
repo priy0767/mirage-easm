@@ -1,0 +1,1 @@
+{"dns_names":["aubank.in","digiex-gitlab.aubank.in"],"hostname":"aubank.in","issuer":"Google Trust Services","key_bits":2048,"key_type":"RSA","not_after":"2026-12-18T05:12:54Z","not_before":"2026-09-19T04:14:47Z","org":"","sha256":"9c2a3f204871a5b2b2f6220928f31f192519fb7b195b8e6c714afd0d91374a69","signature_algorithm":"sha256WithRSAEncryption"}

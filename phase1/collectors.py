@@ -5,9 +5,12 @@ HARD GUARDRAILS:
 2. ZERO direct HTTP/TLS/TCP connections to bank hosts (`au.bank.in`, `aubank.in`, or subdomains).
 3. URLScan.io uses ONLY archived GET endpoints (`/api/v1/search/`, `/api/v1/result/{uuid}/`,
    `/dom/{uuid}/`, `/screenshots/{uuid}.png`). `POST /api/v1/scan` is strictly forbidden.
-4. When ``replay_mode=True``, collectors read ONLY from supplied fixtures or ``ReplayIndex`` and
+4. urlquery.net Public API v2 uses ONLY archived GET endpoints (`/public/v2/reports/search`,
+   `/public/v2/reports/related`, `/public/v2/reports/{report_id}`,
+   `/public/v2/reports/{report_id}/screenshot`). `/submissions` and `/monitoring/pages` are strictly forbidden.
+5. When ``replay_mode=True``, collectors read ONLY from supplied fixtures or ``ReplayIndex`` and
    never touch the network (fail-closed).
-5. Saved replay payloads match the exact input contracts expected by Phase 2 (`phase2/captures.py`)
+6. Saved replay payloads match the exact input contracts expected by Phase 2 (`phase2/captures.py`)
    and Phase 3 (`phase3/extract.py`).
 """
 from __future__ import annotations
@@ -41,7 +44,15 @@ _WAYBACK_API_HINT = re.compile(
 
 
 class ForbiddenEndpointError(PermissionError):
-    """Raised if code attempts to hit a forbidden active endpoint such as URLScan POST /scan."""
+    """Raised if code attempts to hit a forbidden active endpoint (e.g. URLScan /scan or urlquery /submissions)."""
+
+
+def _assert_not_forbidden_url(url: str) -> None:
+    low = url.lower()
+    if "urlscan.io" in low and "/api/v1/scan" in low:
+        raise ForbiddenEndpointError("URLScan POST /api/v1/scan is strictly forbidden in Mirage")
+    if "urlquery.net" in low and ("/submissions" in low or "/monitoring/pages" in low):
+        raise ForbiddenEndpointError("urlquery.net active submission/monitoring endpoints are strictly forbidden in Mirage")
 
 
 @dataclass
@@ -115,6 +126,7 @@ class IPIntel:
 
 @dataclass
 class ArchivedURLScan:
+    """Normalized archived web capture from URLScan.io or urlquery.net (Phase 2 & Phase 3 compatible)."""
     uuid: str
     page_host: str
     page_url: str
@@ -125,6 +137,8 @@ class ArchivedURLScan:
     observed_at: Optional[str] = None
     result_url: str = ""
     dom_url: str = ""
+    source_name: str = "urlscan"       # urlscan | urlquery
+    is_search_summary_only: bool = False
 
 
 @dataclass
@@ -150,8 +164,279 @@ def _infer_api_style(route: str, content_type: str = "") -> str:
     return "unknown"
 
 
+def _normalize_headers_any(raw_headers: Any) -> dict[str, str]:
+    """Normalize headers whether given as a dict or as a list of {name, value} / [k, v] pairs."""
+    if isinstance(raw_headers, dict):
+        return {str(k): str(v) for k, v in raw_headers.items() if k is not None}
+    out: dict[str, str] = {}
+    if isinstance(raw_headers, list):
+        for item in raw_headers:
+            if isinstance(item, dict):
+                k = item.get("name") or item.get("key")
+                v = item.get("value")
+                if k:
+                    out[str(k)] = "" if v is None else str(v)
+            elif isinstance(item, (list, tuple)) and len(item) >= 2:
+                out[str(item[0])] = str(item[1])
+    return out
+
+
+def _synthesize_urlscan_doc_from_search_hit(item: dict[str, Any], uuid: str, host: str) -> dict[str, Any]:
+    """Build a minimal Phase 2/3-compatible result_doc from a public URLScan /search/ hit when /result/ is 403."""
+    task = item.get("task") or {}
+    page = item.get("page") or {}
+    entry_url = str(task.get("url") or page.get("url") or f"https://{host}/")
+    final_url = str(page.get("url") or entry_url)
+    observed = task.get("time") or ""
+    status = page.get("status")
+    try:
+        status_int = int(status) if status is not None else 200
+    except (TypeError, ValueError):
+        status_int = 200
+    headers: dict[str, str] = {}
+    if page.get("server"):
+        headers["Server"] = str(page["server"])
+    if page.get("mimeType"):
+        headers["Content-Type"] = str(page["mimeType"])
+    if final_url and final_url != entry_url:
+        headers["Location"] = final_url
+
+    req_entry: dict[str, Any] = {
+        "request": {
+            "frameId": "F1",
+            "type": "Document",
+            "documentURL": final_url,
+            "request": {"url": final_url, "method": "GET"},
+        },
+        "response": {
+            "type": "Document",
+            "response": {
+                "url": final_url,
+                "status": status_int,
+                "headers": headers,
+            },
+        },
+    }
+    if final_url != entry_url:
+        req_entry["requests"] = [
+            {
+                "frameId": "F1", "type": "Document", "documentURL": entry_url,
+                "request": {"url": entry_url, "method": "GET"},
+            },
+            {
+                "frameId": "F1", "type": "Document", "documentURL": final_url,
+                "redirectResponse": {"url": entry_url, "status": 301},
+                "request": {"url": final_url, "method": "GET"},
+            },
+        ]
+
+    return {
+        "task": {"uuid": uuid, "url": entry_url, "domain": host, "time": observed},
+        "page": {
+            "domain": page.get("domain") or host,
+            "url": final_url,
+            "title": page.get("title") or "",
+            "status": str(status_int),
+            "server": page.get("server") or "",
+            "ip": page.get("ip") or "",
+            "asn": page.get("asn") or "",
+            "asnname": page.get("asnname") or "",
+        },
+        "data": {"requests": [req_entry]},
+        "_mirage_source": "urlscan_search_summary",
+    }
+
+
+def _urlquery_report_to_result_doc(
+    report: dict[str, Any],
+    *,
+    report_id: str,
+    fallback_host: str,
+    fallback_url: str,
+    observed_at: Optional[str],
+) -> tuple[dict[str, Any], Optional[str]]:
+    """Convert a urlquery.net v2 report JSON into the Phase 2/3 URLScan-compatible result_doc + optional DOM HTML."""
+    overview = report.get("overview") if isinstance(report.get("overview"), dict) else report
+    url_obj = overview.get("url") or report.get("url")
+    final_obj = overview.get("final_url") or overview.get("final") or report.get("final_url")
+
+    def _extract_url(val: Any) -> str:
+        if isinstance(val, str):
+            return val
+        if isinstance(val, dict):
+            return str(val.get("addr") or val.get("url") or val.get("raw") or "")
+        return ""
+
+    entry_url = _extract_url(url_obj) or fallback_url or f"https://{fallback_host}/"
+    final_url = _extract_url(final_obj) or entry_url
+    try:
+        final_host = normalize_hostname(urlsplit(final_url if "://" in final_url else f"https://{final_url}").hostname or fallback_host)
+    except (ValueError, IdentityError):
+        final_host = fallback_host
+
+    page_obj = overview.get("page") if isinstance(overview.get("page"), dict) else {}
+    title = str(overview.get("title") or page_obj.get("title") or report.get("title") or "")
+    status_raw = overview.get("status_code") or overview.get("status") or page_obj.get("status") or 200
+    try:
+        status_int = int(status_raw)
+    except (TypeError, ValueError):
+        status_int = 200
+
+    dom_html: Optional[str] = None
+    for dom_candidate in (
+        report.get("dom"),
+        (report.get("page") or {}).get("dom") if isinstance(report.get("page"), dict) else None,
+        (report.get("content") or {}).get("dom") if isinstance(report.get("content"), dict) else None,
+    ):
+        if isinstance(dom_candidate, str) and dom_candidate.strip():
+            dom_html = dom_candidate
+            break
+
+    normalized_reqs: list[dict[str, Any]] = []
+    seen_main_doc = False
+
+    # 1. HTTP transactions (`http` in urlquery v2 Report Document, or `transactions` / `requests`)
+    raw_http = (
+        report.get("http")
+        or report.get("http_transactions")
+        or report.get("transactions")
+        or (report.get("data") or {}).get("http")
+        or []
+    )
+    if isinstance(raw_http, dict):
+        raw_http = raw_http.get("transactions") or raw_http.get("items") or []
+
+    for idx, tx in enumerate(raw_http if isinstance(raw_http, list) else []):
+        if not isinstance(tx, dict):
+            continue
+        req_part = tx.get("request") if isinstance(tx.get("request"), dict) else tx
+        resp_part = tx.get("response") if isinstance(tx.get("response"), dict) else tx
+
+        tx_url = _extract_url(req_part.get("url") or tx.get("url") or resp_part.get("url"))
+        if not tx_url or not tx_url.startswith(("http://", "https://")):
+            continue
+        method = str(req_part.get("method") or tx.get("method") or "GET").upper()
+        tx_status = resp_part.get("status_code") or resp_part.get("status") or tx.get("status_code") or 200
+        try:
+            tx_status_int = int(tx_status)
+        except (TypeError, ValueError):
+            tx_status_int = 200
+        resp_headers = _normalize_headers_any(resp_part.get("headers") or tx.get("response_headers"))
+        ct = next((v.lower() for k, v in resp_headers.items() if k.lower() == "content-type"), "")
+        raw_rtype = str(tx.get("resource_type") or tx.get("type") or "").lower()
+        path_low = urlsplit(tx_url).path.lower()
+
+        if idx == 0 and not seen_main_doc:
+            rtype = "Document"
+            seen_main_doc = True
+        elif raw_rtype in ("script", "javascript") or path_low.endswith(".js") or "javascript" in ct:
+            rtype = "Script"
+        elif raw_rtype in ("xhr", "fetch") or "application/json" in ct or _WAYBACK_API_HINT.search(path_low):
+            rtype = "XHR"
+        elif raw_rtype == "document" or "text/html" in ct:
+            rtype = "Document"
+        else:
+            rtype = raw_rtype.capitalize() if raw_rtype else "Other"
+
+        body = resp_part.get("body") or tx.get("body") or ""
+        sha256_val = str(
+            resp_part.get("sha256") or tx.get("sha256")
+            or (resp_part.get("hash") or {}).get("sha256") if isinstance(resp_part.get("hash"), dict) else resp_part.get("hash") or ""
+        ).lower()
+
+        req_record: dict[str, Any] = {
+            "request": {
+                "frameId": "F1",
+                "type": rtype,
+                "documentURL": final_url,
+                "request": {"url": tx_url, "method": method},
+            },
+            "response": {
+                "type": rtype,
+                "hash": sha256_val if re.fullmatch(r"[0-9a-f]{64}", sha256_val) else "",
+                "response": {
+                    "url": tx_url,
+                    "status": tx_status_int,
+                    "headers": resp_headers,
+                },
+                "body": body if isinstance(body, str) else "",
+            },
+        }
+        if rtype == "Document" and tx_url == final_url and final_url != entry_url:
+            req_record["request"]["redirectResponse"] = {"url": entry_url, "status": 301}
+        normalized_reqs.append(req_record)
+
+    # 2. JavaScript section (`javascript` / `scripts` in urlquery v2 Report Document)
+    raw_js = report.get("javascript") or report.get("scripts") or []
+    if isinstance(raw_js, dict):
+        raw_js = raw_js.get("items") or raw_js.get("scripts") or []
+    seen_script_urls = {
+        (r.get("request", {}).get("request") or {}).get("url")
+        for r in normalized_reqs
+        if (r.get("request") or {}).get("type") == "Script"
+    }
+    for js_item in raw_js if isinstance(raw_js, list) else []:
+        if not isinstance(js_item, dict):
+            continue
+        js_url = _extract_url(js_item.get("url") or js_item.get("src"))
+        if not js_url or not js_url.startswith(("http://", "https://")) or js_url in seen_script_urls:
+            continue
+        seen_script_urls.add(js_url)
+        js_sha = str(js_item.get("sha256") or js_item.get("hash") or "").lower()
+        js_body = js_item.get("content") or js_item.get("code") or js_item.get("body") or ""
+        normalized_reqs.append({
+            "request": {
+                "frameId": "F1",
+                "type": "Script",
+                "documentURL": final_url,
+                "request": {"url": js_url, "method": "GET"},
+            },
+            "response": {
+                "type": "Script",
+                "hash": js_sha if re.fullmatch(r"[0-9a-f]{64}", js_sha) else "",
+                "response": {
+                    "url": js_url,
+                    "status": 200,
+                    "headers": {"Content-Type": "application/javascript"},
+                },
+                "body": js_body if isinstance(js_body, str) else "",
+            },
+        })
+
+    # Ensure at least one Document entry exists so Phase 2/3 can anchor the host
+    if not normalized_reqs:
+        hdrs: dict[str, str] = {}
+        if final_url != entry_url:
+            hdrs["Location"] = final_url
+        normalized_reqs.append({
+            "request": {
+                "frameId": "F1",
+                "type": "Document",
+                "documentURL": final_url,
+                "request": {"url": final_url, "method": "GET"},
+            },
+            "response": {
+                "type": "Document",
+                "response": {"url": final_url, "status": status_int, "headers": hdrs},
+            },
+        })
+
+    result_doc = {
+        "task": {"uuid": report_id, "url": entry_url, "domain": fallback_host, "time": observed_at or ""},
+        "page": {
+            "domain": final_host,
+            "url": final_url,
+            "title": title,
+            "status": str(status_int),
+        },
+        "data": {"requests": normalized_reqs},
+        "_mirage_source": "urlquery_v2",
+    }
+    return result_doc, dom_html
+
+
 def extract_apis_from_urlscan(doc: dict[str, Any], host: str) -> list[DiscoveredAPI]:
-    """Extract candidate REST/SOAP/GraphQL routes from archived URLScan XHR/Fetch & JS responses."""
+    """Extract candidate REST/SOAP/GraphQL routes from archived URLScan / urlquery XHR/Fetch & JS responses."""
     found: dict[str, DiscoveredAPI] = {}
     requests = (doc.get("data") or {}).get("requests") or []
     for entry in requests:
@@ -285,8 +570,7 @@ class PassiveCollector:
         return True
 
     def _live_http_get(self, url: str, headers: dict[str, str], timeout_s: float) -> bytes:
-        if "urlscan.io" in url and "/api/v1/scan" in url:
-            raise ForbiddenEndpointError("URLScan POST /api/v1/scan is strictly forbidden in Mirage")
+        _assert_not_forbidden_url(url)
         req_headers = {"User-Agent": self.config.user_agent, **headers}
         req = urllib.request.Request(url, headers=req_headers, method="GET")
         with urllib.request.urlopen(req, timeout=timeout_s) as resp:
@@ -324,8 +608,7 @@ class PassiveCollector:
         url: str,
         headers: Optional[dict[str, str]] = None,
     ) -> Optional[bytes]:
-        if "urlscan.io" in url and "/api/v1/scan" in url:
-            raise ForbiddenEndpointError("URLScan POST /api/v1/scan is strictly forbidden in Mirage")
+        _assert_not_forbidden_url(url)
         if not self._gate(source_key, target):
             return None
 
@@ -545,17 +828,19 @@ class PassiveCollector:
         """Query RIPEstat + Shodan InternetDB passively and classify static cloud CIDRs."""
         intel = IPIntel(ip=ip, cloud_provider=classify_ip_cloud(ip))
 
-        idb_url = f"https://internetdb.shodan.io/{urllib.parse.quote(ip)}"
-        idb_bytes = self._fetch_bytes(
-            source_key="shodan_internetdb", target=ip, cache_key=f"internetdb:{ip}", url=idb_url,
-        )
-        if idb_bytes:
-            try:
-                doc = json.loads(idb_bytes.decode("utf-8", "replace"))
-                if isinstance(doc, dict) and "ip" in doc:
-                    intel.internetdb = doc
-            except ValueError:
-                pass
+        # Shodan InternetDB is IPv4-only; skip IPv6 to avoid guaranteed HTTP 404 noise.
+        if ":" not in ip:
+            idb_url = f"https://internetdb.shodan.io/{urllib.parse.quote(ip)}"
+            idb_bytes = self._fetch_bytes(
+                source_key="shodan_internetdb", target=ip, cache_key=f"internetdb:{ip}", url=idb_url,
+            )
+            if idb_bytes:
+                try:
+                    doc = json.loads(idb_bytes.decode("utf-8", "replace"))
+                    if isinstance(doc, dict) and "ip" in doc:
+                        intel.internetdb = doc
+                except ValueError:
+                    pass
 
         ripe_url = f"https://stat.ripe.net/data/network-info/data.json?resource={urllib.parse.quote(ip)}&sourceapp=mirage-passive"
         ripe_bytes = self._fetch_bytes(
@@ -579,7 +864,14 @@ class PassiveCollector:
         return intel
 
     def fetch_urlscan_archives(self, query_domain: str) -> list[ArchivedURLScan]:
-        """Search archived URLScan captures and download archived Result JSON, DOM, and Screenshot."""
+        """Search archived URLScan captures.
+
+        * With URLSCAN_API_KEY (or in replay/fixture mode): fetches full /result/{uuid}/, /dom/{uuid}/,
+          and /screenshots/{uuid}.png.
+        * Without URLSCAN_API_KEY (anonymous mode): skips the key-gated /result/ and /dom/ endpoints
+          (avoiding HTTP 403s), keeps the /search/ metadata (page title, server header, redirects),
+          and STILL downloads the free archived /screenshots/{uuid}.png for visual pHash/dHash!
+        """
         search_url = f"https://urlscan.io/api/v1/search/?q=domain:{urllib.parse.quote(query_domain)}&size={self.config.max_urlscan_results}"
         headers = {}
         key = self.config.api_key("urlscan")
@@ -599,6 +891,7 @@ class PassiveCollector:
         results_meta = search_doc.get("results") or []
         archived: list[ArchivedURLScan] = []
         seen_hosts: set[str] = set()
+        http_fixtures = self.fixtures.get("http") or {}
 
         for item in results_meta[: self.config.max_urlscan_results]:
             task = item.get("task") or {}
@@ -616,29 +909,46 @@ class PassiveCollector:
             seen_hosts.add(host)
 
             result_url = f"https://urlscan.io/api/v1/result/{uuid}/"
-            res_bytes = self._fetch_bytes(
-                source_key="urlscan", target=host, cache_key=f"urlscan_result:{uuid}",
-                url=result_url, headers=headers,
-            )
-            if not res_bytes:
-                continue
-            try:
-                res_doc = json.loads(res_bytes.decode("utf-8", "replace"))
-            except ValueError:
-                continue
-            if not isinstance(res_doc, dict):
-                continue
-
             dom_url = f"https://urlscan.io/dom/{uuid}/"
-            dom_bytes = self._fetch_bytes(
-                source_key="urlscan", target=host, cache_key=f"urlscan_dom:{uuid}",
-                url=dom_url, headers=headers,
+            res_doc: Optional[dict[str, Any]] = None
+            dom_html: Optional[str] = None
+            is_summary_only = False
+
+            # Only fetch key-gated /result/ and /dom/ when an API key, fixture, or replay cache entry exists
+            can_fetch_full = bool(
+                key
+                or self.replay_mode
+                or f"urlscan_result:{uuid}" in http_fixtures
+                or self.replay_index.get(f"urlscan_result:{uuid}") is not None
             )
-            dom_html = dom_bytes.decode("utf-8", "replace") if dom_bytes else None
+            if can_fetch_full:
+                res_bytes = self._fetch_bytes(
+                    source_key="urlscan", target=host, cache_key=f"urlscan_result:{uuid}",
+                    url=result_url, headers=headers,
+                )
+                if res_bytes:
+                    try:
+                        parsed = json.loads(res_bytes.decode("utf-8", "replace"))
+                        if isinstance(parsed, dict):
+                            res_doc = parsed
+                    except ValueError:
+                        res_doc = None
+
+                if res_doc is not None:
+                    dom_bytes = self._fetch_bytes(
+                        source_key="urlscan", target=host, cache_key=f"urlscan_dom:{uuid}",
+                        url=dom_url, headers=headers,
+                    )
+                    dom_html = dom_bytes.decode("utf-8", "replace") if dom_bytes else None
+
+            # Graceful anonymous fallback: never discard the capture when /result/ is gated!
+            if res_doc is None:
+                res_doc = _synthesize_urlscan_doc_from_search_hit(item, uuid, host)
+                is_summary_only = True
 
             shot_bytes: Optional[bytes] = None
             if self.config.enable_screenshots:
-                shot_url = f"https://urlscan.io/screenshots/{uuid}.png"
+                shot_url = str(item.get("screenshot") or f"https://urlscan.io/screenshots/{uuid}.png")
                 shot_bytes = self._fetch_bytes(
                     source_key="urlscan", target=host, cache_key=f"urlscan_shot:{uuid}",
                     url=shot_url, headers=headers,
@@ -659,8 +969,150 @@ class PassiveCollector:
                 observed_at=observed,
                 result_url=result_url,
                 dom_url=dom_url,
+                source_name="urlscan",
+                is_search_summary_only=is_summary_only,
             ))
         return archived
+
+    def fetch_urlquery_archives(self, query_domain: str) -> list[ArchivedURLScan]:
+        """Strictly passive archived lookups via urlquery.net Public API v2 (`URLQUERY_API_KEY`).
+
+        Uses ONLY read-only GET endpoints:
+          * GET /public/v2/reports/search?query=url.domain:{domain}&limit={N}
+          * GET /public/v2/reports/related?value={domain}&limit={N}   (fallback)
+          * GET /public/v2/reports/{report_id}
+          * GET /public/v2/reports/{report_id}/screenshot
+        NEVER calls POST /public/v2/submissions.
+        """
+        api_key = self.config.api_key("urlquery")
+        http_fixtures = self.fixtures.get("http") or {}
+        has_fixture = f"urlquery_search:{query_domain}" in http_fixtures or f"urlquery_related:{query_domain}" in http_fixtures
+        has_cached = (
+            self.replay_index.get(f"urlquery_search:{query_domain}") is not None
+            or self.replay_index.get(f"urlquery_related:{query_domain}") is not None
+        )
+        if not api_key and not has_fixture and not (self.replay_mode and has_cached):
+            return []
+
+        headers = {"x-apikey": api_key} if api_key else {}
+        limit = self.config.max_urlquery_reports
+        q = urllib.parse.quote(f"url.domain:{query_domain}")
+        search_url = f"https://api.urlquery.net/public/v2/reports/search?query={q}&limit={limit}"
+        raw_search = self._fetch_bytes(
+            source_key="urlquery", target=query_domain, cache_key=f"urlquery_search:{query_domain}",
+            url=search_url, headers=headers,
+        )
+
+        items: list[dict[str, Any]] = []
+        if raw_search:
+            items = self._extract_urlquery_items(raw_search)
+
+        # Fallback to /reports/related if /reports/search returned nothing
+        if not items:
+            rel_url = f"https://api.urlquery.net/public/v2/reports/related?value={urllib.parse.quote(query_domain)}&limit={limit}"
+            raw_rel = self._fetch_bytes(
+                source_key="urlquery", target=query_domain, cache_key=f"urlquery_related:{query_domain}",
+                url=rel_url, headers=headers,
+            )
+            if raw_rel:
+                items = self._extract_urlquery_items(raw_rel)
+
+        archived: list[ArchivedURLScan] = []
+        seen_hosts: set[str] = set()
+
+        for item in items[:limit]:
+            report_id = str(item.get("report_id") or item.get("id") or item.get("uuid") or "").strip()
+            if not report_id:
+                continue
+            url_val = item.get("url")
+            raw_url = url_val.get("addr") if isinstance(url_val, dict) else (url_val or "")
+            raw_domain = (
+                item.get("domain")
+                or (url_val.get("domain") if isinstance(url_val, dict) else None)
+                or (urlsplit(str(raw_url)).hostname if "://" in str(raw_url) else None)
+                or query_domain
+            )
+            try:
+                host = normalize_hostname(str(raw_domain))
+            except IdentityError:
+                continue
+            if host in seen_hosts:
+                continue
+            seen_hosts.add(host)
+
+            report_url = f"https://api.urlquery.net/public/v2/reports/{urllib.parse.quote(report_id)}"
+            rep_bytes = self._fetch_bytes(
+                source_key="urlquery", target=host, cache_key=f"urlquery_report:{report_id}",
+                url=report_url, headers=headers,
+            )
+            rep_doc: dict[str, Any] = dict(item)
+            if rep_bytes:
+                try:
+                    parsed = json.loads(rep_bytes.decode("utf-8", "replace"))
+                    if isinstance(parsed, dict):
+                        rep_doc = parsed.get("data") if isinstance(parsed.get("data"), dict) else parsed
+                except ValueError:
+                    pass
+
+            observed = str(
+                rep_doc.get("date")
+                or (rep_doc.get("overview") or {}).get("date")
+                or item.get("date")
+                or item.get("created_at")
+                or ""
+            ) or None
+            result_doc, dom_html = _urlquery_report_to_result_doc(
+                rep_doc,
+                report_id=report_id,
+                fallback_host=host,
+                fallback_url=str(raw_url or f"https://{host}/"),
+                observed_at=observed,
+            )
+
+            shot_bytes: Optional[bytes] = None
+            if self.config.enable_screenshots:
+                shot_url = f"https://api.urlquery.net/public/v2/reports/{urllib.parse.quote(report_id)}/screenshot"
+                shot_bytes = self._fetch_bytes(
+                    source_key="urlquery", target=host, cache_key=f"urlquery_shot:{report_id}",
+                    url=shot_url, headers=headers,
+                )
+
+            archived.append(ArchivedURLScan(
+                uuid=report_id,
+                page_host=host,
+                page_url=str((result_doc.get("task") or {}).get("url") or f"https://{host}/"),
+                result_doc=result_doc,
+                dom_html=dom_html,
+                screenshot_bytes=shot_bytes,
+                observed_at=observed,
+                result_url=report_url,
+                dom_url=f"https://api.urlquery.net/public/v2/reports/dom/{report_id}",
+                source_name="urlquery",
+                is_search_summary_only=False,
+            ))
+
+        return archived
+
+    @staticmethod
+    def _extract_urlquery_items(raw: bytes) -> list[dict[str, Any]]:
+        try:
+            doc = json.loads(raw.decode("utf-8", "replace"))
+        except ValueError:
+            return []
+        if isinstance(doc, list):
+            return [x for x in doc if isinstance(x, dict)]
+        if not isinstance(doc, dict):
+            return []
+        for container in (
+            (doc.get("data") or {}).get("items") if isinstance(doc.get("data"), dict) else None,
+            doc.get("reports"),
+            doc.get("items"),
+            doc.get("results"),
+            doc.get("data") if isinstance(doc.get("data"), list) else None,
+        ):
+            if isinstance(container, list):
+                return [x for x in container if isinstance(x, dict)]
+        return []
 
     def fetch_wayback_cdx(self, domain: str) -> tuple[list[dict[str, str]], Optional[bytes], str]:
         """Query Wayback CDX API passively for historical subdomains and archived endpoints."""

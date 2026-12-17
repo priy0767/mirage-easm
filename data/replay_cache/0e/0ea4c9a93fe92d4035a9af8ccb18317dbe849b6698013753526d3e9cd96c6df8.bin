@@ -1,0 +1,1 @@
+{"dns_names":["web-api.au.bank.in"],"hostname":"web-api.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-01-05T23:59:59Z","not_before":"2026-01-06T00:00:00Z","org":"","sha256":"1b872a79d833191ae108ecc7451781bc3e5a8580671a90e1c7f2cdf425155c16","signature_algorithm":"sha256WithRSAEncryption"}

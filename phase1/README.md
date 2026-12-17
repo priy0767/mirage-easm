@@ -26,3 +26,14 @@ python -m phase1 --scan-id au-demo-01 --scope au_bank_real --replay --bundled-fi
 # 4. Live 100% passive discovery against real AU Small Finance Bank
 python -m phase1 --scan-id au-live-01 --scope au_bank_real --ai-mode auto
 ```
+
+## Passive Web-Archive Keys (Optional, Recommended)
+* **urlquery.net Public API v2 (passive archived reports & screenshots):**
+  ```powershell
+  $env:URLQUERY_API_KEY = "your-urlquery-api-key"
+  ```
+  Strictly uses read-only `GET /public/v2/reports/search`, `GET /public/v2/reports/{id}`, and `GET /public/v2/reports/{id}/screenshot`. `POST /public/v2/submissions` is hard-blocked.
+* **URLScan.io (archived search + free screenshots work anonymously; full `/result/` & `/dom/` unlock once your key is active):**
+  ```powershell
+  $env:URLSCAN_API_KEY = "your-urlscan-api-key"
+  ```

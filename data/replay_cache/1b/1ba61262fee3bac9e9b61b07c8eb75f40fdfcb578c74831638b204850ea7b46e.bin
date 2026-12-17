@@ -1,0 +1,1 @@
+{"dns_names":["sr.au.bank.in"],"hostname":"sr.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2027-01-04T23:59:59Z","not_before":"2026-01-05T00:00:00Z","org":"","sha256":"0ec72cf16c6061100587e9d40dfb84d5b8b2925af445aad7602491e5bc0a12aa","signature_algorithm":"sha256WithRSAEncryption"}

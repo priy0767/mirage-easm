@@ -1,0 +1,1 @@
+{"dns_names":["mcard.au.bank.in"],"hostname":"mcard.au.bank.in","issuer":"DigiCert","key_bits":2048,"key_type":"RSA","not_after":"2026-12-22T23:59:59Z","not_before":"2025-12-23T00:00:00Z","org":"","sha256":"bb95da50b061936334ee7e63801d43d92916b274c98bf0c7cf36857d1ca246de","signature_algorithm":"sha256WithRSAEncryption"}

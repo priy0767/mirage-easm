@@ -1,0 +1,1 @@
+{"cname_rcode":null,"dangling_provider":null,"dmarc":["v=DMARC1; p=quarantine"],"name":"aubank.in","rcode":"NOERROR","records":{"A":["104.18.12.34"],"AAAA":[],"CNAME":[],"MX":["aubank-in.mail.protection.outlook.com"],"NS":["ns1.cloudflare.com"],"TXT":["v=spf1 include:spf.protection.outlook.com ~all"]}}
