@@ -1,0 +1,232 @@
+{
+ "source": "https://github.com/EdOverflow/can-i-take-over-xyz (fingerprints.json)",
+ "license": "CC BY 4.0",
+ "modified": "filtered to vulnerable entries with a CNAME; fields trimmed",
+ "rules": [
+  {
+   "service": "AWS/Elastic Beanstalk",
+   "cname": [
+    "elasticbeanstalk.com"
+   ],
+   "nxdomain": true,
+   "fingerprint": "NXDOMAIN"
+  },
+  {
+   "service": "AWS/S3",
+   "cname": [
+    "s3.amazonaws.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "The specified bucket does not exist"
+  },
+  {
+   "service": "Agile CRM",
+   "cname": [
+    "agilecrm.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "Sorry, this page is no longer available."
+  },
+  {
+   "service": "Airee.ru",
+   "cname": [
+    "airee.ru"
+   ],
+   "nxdomain": false,
+   "fingerprint": "\u041e\u0448\u0438\u0431\u043a\u0430 402. \u0421\u0435\u0440\u0432\u0438\u0441 \u0410\u0439\u0440\u0438.\u0440\u0444 \u043d\u0435 \u043e\u043f\u043b\u0430\u0447\u0435\u043d"
+  },
+  {
+   "service": "Anima",
+   "cname": [
+    "animaapp.io"
+   ],
+   "nxdomain": false,
+   "fingerprint": "The page you were looking for does not exist."
+  },
+  {
+   "service": "Bitbucket",
+   "cname": [
+    "bitbucket.io"
+   ],
+   "nxdomain": false,
+   "fingerprint": "Repository not found"
+  },
+  {
+   "service": "Discourse",
+   "cname": [
+    "trydiscourse.com"
+   ],
+   "nxdomain": true,
+   "fingerprint": "NXDOMAIN"
+  },
+  {
+   "service": "Gemfury",
+   "cname": [
+    "furyns.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "404: This page could not be found."
+  },
+  {
+   "service": "Ghost",
+   "cname": [
+    "ghost.io"
+   ],
+   "nxdomain": false,
+   "fingerprint": "Site unavailable\\.&#124;Failed to resolve DNS path for this host"
+  },
+  {
+   "service": "HatenaBlog",
+   "cname": [
+    "hatenablog.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "404 Blog is not found"
+  },
+  {
+   "service": "Help Juice",
+   "cname": [
+    "helpjuice.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "We could not find what you're looking for."
+  },
+  {
+   "service": "Help Scout",
+   "cname": [
+    "helpscoutdocs.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "No settings were found for this company:"
+  },
+  {
+   "service": "Helprace",
+   "cname": [
+    "helprace.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "HTTP_STATUS=301"
+  },
+  {
+   "service": "JetBrains",
+   "cname": [
+    "youtrack.cloud"
+   ],
+   "nxdomain": false,
+   "fingerprint": "is not a registered InCloud YouTrack"
+  },
+  {
+   "service": "LaunchRock",
+   "cname": [
+    "launchrock.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "HTTP_STATUS=500"
+  },
+  {
+   "service": "Microsoft Azure",
+   "cname": [
+    "cloudapp.net",
+    "cloudapp.azure.com",
+    "azurewebsites.net",
+    "blob.core.windows.net",
+    "cloudapp.azure.com",
+    "azure-api.net",
+    "azurehdinsight.net",
+    "azureedge.net",
+    "azurecontainer.io",
+    "database.windows.net",
+    "azuredatalakestore.net",
+    "search.windows.net",
+    "azurecr.io",
+    "redis.cache.windows.net",
+    "azurehdinsight.net",
+    "servicebus.windows.net",
+    "visualstudio.com"
+   ],
+   "nxdomain": true,
+   "fingerprint": "NXDOMAIN"
+  },
+  {
+   "service": "Ngrok",
+   "cname": [
+    "ngrok.io"
+   ],
+   "nxdomain": false,
+   "fingerprint": "Tunnel .*.ngrok.io not found"
+  },
+  {
+   "service": "Readme.io",
+   "cname": [
+    "readme.io"
+   ],
+   "nxdomain": false,
+   "fingerprint": "The creators of this project are still working on making everything perfect!"
+  },
+  {
+   "service": "SmartJobBoard",
+   "cname": [
+    "52.16.160.97"
+   ],
+   "nxdomain": false,
+   "fingerprint": "This job board website is either expired or its domain name is invalid."
+  },
+  {
+   "service": "Strikingly",
+   "cname": [
+    "s.strikinglydns.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "PAGE NOT FOUND."
+  },
+  {
+   "service": "Surge.sh",
+   "cname": [
+    "na-west1.surge.sh"
+   ],
+   "nxdomain": false,
+   "fingerprint": "project not found"
+  },
+  {
+   "service": "SurveySparrow",
+   "cname": [
+    "surveysparrow.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "Account not found."
+  },
+  {
+   "service": "Uberflip",
+   "cname": [
+    "read.uberflip.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "The URL you've accessed does not provide a hub."
+  },
+  {
+   "service": "Uptimerobot",
+   "cname": [
+    "stats.uptimerobot.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "page not found"
+  },
+  {
+   "service": "Wordpress",
+   "cname": [
+    "wordpress.com"
+   ],
+   "nxdomain": false,
+   "fingerprint": "Do you want to register .*.wordpress.com?"
+  },
+  {
+   "service": "Worksites",
+   "cname": [
+    "worksites.net",
+    "69.164.223.206"
+   ],
+   "nxdomain": false,
+   "fingerprint": "Hello! Sorry, but the website you&rsquo;re looking for doesn&rsquo;t exist."
+  }
+ ]
+}

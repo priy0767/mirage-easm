@@ -1,0 +1,27 @@
+{
+ "vendors": {
+  "razorpay.com": ["Razorpay", "payment"], "billdesk.com": ["BillDesk", "payment"], "payu.in": ["PayU", "payment"],
+  "ccavenue.com": ["CCAvenue", "payment"], "cashfree.com": ["Cashfree", "payment"], "juspay.in": ["Juspay", "payment"],
+  "hyperverge.co": ["HyperVerge", "kyc"], "idfy.com": ["IDfy", "kyc"], "digio.in": ["Digio", "kyc"], "signzy.com": ["Signzy", "kyc"],
+  "cloudflare.com": ["Cloudflare", "cdn_waf"], "akamai.net": ["Akamai", "cdn_waf"], "cloudfront.net": ["Amazon CloudFront", "cdn_waf"],
+  "fastly.net": ["Fastly", "cdn_waf"], "incapdns.net": ["Imperva", "cdn_waf"], "jsdelivr.net": ["jsDelivr", "cdn_waf"],
+  "amazonaws.com": ["Amazon Web Services", "cloud"], "azure.com": ["Microsoft Azure", "cloud"], "google.com": ["Google", "cloud"],
+  "salesforce.com": ["Salesforce", "crm_chat"], "freshchat.com": ["Freshchat", "crm_chat"], "zendesk.com": ["Zendesk", "crm_chat"],
+  "haptik.ai": ["Haptik", "crm_chat"],
+  "google-analytics.com": ["Google Analytics", "analytics"], "googletagmanager.com": ["Google Tag Manager", "analytics"],
+  "hotjar.com": ["Hotjar", "analytics"], "clarity.ms": ["Microsoft Clarity", "analytics"], "moengage.com": ["MoEngage", "analytics"],
+  "webengage.com": ["WebEngage", "analytics"], "clevertap.com": ["CleverTap", "analytics"],
+  "outlook.com": ["Microsoft 365 Mail", "email"], "sendgrid.net": ["Twilio SendGrid", "email"], "amazonses.com": ["Amazon SES", "email"],
+  "mailgun.org": ["Mailgun", "email"], "pphosted.com": ["Proofpoint", "email"], "mimecast.com": ["Mimecast", "email"]
+ },
+ "aliases": {
+  "cloudflare.net": "cloudflare.com", "akamaiedge.net": "akamai.net", "edgekey.net": "akamai.net", "edgesuite.net": "akamai.net",
+  "akam.net": "akamai.net", "azureedge.net": "azure.com", "azurewebsites.net": "azure.com", "windows.net": "azure.com",
+  "cloudapp.net": "azure.com", "impervadns.net": "incapdns.net", "force.com": "salesforce.com"
+ },
+ "alias_patterns": [["^awsdns-\\d+\\.(com|net|org|co\\.uk)$", "amazonaws.com"], ["^azure-dns\\.(com|net|org|info)$", "azure.com"]],
+ "asn_holders": [["AMAZON", "amazonaws.com"], ["CLOUDFLARE", "cloudflare.com"], ["AKAMAI", "akamai.net"],
+                 ["MICROSOFT", "azure.com"], ["GOOGLE", "google.com"], ["FASTLY", "fastly.net"]],
+ "link_noise_domains": ["facebook.com", "twitter.com", "x.com", "linkedin.com", "youtube.com", "instagram.com", "wikipedia.org",
+                        "w3.org", "schema.org", "rbi.org.in", "sebi.gov.in", "googleapis.com", "gstatic.com", "reactjs.org", "github.com"]
+}

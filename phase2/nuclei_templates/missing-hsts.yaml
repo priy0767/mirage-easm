@@ -1,0 +1,14 @@
+id: mirage-missing-hsts
+info:
+  name: "HTML response without Strict-Transport-Security"
+  author: mirage
+  severity: low
+  metadata:
+    category: http_header
+http:
+  - method: GET
+    path: ["{{BaseURL}}"]
+    matchers:
+      - type: dsl
+        dsl:
+          - "status_code == 200 && contains(tolower(content_type), 'text/html') && !regex('(?i)strict[-_]transport[-_]security', all_headers)"
