@@ -11,7 +11,7 @@ import sqlite3
 from pathlib import Path
 from typing import Any, Optional
 
-from pydantic import BaseModel
+from pydantic import AliasChoices, BaseModel, Field
 
 from db import DEFAULT_DB_PATH, open_db
 from phase5.compliance import build_compliance_packs
@@ -39,7 +39,9 @@ else:
 
 
 class OwnerQuestionResolveRequest(BaseModel):
-    owner_response: str
+    owner_response: str = Field(
+        validation_alias=AliasChoices("owner_response", "response")
+    )
     new_finding_status: Optional[str] = None
 
 
@@ -278,7 +280,8 @@ def create_phase5_app(
             conn.close()
 
     @app.post("/api/v1/sandbox/closed-loop-demo")
-    def sandbox_demo(req: ClosedLoopDemoRequest) -> dict[str, Any]:
+    def sandbox_demo(req: Optional[ClosedLoopDemoRequest] = None) -> dict[str, Any]:
+        req = req or ClosedLoopDemoRequest()
         conn = _conn()
         try:
             return run_closed_loop_demo(
