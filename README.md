@@ -5,7 +5,7 @@
 Mirage is a passive-first External Attack Surface Management (EASM) and third-/fourth-party supply-chain intelligence platform built for banking infrastructure. Findings are linked to SHA-256 evidence records (`[ev_...]`), access is controlled through server-side role-based permissions, and the platform uses a signed scope policy to help prevent actions outside the approved assessment scope.
 
 - **Live Cloud Console (Render — Deterministic SQLite Mode):** https://mirage-easm.onrender.com/phase1
-- **Demo Video:** Add your Unlisted YouTube or Google Drive link here once uploaded.
+- **Demo Video:** [Watch Demo Video](https://drive.google.com/file/d/1ye8MFUHh_hjwzgk9PtrKoANPsCgxm500)
 - **Author:** Priyanshu Soni · Team Altai
 
 ---
