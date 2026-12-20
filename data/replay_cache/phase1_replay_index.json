@@ -704,6 +704,13 @@
     },
     "sha256": "b681934d6761dcb76e3c4ec9f9ee3c72e677c0d12f1d992f6c330f9361701eef"
   },
+  "urlscan_shot:01a2076d-ef72-77ae-b778-ba8d5c33a72b": {
+    "meta": {
+      "source": "urlscan",
+      "url": "https://urlscan.io/screenshots/01a2076d-ef72-77ae-b778-ba8d5c33a72b.png"
+    },
+    "sha256": "cd73a00c9901241a1dca2ea1700f66a1044648e0efab94bee0a7138e4da2457c"
+  },
   "urlscan_shot:01a20863-4acb-76c7-9313-1a8bd7ee990b": {
     "meta": {
       "source": "urlscan",
@@ -773,5 +780,12 @@
       "url": "https://urlscan.io/screenshots/01a27d98-2d61-77c6-9810-6cb9a14368ed.png"
     },
     "sha256": "035059b7e5b0495e896350a05b1de7e2e0d7495296666ff90fdca130166b5762"
+  },
+  "wayback:aubank.in": {
+    "meta": {
+      "source": "wayback_cdx",
+      "url": "https://web.archive.org/cdx/search/cdx?url=*.aubank.in/*&output=json&fl=original,timestamp,statuscode,mimetype&collapse=urlkey&limit=200"
+    },
+    "sha256": "e833a9a036bcf99366ff1b8a2495f170dca2e312bd9f20b2dbed842a2862b4e0"
   }
 }

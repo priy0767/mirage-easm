@@ -1,0 +1,272 @@
+{
+  "scan_id": "au-bank-in-1219-164120",
+  "track_a_benchmarks": null,
+  "track_b_passive_audit": {
+    "eval_run_id": "eval_bd18e07848128e",
+    "eval_mode": "au_bank_passive_audit",
+    "scan_id": "au-bank-in-1219-164120",
+    "scope_id": "au_bank_real",
+    "scope_mode": "passive_readonly",
+    "coverage": {
+      "total_assets_in_scope": 169,
+      "bank_fqdns_discovered": 97,
+      "bank_fqdns_corroborated_ge2_groups": 21,
+      "coverage_ratio": 0.2165,
+      "evidenced_assets_corroboration_ratio": 0.3816,
+      "dual_apex_breakdown": {
+        "au.bank.in": 47,
+        "aubank.in": 34,
+        "razorpay.com": 16
+      },
+      "ownership_breakdown": {
+        "CONFIRMED_OWNED": 14,
+        "SHADOW_CANDIDATE": 83
+      },
+      "environment_breakdown": {
+        "prod": 96,
+        "unknown": 1
+      },
+      "migrated_to_aliases": 0,
+      "evidence_source_groups": {
+        "ct_logs": 66,
+        "dns_records": 91,
+        "ip_asn": 8,
+        "urlscan_render": 5,
+        "cti_feed": 15,
+        "darkweb_cti": 7
+      },
+      "vendors": {
+        "total": 13,
+        "tier3": 12,
+        "tier4": 1
+      },
+      "policy_compliance_proof": {
+        "total_audit_log_entries": 54,
+        "active_operational_actions_allowed": 0,
+        "blocked_policy_attempts_logged": 0,
+        "zero_active_packets_proven": true
+      }
+    },
+    "freshness": {
+      "reference_timestamp": "2026-12-19T16:44:44Z",
+      "evidence_records_audited": 192,
+      "overall_p50_hours": 0.052,
+      "overall_p95_hours": 0.055,
+      "capture_p50_hours": 0.053,
+      "capture_p95_hours": 0.055,
+      "capture_sla_hours": 168.0,
+      "feed_p50_hours": 0.025,
+      "feed_p95_hours": 0.026,
+      "feed_sla_hours": 24.0,
+      "stale_evidence_count": 4,
+      "stale_evidence_sample": [
+        {
+          "evidence_id": "ev_d70ea76818d4854d2441db39",
+          "source_name": "urlscan",
+          "source_group": "urlscan_render",
+          "age_hours": 553.1,
+          "sla_hours": 168.0
+        },
+        {
+          "evidence_id": "ev_07902792e17ad5de2160e0c0",
+          "source_name": "urlscan",
+          "source_group": "urlscan_render",
+          "age_hours": 553.1,
+          "sla_hours": 168.0
+        },
+        {
+          "evidence_id": "ev_62d4f375a477067467e1e171",
+          "source_name": "urlscan",
+          "source_group": "urlscan_render",
+          "age_hours": 603.66,
+          "sla_hours": 168.0
+        },
+        {
+          "evidence_id": "ev_5c30fed113bd235f01e2256a",
+          "source_name": "ransomware_live",
+          "source_group": "darkweb_cti",
+          "age_hours": 29809.7,
+          "sla_hours": 168.0
+        }
+      ],
+      "by_source_group": {
+        "ct_logs": {
+          "count": 66,
+          "p50_hours": 0.055,
+          "p95_hours": 0.055
+        },
+        "cti_feed": {
+          "count": 15,
+          "p50_hours": 0.025,
+          "p95_hours": 0.026
+        },
+        "darkweb_cti": {
+          "count": 7,
+          "p50_hours": 0.007,
+          "p95_hours": 20866.793
+        },
+        "dns_records": {
+          "count": 91,
+          "p50_hours": 0.051,
+          "p95_hours": 0.054
+        },
+        "ip_asn": {
+          "count": 8,
+          "p50_hours": 0.045,
+          "p95_hours": 0.045
+        },
+        "urlscan_render": {
+          "count": 5,
+          "p50_hours": 553.102,
+          "p95_hours": 593.552
+        }
+      }
+    },
+    "grounding": {
+      "scan_id": "au-bank-in-1219-164120",
+      "total_citations_checked": 101,
+      "valid_citations": 101,
+      "citation_grounding_rate": 1.0,
+      "llm_json_outputs_checked": 29,
+      "llm_json_schema_valid": 29,
+      "fabricated_cves_detected": [],
+      "violation_count": 0,
+      "violations": [],
+      "table_summary": {
+        "technologies": {
+          "rows": 10,
+          "citations": 10,
+          "valid_citations": 10
+        },
+        "vulnerabilities": {
+          "rows": 0,
+          "citations": 0,
+          "valid_citations": 0
+        },
+        "misconfigurations": {
+          "rows": 8,
+          "citations": 8,
+          "valid_citations": 8
+        },
+        "vendors": {
+          "rows": 13,
+          "citations": 13,
+          "valid_citations": 13
+        },
+        "script_inventory": {
+          "rows": 0,
+          "citations": 0,
+          "valid_citations": 0
+        },
+        "graph_edges": {
+          "rows": 15,
+          "citations": 15,
+          "valid_citations": 15
+        },
+        "ioc_enrichments": {
+          "rows": 3,
+          "citations": 3,
+          "valid_citations": 3
+        },
+        "darkweb_mentions": {
+          "rows": 7,
+          "citations": 7,
+          "valid_citations": 7
+        },
+        "infostealer_telemetry": {
+          "rows": 4,
+          "citations": 4,
+          "valid_citations": 4
+        },
+        "drift_events": {
+          "rows": 1,
+          "citations": 1,
+          "valid_citations": 1
+        },
+        "prioritized_findings": {
+          "rows": 22,
+          "citations": 24,
+          "valid_citations": 24
+        },
+        "owner_questions": {
+          "rows": 16,
+          "citations": 16,
+          "valid_citations": 16
+        }
+      },
+      "passed_100pct_grounding": true
+    },
+    "performance": {
+      "wall_clock_sec": 14.1762,
+      "peak_ram_mb": 2554.12,
+      "profiler_backend": "psutil",
+      "sqlite_size_mb": 1.957,
+      "live_llm_throughput": {
+        "endpoint": "http://127.0.0.1:8080",
+        "latency_sec": 14.162,
+        "completion_tokens": 29,
+        "tokens_per_sec": 2.05
+      }
+    },
+    "scorecard": {
+      "zero_active_packets": {
+        "value": true,
+        "pass": true
+      },
+      "coverage_ratio": {
+        "value": 0.2165,
+        "pass": false
+      },
+      "capture_freshness_p50_hrs": {
+        "value": 0.053,
+        "pass": true
+      },
+      "feed_freshness_p50_hrs": {
+        "value": 0.025,
+        "pass": true
+      },
+      "citation_grounding_rate": {
+        "value": 1.0,
+        "pass": true
+      },
+      "peak_ram_mb": {
+        "value": 2554.12,
+        "pass": true
+      }
+    },
+    "ai_status": {
+      "mode": "live",
+      "ner": "securebert2-ner-onnx",
+      "biencoder": "securebert2-biencoder-onnx",
+      "llm": "llama-server",
+      "is_mock": false,
+      "degraded_components": []
+    },
+    "executed_at": "2026-12-20T03:59:00Z"
+  },
+  "usability_trial": null,
+  "replay_bundle": {
+    "bundle_path": "data\\phase6_exports\\au-bank-in-1219-164120_replay_bundle.json",
+    "runbook_path": "data\\phase6_exports\\au-bank-in-1219-164120_judge_demo_runbook.md",
+    "bundle_sha256": "405002f78a24415175c6deed64b373a40eb2abe3543bb8ea0afe29d27a21b2b4",
+    "offline_resilient": true,
+    "counts": {
+      "assets": 169,
+      "vendors": 13,
+      "graph_nodes": 16,
+      "graph_edges": 15,
+      "prioritized_findings": 22,
+      "owner_questions": 16
+    }
+  },
+  "ai_status": {
+    "mode": "live",
+    "ner": "securebert2-ner-onnx",
+    "biencoder": "securebert2-biencoder-onnx",
+    "llm": "llama-server",
+    "is_mock": false,
+    "degraded_components": []
+  },
+  "executed_at": "2026-12-20T03:59:00Z",
+  "report_markdown": "# Mirage Phase 6 Validation & Demonstration Report (`au-bank-in-1219-164120`)\n\n- **Generated (UTC):** 2026-12-20T03:59:00Z\n- **AI Engine:** mode=`live`, llm=`llama-server`, is_mock=`False`\n\n## Track B \u2014 Real AU Bank Passive Telemetry Audit (`au-bank-in-1219-164120`)\n- **Eval Run ID:** `eval_bd18e07848128e` (`au_bank_real` / `passive_readonly`)\n- **Zero Active Packets Proof:** `zero_active_packets_proven=True` (`54` audit rows, `0` blocked attempts)\n- **Surface Coverage:** `21/97` bank FQDNs corroborated by >=2 independent source groups (`coverage_ratio=0.2165`); dual-apex={'au.bank.in': 47, 'aubank.in': 34, 'razorpay.com': 16}; vendors={'total': 13, 'tier3': 12, 'tier4': 1}\n- **Freshness SLA:** Capture p50=0.053h / p95=0.055h (SLA <= 168.0h); Feed p50=0.025h / p95=0.026h (SLA <= 24.0h); stale=4\n- **100% Evidence Grounding Audit:** `101/101` valid SQLite citations (`rate=1.0`, violations=0, passed=`True`)\n- **Performance Profile:** wall_clock=14.1762s, peak_ram=2554.12 MB (`psutil`), sqlite_size=1.957 MB, live_llm={'endpoint': 'http://127.0.0.1:8080', 'latency_sec': 14.162, 'completion_tokens': 29, 'tokens_per_sec': 2.05}\n\n## Offline-Resilient Judge Demo Harness\n- **Replay Bundle:** `data\\phase6_exports\\au-bank-in-1219-164120_replay_bundle.json` (SHA-256 `405002f78a244151...`)\n- **5-Minute Judge Runbook:** `data\\phase6_exports\\au-bank-in-1219-164120_judge_demo_runbook.md`\n"
+}

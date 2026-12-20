@@ -1,0 +1,5 @@
+{"scan_id": "mock-demo-before", "finding_id": "pf_69ee3695d434cac2", "asset": "127.0.0.1:8080", "finding_type": "script_drift", "ssvc_decision": "Act", "composite_score": 78.26, "evidence_ids": ["ev_67e252f1daf6f3f0f06aa18b"]}
+{"scan_id": "mock-demo-before", "finding_id": "pf_1b51e59a1f753e7b", "asset": "127.0.0.1:8080", "finding_type": "cve", "ssvc_decision": "Act", "composite_score": 77.36, "evidence_ids": ["ev_e4d1921cd22f5dbe25bdc8e3", "ev_13fb27b89120c0882ead663f"]}
+{"scan_id": "mock-demo-before", "finding_id": "pf_39f96ada8d25e844", "asset": "127.0.0.1:8080", "finding_type": "misconfiguration", "ssvc_decision": "Attend", "composite_score": 63.14, "evidence_ids": ["ev_af3678d62f62f49521718397"]}
+{"scan_id": "mock-demo-before", "finding_id": "pf_b460be5dca0683aa", "asset": "127.0.0.1:8080", "finding_type": "misconfiguration", "ssvc_decision": "Attend", "composite_score": 53.2, "evidence_ids": ["ev_13fb27b89120c0882ead663f"]}
+{"scan_id": "mock-demo-before", "finding_id": "pf_f2c0249d6d847833", "asset": "127.0.0.1:8080", "finding_type": "misconfiguration", "ssvc_decision": "Attend", "composite_score": 53.2, "evidence_ids": ["ev_13fb27b89120c0882ead663f"]}

@@ -1,0 +1,649 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Mirage EASM",
+          "version": "1.0.0",
+          "informationUri": "https://mirage.local/phase5",
+          "rules": [
+            {
+              "id": "MIRAGE-VENDOR_RISK-ACT",
+              "name": "Mirage vendor_risk (Act)",
+              "shortDescription": {
+                "text": "Mirage deterministic vendor_risk finding classified SSVC Act"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "vendor_risk"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-VENDOR_RISK-ATTEND",
+              "name": "Mirage vendor_risk (Attend)",
+              "shortDescription": {
+                "text": "Mirage deterministic vendor_risk finding classified SSVC Attend"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "vendor_risk"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+              "name": "Mirage misconfiguration (Track*)",
+              "shortDescription": {
+                "text": "Mirage deterministic misconfiguration finding classified SSVC Track*"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "misconfiguration"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: nlsmtp (nlsmtp.com) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0143, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_5e26d448c2fe61c1"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1219-153522",
+            "finding_id": "pf_5e26d448c2fe61c1",
+            "source_finding_id": "cp_ea86fc9b8244c6",
+            "composite_score": 58.97,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.675,
+              "exposure": 1.0,
+              "threat": 0.75,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0143,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_4d9833c4bec32f868ef29454"
+            ],
+            "remediation_steps": [
+              "Notify nlsmtp (nlsmtp.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around nlsmtp (nlsmtp.com) integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: trsmtp (trsmtp.com) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0143, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_77448cb97faf0c88"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1219-153522",
+            "finding_id": "pf_77448cb97faf0c88",
+            "source_finding_id": "cp_08bfcb91723e81",
+            "composite_score": 58.97,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.675,
+              "exposure": 1.0,
+              "threat": 0.75,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0143,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_4d9833c4bec32f868ef29454"
+            ],
+            "remediation_steps": [
+              "Notify trsmtp (trsmtp.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trsmtp (trsmtp.com) integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: exclaimer (exclaimer.net) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0076, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_65c73f4d976fa4ac"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1219-153522",
+            "finding_id": "pf_65c73f4d976fa4ac",
+            "source_finding_id": "cp_cc41cb85eeb503",
+            "composite_score": 58.72,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.6633,
+              "exposure": 1.0,
+              "threat": 0.75,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0076,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_f672ae032bbaca5cc210696a"
+            ],
+            "remediation_steps": [
+              "Notify exclaimer (exclaimer.net) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around exclaimer (exclaimer.net) integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: zoho (zoho.in) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0076, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_afe3c26932748e7d"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1219-153522",
+            "finding_id": "pf_afe3c26932748e7d",
+            "source_finding_id": "cp_402582a8253c59",
+            "composite_score": 58.72,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.6633,
+              "exposure": 1.0,
+              "threat": 0.75,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0076,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_f672ae032bbaca5cc210696a"
+            ],
+            "remediation_steps": [
+              "Notify zoho (zoho.in) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zoho (zoho.in) integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: trendmicro (trendmicro.com) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0076, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_b64e201c1c476731"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1219-153522",
+            "finding_id": "pf_b64e201c1c476731",
+            "source_finding_id": "cp_c4938a26c108a7",
+            "composite_score": 58.72,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.6633,
+              "exposure": 1.0,
+              "threat": 0.75,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0076,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_76789b4a37f062d9ad8ed3a5"
+            ],
+            "remediation_steps": [
+              "Notify TrendMicro security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around TrendMicro integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: zsend (zsend.in) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0076, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_fac97f25c360e1e1"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1219-153522",
+            "finding_id": "pf_fac97f25c360e1e1",
+            "source_finding_id": "cp_c335c25cfeb6b1",
+            "composite_score": 58.72,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.6633,
+              "exposure": 1.0,
+              "threat": 0.75,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0076,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_f672ae032bbaca5cc210696a"
+            ],
+            "remediation_steps": [
+              "Notify zsend (zsend.in) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zsend (zsend.in) integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ATTEND",
+          "level": "warning",
+          "message": {
+            "text": "Upstream vendor threat exposure: trendmicro.com (Tier 3 email) \u2014 Anchored to au.bank.in via mx_record; CTI IOC score=0.00, infostealer_users=20752"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_3abb2309e7b357ad"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1219-153522",
+            "finding_id": "pf_3abb2309e7b357ad",
+            "source_finding_id": "vnd_070a06d47b000b",
+            "composite_score": 58.5,
+            "ssvc_decision": "Attend",
+            "sla": "7-14 days",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.35,
+              "impact": 0.85,
+              "exposure": 1.0,
+              "threat": 0.55,
+              "cvss": 0.45,
+              "p_belief": 0.9,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_76789b4a37f062d9ad8ed3a5",
+              "ev_67b2688548c77b9edc60b68b"
+            ],
+            "remediation_steps": [
+              "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[tls_cert] caa-missing @ au.bank.in \u2014 No DNS CAA record on au.bank.in."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_9da558bc17125cc6"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1219-153522",
+            "finding_id": "pf_9da558bc17125cc6",
+            "source_finding_id": "mis_fd22a607b02406",
+            "composite_score": 37.37,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.45,
+              "impact": 0.85,
+              "exposure": 1.0,
+              "threat": 0.75,
+              "cvss": 0.28,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_104bf25751c63283b548bf11"
+            ],
+            "remediation_steps": [
+              "Remove or correct the missing CAA record on au.bank.in to restrict certificate issuance to authorized Certificate Authorities.",
+              "Validate that the current TLS certificate chain and SAN coverage are correctly configured and valid."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

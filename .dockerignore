@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+frontend/node_modules/
+models/
+*.gguf
+*.onnx
+*.zip
+.git/

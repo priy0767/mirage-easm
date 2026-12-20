@@ -1,0 +1,587 @@
+{
+  "scan_id": "au-bank-in-1219-164120",
+  "scope_id": "au_bank_real",
+  "scope_mode": "passive_readonly",
+  "generated_at": "2026-12-20T03:58:37Z",
+  "rbi_it_outsourcing": {
+    "standard": "RBI Master Direction on Outsourcing of Information Technology Services (2023)",
+    "scan_id": "au-bank-in-1219-164120",
+    "scope_id": "au_bank_real",
+    "scope_mode": "passive_readonly",
+    "generated_at": "2026-12-20T03:58:37Z",
+    "summary": {
+      "total_vendor_links": 13,
+      "tier3_direct_vendors": 12,
+      "tier4_fourth_parties": 1,
+      "prioritized_vendor_risks": 7
+    },
+    "vendor_register": [
+      {
+        "vendor_domain": "amazonaws.com",
+        "vendor_name": "AWS",
+        "tier": 3,
+        "category": "cloud",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_c051730c36d9cc0879c54918"
+        ]
+      },
+      {
+        "vendor_domain": "amazonses.com",
+        "vendor_name": "Amazon SES",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_eba6e91cd2b07df7f7c634df"
+        ]
+      },
+      {
+        "vendor_domain": "cloudflare.net",
+        "vendor_name": "Cloudflare",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_1b6522fbf2e5dc127929ac9f"
+        ]
+      },
+      {
+        "vendor_domain": "exclaimer.net",
+        "vendor_name": "Exclaimer",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      },
+      {
+        "vendor_domain": "ocmail.in",
+        "vendor_name": "Ocmail",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_eba6e91cd2b07df7f7c634df"
+        ]
+      },
+      {
+        "vendor_domain": "outlook.com",
+        "vendor_name": "Microsoft 365",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      },
+      {
+        "vendor_domain": "transmail.net.in",
+        "vendor_name": "Transmail",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      },
+      {
+        "vendor_domain": "trendmicro.com",
+        "vendor_name": "Trend Micro",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "mx_record",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_3c3052f5ac6b2e9c8c20ea67"
+        ]
+      },
+      {
+        "vendor_domain": "trsmtp.com",
+        "vendor_name": "Netcore TRSMTP",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_eba6e91cd2b07df7f7c634df"
+        ]
+      },
+      {
+        "vendor_domain": "ves.io",
+        "vendor_name": "Ves",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_ff7ab8b8d44642b9f5bbd659"
+        ]
+      },
+      {
+        "vendor_domain": "zoho.in",
+        "vendor_name": "Zoho",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      },
+      {
+        "vendor_domain": "zsend.in",
+        "vendor_name": "Zoho ZSend",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      },
+      {
+        "vendor_domain": "nlsmtp.com",
+        "vendor_name": "Nlsmtp",
+        "tier": 4,
+        "category": "cloud",
+        "anchor_type": "spf_include",
+        "confidence": 0.78,
+        "evidence_ids": [
+          "ev_a3345f81613b374cb8efb829"
+        ]
+      }
+    ],
+    "prioritized_vendor_risks": [
+      {
+        "finding_id": "pf_8dbfe5597d57749c",
+        "title": "Upstream vendor threat exposure: trendmicro.com (Tier 3 email)",
+        "ssvc_decision": "Act",
+        "composite_score": 65.41,
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_3c3052f5ac6b2e9c8c20ea67",
+          "ev_cd3b24eaef466c6289e2f461",
+          "ev_65977426af8f8338796f609a"
+        ]
+      },
+      {
+        "finding_id": "pf_bd37e1df290981ae",
+        "title": "Supply-chain chokepoint: ves (ves.io) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 60.28,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_ff7ab8b8d44642b9f5bbd659"
+        ]
+      },
+      {
+        "finding_id": "pf_10de6a5684ffa756",
+        "title": "Supply-chain chokepoint: aws (amazonaws.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 60.22,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_c051730c36d9cc0879c54918"
+        ]
+      },
+      {
+        "finding_id": "pf_86a34f8a5ef0735a",
+        "title": "Supply-chain chokepoint: cloudflare (cloudflare.net) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 60.14,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_1b6522fbf2e5dc127929ac9f"
+        ]
+      },
+      {
+        "finding_id": "pf_25483753ced10783",
+        "title": "Supply-chain chokepoint: trend micro (trendmicro.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 59.71,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_3c3052f5ac6b2e9c8c20ea67"
+        ]
+      },
+      {
+        "finding_id": "pf_ac4287bc0a32e8a0",
+        "title": "Supply-chain chokepoint: zoho zsend (zsend.in) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 59.69,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      },
+      {
+        "finding_id": "pf_34d85d9dd101199b",
+        "title": "Supply-chain chokepoint: zoho (zoho.in) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 59.65,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      }
+    ]
+  },
+  "pci_dss_v4_0_1": {
+    "standard": "PCI DSS v4.0.1 \u2014 Requirements 6.4.3 (Script Integrity) & 11.6.1 (HTTP Header & Tamper Detection)",
+    "scan_id": "au-bank-in-1219-164120",
+    "scope_id": "au_bank_real",
+    "generated_at": "2026-12-20T03:58:37Z",
+    "summary": {
+      "observed_external_scripts": 0,
+      "scripts_missing_sri": 0,
+      "scripts_missing_csp": 0,
+      "scripts_with_hash_drift": 0,
+      "pci_relevant_findings": 7
+    },
+    "script_inventory": [],
+    "controls_gaps": [
+      {
+        "finding_id": "pf_1906081620cb05c9",
+        "finding_type": "misconfiguration",
+        "asset": "104.19.237.20",
+        "title": "[http_header] exposed-mgmt-ports @ 104.19.237.20",
+        "ssvc_decision": "Track*",
+        "composite_score": 29.62,
+        "evidence_ids": [
+          "ev_917701db87169537ef958cdb"
+        ]
+      },
+      {
+        "finding_id": "pf_68ebefd2b1c759fe",
+        "finding_type": "misconfiguration",
+        "asset": "104.19.236.20",
+        "title": "[http_header] exposed-mgmt-ports @ 104.19.236.20",
+        "ssvc_decision": "Track*",
+        "composite_score": 29.62,
+        "evidence_ids": [
+          "ev_b97fbd67ed441f004de57abd"
+        ]
+      },
+      {
+        "finding_id": "pf_3560264c2c6ea229",
+        "finding_type": "misconfiguration",
+        "asset": "159.60.134.138",
+        "title": "[http_header] exposed-mgmt-ports @ 159.60.134.138",
+        "ssvc_decision": "Track*",
+        "composite_score": 19.67,
+        "evidence_ids": [
+          "ev_85462ba38fd7c5028a14db41"
+        ]
+      },
+      {
+        "finding_id": "pf_3bfcc2e812226f9a",
+        "finding_type": "misconfiguration",
+        "asset": "104.18.7.127",
+        "title": "[http_header] exposed-mgmt-ports @ 104.18.7.127",
+        "ssvc_decision": "Track*",
+        "composite_score": 18.35,
+        "evidence_ids": [
+          "ev_d50b561877088aab55cb65f8"
+        ]
+      },
+      {
+        "finding_id": "pf_8fd1e775c4014e70",
+        "finding_type": "misconfiguration",
+        "asset": "104.18.194.66",
+        "title": "[http_header] exposed-mgmt-ports @ 104.18.194.66",
+        "ssvc_decision": "Track*",
+        "composite_score": 18.35,
+        "evidence_ids": [
+          "ev_a1856e640beb650aed9f804e"
+        ]
+      },
+      {
+        "finding_id": "pf_a951efb93349400c",
+        "finding_type": "misconfiguration",
+        "asset": "104.18.6.127",
+        "title": "[http_header] exposed-mgmt-ports @ 104.18.6.127",
+        "ssvc_decision": "Track*",
+        "composite_score": 18.35,
+        "evidence_ids": [
+          "ev_6029cf3e23e4c7d2e992d7cf"
+        ]
+      },
+      {
+        "finding_id": "pf_dbabd11cd34ce336",
+        "finding_type": "misconfiguration",
+        "asset": "104.18.195.66",
+        "title": "[http_header] exposed-mgmt-ports @ 104.18.195.66",
+        "ssvc_decision": "Track*",
+        "composite_score": 18.35,
+        "evidence_ids": [
+          "ev_1cd399f8ddc7c8d1eae55d4a"
+        ]
+      }
+    ]
+  },
+  "cert_in_6h_brief": {
+    "standard": "CERT-In Cyber Security Directions (28 April 2022) \u2014 6-Hour Reporting Triage Brief",
+    "scan_id": "au-bank-in-1219-164120",
+    "scope_id": "au_bank_real",
+    "generated_at": "2026-12-20T03:58:37Z",
+    "reporting_caveat": "Passive external telemetry only. Unverified leak-site claims MUST be corroborated against internal SIEM/EDR logs before formal CERT-In incident submission. Zero PII stored.",
+    "summary": {
+      "active_threat_iocs": 3,
+      "ssvc_act_findings": 7,
+      "unverified_darkweb_claims_pending_owner_review": 7,
+      "infostealer_domains_monitored": 4
+    },
+    "active_iocs": [
+      {
+        "feed_source": "otx",
+        "ioc_value": "trendmicro.com",
+        "threat_category": "malware_host",
+        "malware_family": "The Belasco Chain",
+        "confidence": 0.82,
+        "evidence_ids": [
+          "ev_cd3b24eaef466c6289e2f461"
+        ]
+      },
+      {
+        "feed_source": "otx",
+        "ioc_value": "trendmicro.com",
+        "threat_category": "malware_host",
+        "malware_family": "May the 4th be with...",
+        "confidence": 0.82,
+        "evidence_ids": [
+          "ev_cd3b24eaef466c6289e2f461"
+        ]
+      },
+      {
+        "feed_source": "otx",
+        "ioc_value": "trendmicro.com",
+        "threat_category": "malware_host",
+        "malware_family": "TheCallisComingFromInsideTheHouse",
+        "confidence": 0.82,
+        "evidence_ids": [
+          "ev_cd3b24eaef466c6289e2f461"
+        ]
+      }
+    ],
+    "infostealer_aggregates_no_pii": [
+      {
+        "domain": "au.bank.in",
+        "compromised_employees": 0,
+        "compromised_users": 331,
+        "third_party_domains_count": 0,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_9cc6227f643adccb823d4a44"
+        ]
+      },
+      {
+        "domain": "aubank.in",
+        "compromised_employees": 54,
+        "compromised_users": 7152,
+        "third_party_domains_count": 301,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_f7d9dc0e86ae8161e23e41bf"
+        ]
+      },
+      {
+        "domain": "trendmicro.com",
+        "compromised_employees": 100,
+        "compromised_users": 20752,
+        "third_party_domains_count": 66,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_65977426af8f8338796f609a"
+        ]
+      },
+      {
+        "domain": "zsend.in",
+        "compromised_employees": 0,
+        "compromised_users": 0,
+        "third_party_domains_count": 0,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_c53b387c9fb3e1b5580bb4a6"
+        ]
+      }
+    ],
+    "priority_6h_review_items": [
+      {
+        "finding_id": "pf_8dbfe5597d57749c",
+        "title": "Upstream vendor threat exposure: trendmicro.com (Tier 3 email)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 65.41,
+        "evidence_ids": [
+          "ev_3c3052f5ac6b2e9c8c20ea67",
+          "ev_cd3b24eaef466c6289e2f461",
+          "ev_65977426af8f8338796f609a"
+        ]
+      },
+      {
+        "finding_id": "pf_bd37e1df290981ae",
+        "title": "Supply-chain chokepoint: ves (ves.io) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 60.28,
+        "evidence_ids": [
+          "ev_ff7ab8b8d44642b9f5bbd659"
+        ]
+      },
+      {
+        "finding_id": "pf_10de6a5684ffa756",
+        "title": "Supply-chain chokepoint: aws (amazonaws.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 60.22,
+        "evidence_ids": [
+          "ev_c051730c36d9cc0879c54918"
+        ]
+      },
+      {
+        "finding_id": "pf_86a34f8a5ef0735a",
+        "title": "Supply-chain chokepoint: cloudflare (cloudflare.net) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 60.14,
+        "evidence_ids": [
+          "ev_1b6522fbf2e5dc127929ac9f"
+        ]
+      },
+      {
+        "finding_id": "pf_25483753ced10783",
+        "title": "Supply-chain chokepoint: trend micro (trendmicro.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 59.71,
+        "evidence_ids": [
+          "ev_3c3052f5ac6b2e9c8c20ea67"
+        ]
+      },
+      {
+        "finding_id": "pf_ac4287bc0a32e8a0",
+        "title": "Supply-chain chokepoint: zoho zsend (zsend.in) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 59.69,
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      },
+      {
+        "finding_id": "pf_34d85d9dd101199b",
+        "title": "Supply-chain chokepoint: zoho (zoho.in) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 59.65,
+        "evidence_ids": [
+          "ev_08aa8cc6d134f7282b441c2f"
+        ]
+      },
+      {
+        "finding_id": "pf_a76c8ba58f22fc60",
+        "title": "[UNVERIFIED_CLAIM] ransomware_claim targeting au.bank.in (alphv)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 63.49,
+        "evidence_ids": [
+          "ev_5c30fed113bd235f01e2256a"
+        ]
+      },
+      {
+        "finding_id": "pf_30e815f61cbdfa40",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (not-a-bank/open-banking-tracker-data)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 42.58,
+        "evidence_ids": [
+          "ev_f05247a86770cfa4858f839b"
+        ]
+      },
+      {
+        "finding_id": "pf_74835387d31e3ab6",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (activemerchant/active_merchant)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 42.58,
+        "evidence_ids": [
+          "ev_89e6b87d881c810f6fe6144e"
+        ]
+      },
+      {
+        "finding_id": "pf_9b8d707134fa6142",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (falkTX/Carla)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 42.58,
+        "evidence_ids": [
+          "ev_9ca8818a77e05f663cf25ccf"
+        ]
+      },
+      {
+        "finding_id": "pf_25ff32e39dd07a3a",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (theandroidlord/Android-Workspace)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 41.93,
+        "evidence_ids": [
+          "ev_fdbb0270469e667eb3f81a19"
+        ]
+      },
+      {
+        "finding_id": "pf_43fe82eec99d88b2",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (Affanaf21/AUBANK-Analysis)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 41.93,
+        "evidence_ids": [
+          "ev_904bac56691082b9ace75542"
+        ]
+      },
+      {
+        "finding_id": "pf_8303db76744b76ba",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (vsjha18/nsetools)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 41.93,
+        "evidence_ids": [
+          "ev_ed8277f4bb3fe664c82affc8"
+        ]
+      }
+    ]
+  }
+}

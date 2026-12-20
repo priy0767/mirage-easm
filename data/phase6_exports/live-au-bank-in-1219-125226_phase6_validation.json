@@ -1,0 +1,253 @@
+{
+  "scan_id": "live-au-bank-in-1219-125226",
+  "track_a_benchmarks": null,
+  "track_b_passive_audit": {
+    "eval_run_id": "eval_f0f57689479695",
+    "eval_mode": "au_bank_passive_audit",
+    "scan_id": "live-au-bank-in-1219-125226",
+    "scope_id": "au_bank_real",
+    "scope_mode": "passive_readonly",
+    "coverage": {
+      "total_assets_in_scope": 117,
+      "bank_fqdns_discovered": 50,
+      "bank_fqdns_corroborated_ge2_groups": 11,
+      "coverage_ratio": 0.22,
+      "evidenced_assets_corroboration_ratio": 0.7222,
+      "dual_apex_breakdown": {
+        "au.bank.in": 32,
+        "aubank.in": 2,
+        "razorpay.com": 16
+      },
+      "ownership_breakdown": {
+        "CONFIRMED_OWNED": 12,
+        "SHADOW_CANDIDATE": 38
+      },
+      "environment_breakdown": {
+        "prod": 49,
+        "unknown": 1
+      },
+      "migrated_to_aliases": 0,
+      "evidence_source_groups": {
+        "ct_logs": 16,
+        "dns_records": 45,
+        "ip_asn": 2,
+        "urlscan_render": 5,
+        "cti_feed": 3,
+        "darkweb_cti": 8
+      },
+      "vendors": {
+        "total": 8,
+        "tier3": 6,
+        "tier4": 2
+      },
+      "policy_compliance_proof": {
+        "total_audit_log_entries": 16,
+        "active_operational_actions_allowed": 0,
+        "blocked_policy_attempts_logged": 0,
+        "zero_active_packets_proven": true
+      }
+    },
+    "freshness": {
+      "reference_timestamp": "2026-12-19T12:55:24Z",
+      "evidence_records_audited": 79,
+      "overall_p50_hours": 0.048,
+      "overall_p95_hours": 42.517,
+      "capture_p50_hours": 0.048,
+      "capture_p95_hours": 48.461,
+      "capture_sla_hours": 168.0,
+      "feed_p50_hours": 0.039,
+      "feed_p95_hours": 0.04,
+      "feed_sla_hours": 24.0,
+      "stale_evidence_count": 2,
+      "stale_evidence_sample": [
+        {
+          "evidence_id": "ev_1da1541883ac35fe7db8ee28",
+          "source_name": "urlscan",
+          "source_group": "urlscan_render",
+          "age_hours": 235.39,
+          "sla_hours": 168.0
+        },
+        {
+          "evidence_id": "ev_fbc4f926eec81abcf228d93c",
+          "source_name": "urlscan",
+          "source_group": "urlscan_render",
+          "age_hours": 370.38,
+          "sla_hours": 168.0
+        }
+      ],
+      "by_source_group": {
+        "ct_logs": {
+          "count": 16,
+          "p50_hours": 0.049,
+          "p95_hours": 0.049
+        },
+        "cti_feed": {
+          "count": 3,
+          "p50_hours": 0.039,
+          "p95_hours": 0.04
+        },
+        "darkweb_cti": {
+          "count": 8,
+          "p50_hours": 25.166,
+          "p95_hours": 38.55
+        },
+        "dns_records": {
+          "count": 45,
+          "p50_hours": 0.048,
+          "p95_hours": 0.048
+        },
+        "ip_asn": {
+          "count": 2,
+          "p50_hours": 0.047,
+          "p95_hours": 0.047
+        },
+        "urlscan_render": {
+          "count": 5,
+          "p50_hours": 119.0,
+          "p95_hours": 343.382
+        }
+      }
+    },
+    "grounding": {
+      "scan_id": "live-au-bank-in-1219-125226",
+      "total_citations_checked": 47,
+      "valid_citations": 47,
+      "citation_grounding_rate": 1.0,
+      "llm_json_outputs_checked": 16,
+      "llm_json_schema_valid": 16,
+      "fabricated_cves_detected": [],
+      "violation_count": 0,
+      "violations": [],
+      "table_summary": {
+        "technologies": {
+          "rows": 3,
+          "citations": 3,
+          "valid_citations": 3
+        },
+        "vulnerabilities": {
+          "rows": 0,
+          "citations": 0,
+          "valid_citations": 0
+        },
+        "misconfigurations": {
+          "rows": 3,
+          "citations": 3,
+          "valid_citations": 3
+        },
+        "vendors": {
+          "rows": 8,
+          "citations": 8,
+          "valid_citations": 8
+        },
+        "script_inventory": {
+          "rows": 0,
+          "citations": 0,
+          "valid_citations": 0
+        },
+        "graph_edges": {
+          "rows": 10,
+          "citations": 10,
+          "valid_citations": 10
+        },
+        "ioc_enrichments": {
+          "rows": 0,
+          "citations": 0,
+          "valid_citations": 0
+        },
+        "darkweb_mentions": {
+          "rows": 8,
+          "citations": 8,
+          "valid_citations": 8
+        },
+        "infostealer_telemetry": {
+          "rows": 3,
+          "citations": 3,
+          "valid_citations": 3
+        },
+        "drift_events": {
+          "rows": 0,
+          "citations": 0,
+          "valid_citations": 0
+        },
+        "prioritized_findings": {
+          "rows": 8,
+          "citations": 9,
+          "valid_citations": 9
+        },
+        "owner_questions": {
+          "rows": 3,
+          "citations": 3,
+          "valid_citations": 3
+        }
+      },
+      "passed_100pct_grounding": true
+    },
+    "performance": {
+      "wall_clock_sec": 0.0158,
+      "peak_ram_mb": 248.0,
+      "profiler_backend": "psutil",
+      "sqlite_size_mb": 1.762,
+      "live_llm_throughput": null
+    },
+    "scorecard": {
+      "zero_active_packets": {
+        "value": true,
+        "pass": true
+      },
+      "coverage_ratio": {
+        "value": 0.22,
+        "pass": false
+      },
+      "capture_freshness_p50_hrs": {
+        "value": 0.048,
+        "pass": true
+      },
+      "feed_freshness_p50_hrs": {
+        "value": 0.039,
+        "pass": true
+      },
+      "citation_grounding_rate": {
+        "value": 1.0,
+        "pass": true
+      },
+      "peak_ram_mb": {
+        "value": 248.0,
+        "pass": true
+      }
+    },
+    "ai_status": {
+      "mode": "mock",
+      "ner": "mock-ner",
+      "biencoder": "mock-biencoder",
+      "llm": "mock-llm",
+      "is_mock": true,
+      "degraded_components": []
+    },
+    "executed_at": "2026-12-19T13:10:17Z"
+  },
+  "usability_trial": null,
+  "replay_bundle": {
+    "bundle_path": "data\\phase6_exports\\live-au-bank-in-1219-125226_replay_bundle.json",
+    "runbook_path": "data\\phase6_exports\\live-au-bank-in-1219-125226_judge_demo_runbook.md",
+    "bundle_sha256": "cfbb26aea0db938473cf90e1e47a2cfbcf041c1a304109a866957496daad3cfe",
+    "offline_resilient": true,
+    "counts": {
+      "assets": 117,
+      "vendors": 8,
+      "graph_nodes": 11,
+      "graph_edges": 10,
+      "prioritized_findings": 8,
+      "owner_questions": 3
+    }
+  },
+  "ai_status": {
+    "mode": "mock",
+    "ner": "mock-ner",
+    "biencoder": "mock-biencoder",
+    "llm": "mock-llm",
+    "is_mock": true,
+    "degraded_components": []
+  },
+  "executed_at": "2026-12-19T13:10:17Z",
+  "report_markdown": "# Mirage Phase 6 Validation & Demonstration Report (`live-au-bank-in-1219-125226`)\n\n- **Generated (UTC):** 2026-12-19T13:10:17Z\n- **AI Engine:** mode=`mock`, llm=`mock-llm`, is_mock=`True`\n\n## Track B \u2014 Real AU Bank Passive Telemetry Audit (`live-au-bank-in-1219-125226`)\n- **Eval Run ID:** `eval_f0f57689479695` (`au_bank_real` / `passive_readonly`)\n- **Zero Active Packets Proof:** `zero_active_packets_proven=True` (`16` audit rows, `0` blocked attempts)\n- **Surface Coverage:** `11/50` bank FQDNs corroborated by >=2 independent source groups (`coverage_ratio=0.22`); dual-apex={'au.bank.in': 32, 'aubank.in': 2, 'razorpay.com': 16}; vendors={'total': 8, 'tier3': 6, 'tier4': 2}\n- **Freshness SLA:** Capture p50=0.048h / p95=48.461h (SLA <= 168.0h); Feed p50=0.039h / p95=0.04h (SLA <= 24.0h); stale=2\n- **100% Evidence Grounding Audit:** `47/47` valid SQLite citations (`rate=1.0`, violations=0, passed=`True`)\n- **Performance Profile:** wall_clock=0.0158s, peak_ram=248.0 MB (`psutil`), sqlite_size=1.762 MB, live_llm=None\n\n## Offline-Resilient Judge Demo Harness\n- **Replay Bundle:** `data\\phase6_exports\\live-au-bank-in-1219-125226_replay_bundle.json` (SHA-256 `cfbb26aea0db9384...`)\n- **5-Minute Judge Runbook:** `data\\phase6_exports\\live-au-bank-in-1219-125226_judge_demo_runbook.md`\n"
+}

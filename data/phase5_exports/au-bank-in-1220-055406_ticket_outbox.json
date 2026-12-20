@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "del_dd4b4aea03a09adb",
+    "finding_id": "pf_6410281d801a56bb",
+    "target_system": "jira",
+    "external_ref_id": "SEC-3745",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "7141ca3b28266c18846d59d0882023492a9dc3589faa4f04b0bb9e9d6e1ead73",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js",
+      "labels": [
+        "mirage",
+        "script_drift",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_6410281d801a56bb",
+        "asset": "au.bank.in",
+        "composite_score": 71.3,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_360220ffa16d628c2557a0ee"
+        ],
+        "remediation_steps": [
+          "Verify business justification and vendor authorization for https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+          "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+          "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+        ],
+        "config_snippet": "<!-- PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: Pin SRI + strict CSP for https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js -->\n<script src=\"https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js\" integrity=\"sha384-<computed-sha384-hash>\" crossorigin=\"anonymous\"></script>\n# Response header:\nContent-Security-Policy: script-src 'self' 'sha384-<computed-sha384-hash>'; object-src 'none';",
+        "rollback_note": "If vendor rotates script legitimately, update pinned SRI hash via reviewed PR after verifying vendor changelog."
+      }
+    }
+  },
+  {
+    "id": "del_c07f893531a08882",
+    "finding_id": "pf_6410281d801a56bb",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-3745",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "1116b26e89fef171c17c84d1e10f1ec76736874c5a428e759d0605447067e1b4",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (71.3/100): Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js",
+      "assignment_group": "Payment AppSec & Frontend Engineering",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_6410281d801a56bb",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_360220ffa16d628c2557a0ee"
+      ],
+      "work_notes": "Verify business justification and vendor authorization for https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js (PCI DSS v4.0.1 Req 6.4.3).\nPin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.\nEnable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+    }
+  },
+  {
+    "id": "del_753415c38cc154a9",
+    "finding_id": "pf_6410281d801a56bb",
+    "target_system": "slack",
+    "external_ref_id": "SLK-3745",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "e04a454774121c191f1609852aef318f5459944ee99a5e246f3fa0478f2126e7",
+    "payload": {
+      "text": "[Mirage Act] Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js (score=71.3, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `71.3/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_360220ffa16d628c2557a0ee`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Verify business justification and vendor authorization for https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js (PCI DSS v4.0.1 Req 6.4.3)."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_45a97509a0ce1e6f",
+    "finding_id": "pf_fba0261fe64fa67f",
+    "target_system": "jira",
+    "external_ref_id": "SEC-2955",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "8c81144790d1ebf29de6eafd6473e149f71852eba402807e7d58b5eec7adda7e",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js",
+      "labels": [
+        "mirage",
+        "script_drift",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_fba0261fe64fa67f",
+        "asset": "au.bank.in",
+        "composite_score": 71.3,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_360220ffa16d628c2557a0ee"
+        ],
+        "remediation_steps": [
+          "Verify business justification and vendor authorization for https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js (PCI DSS v4.0.1 Req 6.4.3).",
+          "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+          "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+        ],
+        "config_snippet": "<!-- PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: Pin SRI + strict CSP for https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js -->\n<script src=\"https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js\" integrity=\"sha384-<computed-sha384-hash>\" crossorigin=\"anonymous\"></script>\n# Response header:\nContent-Security-Policy: script-src 'self' 'sha384-<computed-sha384-hash>'; object-src 'none';",
+        "rollback_note": "If remediation fails, revert to the previous script configuration and maintain SRI and CSP as absent until further vendor authorization is provided."
+      }
+    }
+  },
+  {
+    "id": "del_f9518e35de09b726",
+    "finding_id": "pf_fba0261fe64fa67f",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-2955",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "c6e3367b8a4da79842aabf046d19968869e93329ae7bb1751770dbaeb49be8b5",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (71.3/100): Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js",
+      "assignment_group": "Payment AppSec & Frontend Engineering",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_fba0261fe64fa67f",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_360220ffa16d628c2557a0ee"
+      ],
+      "work_notes": "Verify business justification and vendor authorization for https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js (PCI DSS v4.0.1 Req 6.4.3).\nPin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.\nEnable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+    }
+  },
+  {
+    "id": "del_c5095c3a28a0fc30",
+    "finding_id": "pf_fba0261fe64fa67f",
+    "target_system": "slack",
+    "external_ref_id": "SLK-2955",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "9f56d6f753dc6ab7bd107bf1ed3e4f0cb3ee3300eabac4cea39ea31ca7379414",
+    "payload": {
+      "text": "[Mirage Act] Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js (score=71.3, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `71.3/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_360220ffa16d628c2557a0ee`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Verify business justification and vendor authorization for https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js (PCI DSS v4.0.1 Req 6.4.3)."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_9613922d44ad42b9",
+    "finding_id": "pf_f792869c2b03722b",
+    "target_system": "jira",
+    "external_ref_id": "SEC-4191",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "0d1a5703880e0b6846effdef8a83ce00fe835c4c35bd487214efc9cd000e1546",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Third-party script risk (ESCALATE) on aubank.in: https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js",
+      "labels": [
+        "mirage",
+        "script_drift",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_f792869c2b03722b",
+        "asset": "aubank.in",
+        "composite_score": 70.36,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ],
+        "remediation_steps": [
+          "Verify business justification and vendor authorization for https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+          "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+          "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+        ],
+        "config_snippet": "<!-- PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: Pin SRI + strict CSP for https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js -->\n<script src=\"https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js\" integrity=\"sha384-<computed-sha384-hash>\" crossorigin=\"anonymous\"></script>\n# Response header:\nContent-Security-Policy: script-src 'self' 'sha384-<computed-sha384-hash>'; object-src 'none';",
+        "rollback_note": "Rollback to previous configuration if SRI or CSP changes introduce service disruption or fail compliance checks."
+      }
+    }
+  },
+  {
+    "id": "del_a84ec94faea13838",
+    "finding_id": "pf_f792869c2b03722b",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-4191",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "1c1954172429b2070255a79bcb55cbcb33f214136fbe8b1acac29c73c4e6dd56",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (70.36/100): Third-party script risk (ESCALATE) on aubank.in: https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js",
+      "assignment_group": "Payment AppSec & Frontend Engineering",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_f792869c2b03722b",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_bfffcd6792dc78baef024234"
+      ],
+      "work_notes": "Verify business justification and vendor authorization for https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js (PCI DSS v4.0.1 Req 6.4.3).\nPin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.\nEnable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+    }
+  },
+  {
+    "id": "del_93cbe30a8e68c30c",
+    "finding_id": "pf_f792869c2b03722b",
+    "target_system": "slack",
+    "external_ref_id": "SLK-4191",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "b13d2f60b5a592be0b4061b38e3cfd45cc6f8b3db50d772621e17782dbe55506",
+    "payload": {
+      "text": "[Mirage Act] Third-party script risk (ESCALATE) on aubank.in: https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js (score=70.36, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `70.36/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_bfffcd6792dc78baef024234`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Verify business justification and vendor authorization for https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js (PCI DSS v4.0.1 Req 6.4.3)."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_d67fbcf052bf1b2d",
+    "finding_id": "pf_b19dfc75d0df711f",
+    "target_system": "jira",
+    "external_ref_id": "SEC-6735",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "9a3db9541618f0753a992752ce9da19b0524c6ce25e21f3ed9219dfc2f77a407",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Third-party script risk (ESCALATE) on aubank.in: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015",
+      "labels": [
+        "mirage",
+        "script_drift",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_b19dfc75d0df711f",
+        "asset": "aubank.in",
+        "composite_score": 68.56,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ],
+        "remediation_steps": [
+          "Verify business justification and vendor authorization for https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015 (PCI DSS v4.0.1 Req 6.4.3).",
+          "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+          "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+        ],
+        "config_snippet": "<!-- PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: Pin SRI + strict CSP for https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015 -->\n<script src=\"https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015\" integrity=\"sha384-<computed-sha384-hash>\" crossorigin=\"anonymous\"></script>\n# Response header:\nContent-Security-Policy: script-src 'self' 'sha384-<computed-sha384-hash>'; object-src 'none';",
+        "rollback_note": "If CSP enforcement fails due to vendor constraints, revert to current configuration and maintain SRI as a mitigation until vendor support is provided."
+      }
+    }
+  },
+  {
+    "id": "del_64537486b85e3425",
+    "finding_id": "pf_b19dfc75d0df711f",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-6735",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "9432ff2af294828e6c6a7c2b8186847b4fb8e6106bea4c8014a53637f3b42b22",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (68.56/100): Third-party script risk (ESCALATE) on aubank.in: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015",
+      "assignment_group": "Payment AppSec & Frontend Engineering",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_b19dfc75d0df711f",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_bfffcd6792dc78baef024234"
+      ],
+      "work_notes": "Verify business justification and vendor authorization for https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015 (PCI DSS v4.0.1 Req 6.4.3).\nPin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.\nEnable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+    }
+  },
+  {
+    "id": "del_1ba42b51bcba3fb8",
+    "finding_id": "pf_b19dfc75d0df711f",
+    "target_system": "slack",
+    "external_ref_id": "SLK-6735",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "bc214b84c51084bea0cbe3419336e0af23cded200c16a82885ea642a62245e8e",
+    "payload": {
+      "text": "[Mirage Act] Third-party script risk (ESCALATE) on aubank.in: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015 (score=68.56, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `68.56/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_bfffcd6792dc78baef024234`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Verify business justification and vendor authorization for https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015 (PCI DSS v4.0.1 Req 6.4.3)."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_f2511d51f39cc553",
+    "finding_id": "pf_7c94cd9eb22c86e2",
+    "target_system": "jira",
+    "external_ref_id": "SEC-3025",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "34be4cdc4d797050d72b86d57d64cbc716fe5b36c48cb13f732dc29be3267e0c",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Upstream vendor threat exposure: trendmicro.com (Tier 3 email)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_7c94cd9eb22c86e2",
+        "asset": "au.bank.in",
+        "composite_score": 64.15,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_52d987db1344a96500881b6d",
+          "ev_2aa17149fa60c26dc74a2a00",
+          "ev_4ad9010dea260d6b14f6cfcf"
+        ],
+        "remediation_steps": [
+          "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for trendmicro.com\n# 1. Issue formal security inquiry referencing evidence IDs: ev_52d987db1344a96500881b6d, ev_2aa17149fa60c26dc74a2a00, ev_4ad9010dea260d6b14f6cfcf\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+        "rollback_note": "Maintain primary route configuration during failover drills with automated health-check fallback."
+      }
+    }
+  },
+  {
+    "id": "del_e35a5a102dd52413",
+    "finding_id": "pf_7c94cd9eb22c86e2",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-3025",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "2bcca6a23a605562d93dc2a17e5f4321fba6f7b77f81797b3fa99791cc0b48bd",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (64.15/100): Upstream vendor threat exposure: trendmicro.com (Tier 3 email)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_7c94cd9eb22c86e2",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_52d987db1344a96500881b6d",
+        "ev_2aa17149fa60c26dc74a2a00",
+        "ev_4ad9010dea260d6b14f6cfcf"
+      ],
+      "work_notes": "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_8633de5d664d41ec",
+    "finding_id": "pf_7c94cd9eb22c86e2",
+    "target_system": "slack",
+    "external_ref_id": "SLK-3025",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "36f77da4c46d182f0ad28e2153a934fa87902dd9a8b6ef52f7fbd608b1c9d637",
+    "payload": {
+      "text": "[Mirage Act] Upstream vendor threat exposure: trendmicro.com (Tier 3 email) (score=64.15, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `64.15/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_52d987db1344a96500881b6d, ev_2aa17149fa60c26dc74a2a00, ev_4ad9010dea260d6b14f6cfcf`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_ba067be551bd91bf",
+    "finding_id": "pf_b6e807bce3780a4e",
+    "target_system": "jira",
+    "external_ref_id": "SEC-3213",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "4585e3d299393fae95b8d675fe5a598dc76b2d0f306d0e9cd3ca9e35f1032549",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: cloudflare (cloudflareinsights.com) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_b6e807bce3780a4e",
+        "asset": "au.bank.in",
+        "composite_score": 59.1,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ],
+        "remediation_steps": [
+          "Notify cloudflare (cloudflareinsights.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around cloudflare (cloudflareinsights.com) integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for cloudflare (cloudflareinsights.com)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_bfffcd6792dc78baef024234\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If failover fails, revert to prior configuration and initiate manual failover via on-premises DNS routing with documented rollback steps."
+      }
+    }
+  },
+  {
+    "id": "del_dd9c3779a1ab275f",
+    "finding_id": "pf_b6e807bce3780a4e",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-3213",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "8bcf75be970449c211e11ebcfd1d6f0cca30a5cb85a4829f0efa8405a9e3bd0d",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (59.1/100): Supply-chain chokepoint: cloudflare (cloudflareinsights.com) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_b6e807bce3780a4e",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_bfffcd6792dc78baef024234"
+      ],
+      "work_notes": "Notify cloudflare (cloudflareinsights.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around cloudflare (cloudflareinsights.com) integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_f67e0792283966af",
+    "finding_id": "pf_b6e807bce3780a4e",
+    "target_system": "slack",
+    "external_ref_id": "SLK-3213",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "b7a754fad6bd82e4f8dd1d6ddfa257492cb3f6e271c3ac0fcccd52d57b37a364",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: cloudflare (cloudflareinsights.com) (provider_failover) (score=59.1, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `59.1/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_bfffcd6792dc78baef024234`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify cloudflare (cloudflareinsights.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_cd7624cf8c5262a3",
+    "finding_id": "pf_d0c103e344b3a196",
+    "target_system": "jira",
+    "external_ref_id": "SEC-5370",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "872f6427b32c61a73c7f884a2115cf570751b92478e6cf2e083b23dcb4a64d48",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: aws (amazonaws.com) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_d0c103e344b3a196",
+        "asset": "au.bank.in",
+        "composite_score": 59.05,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_5242a2a12a660af25c8d3852"
+        ],
+        "remediation_steps": [
+          "Notify AWS (amazonaws.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around AWS (amazonaws.com) integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for aws (amazonaws.com)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_5242a2a12a660af25c8d3852\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If AWS remediation is delayed, revert to pre-incident configuration and enforce strict egress allowlisting to maintain journey integrity."
+      }
+    }
+  },
+  {
+    "id": "del_7a6285b9431a2666",
+    "finding_id": "pf_d0c103e344b3a196",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-5370",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "41eac671f8e4898709a3cce442cd7e68eb4b58d6ee9a07e84fdd3e48d7cd1488",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (59.05/100): Supply-chain chokepoint: aws (amazonaws.com) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_d0c103e344b3a196",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_5242a2a12a660af25c8d3852"
+      ],
+      "work_notes": "Notify AWS (amazonaws.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around AWS (amazonaws.com) integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_5086e906feb2acc9",
+    "finding_id": "pf_d0c103e344b3a196",
+    "target_system": "slack",
+    "external_ref_id": "SLK-5370",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "e10dd710b1c3f2cda146d34ae37f827a7cf88861c14a78e824262b80e82a02b5",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: aws (amazonaws.com) (provider_failover) (score=59.05, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `59.05/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_5242a2a12a660af25c8d3852`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify AWS (amazonaws.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_add8e0fed1ba122d",
+    "finding_id": "pf_1075f6911afc35a3",
+    "target_system": "jira",
+    "external_ref_id": "SEC-6659",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "67e1349558ad6369f71c66c390237749ce94eb46af218817b3c81f7a627f6739",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: ves (ves.io) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_1075f6911afc35a3",
+        "asset": "au.bank.in",
+        "composite_score": 59.0,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_c890378c73e100258591492e"
+        ],
+        "remediation_steps": [
+          "Notify ves (ves.io) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around ves (ves.io) integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for ves (ves.io)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_c890378c73e100258591492e\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If no remediation is provided within SLA (24-72 hrs), initiate rollback to prior stable configuration of ves (ves.io) integration."
+      }
+    }
+  },
+  {
+    "id": "del_2713ed1776ac0d65",
+    "finding_id": "pf_1075f6911afc35a3",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-6659",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "94f00351143235386d094f04ed8d6ee0cc573e0cf460dda474d727a2a6f0c00a",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (59.0/100): Supply-chain chokepoint: ves (ves.io) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_1075f6911afc35a3",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_c890378c73e100258591492e"
+      ],
+      "work_notes": "Notify ves (ves.io) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around ves (ves.io) integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_af1c9f9ccddbb301",
+    "finding_id": "pf_1075f6911afc35a3",
+    "target_system": "slack",
+    "external_ref_id": "SLK-6659",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "4c753ed8da250b0dee452cd3636491693557649005d1cfac11101b1d0a1f30a7",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: ves (ves.io) (provider_failover) (score=59.0, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `59.0/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_c890378c73e100258591492e`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify ves (ves.io) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_dd7a563d942f86f0",
+    "finding_id": "pf_73202790da371c1c",
+    "target_system": "jira",
+    "external_ref_id": "SEC-9830",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "cc4f356308017c620306d75a5b7f575cee5d6d33cdc9d8d4791a9097d6d05ab2",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/bootstrap.min.js",
+      "labels": [
+        "mirage",
+        "script_drift",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_73202790da371c1c",
+        "asset": "aubank.in",
+        "composite_score": 53.1,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ],
+        "remediation_steps": [
+          "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/bootstrap.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+          "Pin exact Subresource Integrity (SRI) hash for bootstrap.min.js and restrict script execution via strict Content Security Policy (CSP) header.",
+          "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+        ],
+        "config_snippet": "<!-- PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: Pin SRI + strict CSP for https://www.aubank.in/assets/js/bootstrap.min.js -->\n<script src=\"https://www.aubank.in/assets/js/bootstrap.min.js\" integrity=\"sha384-<computed-sha384-hash>\" crossorigin=\"anonymous\"></script>\n# Response header:\nContent-Security-Policy: script-src 'self' 'sha384-<computed-sha384-hash>'; object-src 'none';",
+        "rollback_note": "If SRI or CSP changes fail to validate, revert to previous configuration and re-verify vendor authorization before reapplying controls."
+      }
+    }
+  },
+  {
+    "id": "del_17d412e6b0b9227c",
+    "finding_id": "pf_73202790da371c1c",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-9830",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "f88abc0c6937798a9809aa02d9b5244091b31c3adbf103f0f6b210ce69c77e69",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (53.1/100): Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/bootstrap.min.js",
+      "assignment_group": "Payment AppSec & Frontend Engineering",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_73202790da371c1c",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_bfffcd6792dc78baef024234"
+      ],
+      "work_notes": "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/bootstrap.min.js (PCI DSS v4.0.1 Req 6.4.3).\nPin exact Subresource Integrity (SRI) hash for bootstrap.min.js and restrict script execution via strict Content Security Policy (CSP) header.\nEnable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+    }
+  },
+  {
+    "id": "del_bf874bb7f98a7dd1",
+    "finding_id": "pf_73202790da371c1c",
+    "target_system": "slack",
+    "external_ref_id": "SLK-9830",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "67bbae9da84b69c72ea3c6f811700a939f384d71f4ce6b30f1ea740a1081c2af",
+    "payload": {
+      "text": "[Mirage Act] Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/bootstrap.min.js (score=53.1, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `53.1/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_bfffcd6792dc78baef024234`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Verify business justification and vendor authorization for https://www.aubank.in/assets/js/bootstrap.min.js (PCI DSS v4.0.1 Req 6.4.3)."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_1a267276c1b8cdb5",
+    "finding_id": "pf_e7065ee9e3e9cf94",
+    "target_system": "jira",
+    "external_ref_id": "SEC-7206",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "f0ef7c88811f1fb1098f6810bb4caa3de8585951546f46afa7752362330b4ad3",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.touchSwipe.min.js",
+      "labels": [
+        "mirage",
+        "script_drift",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_e7065ee9e3e9cf94",
+        "asset": "aubank.in",
+        "composite_score": 53.1,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ],
+        "remediation_steps": [
+          "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/jquery.touchSwipe.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+          "Pin exact Subresource Integrity (SRI) hash for the script and enforce via strict Content Security Policy (CSP) header.",
+          "Enable automated drift alerts for script hash changes (PCI DSS v4.0.1 Req 11.6.1) and investigate any deviations."
+        ],
+        "config_snippet": "<!-- PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: Pin SRI + strict CSP for https://www.aubank.in/assets/js/jquery.touchSwipe.min.js -->\n<script src=\"https://www.aubank.in/assets/js/jquery.touchSwipe.min.js\" integrity=\"sha384-<computed-sha384-hash>\" crossorigin=\"anonymous\"></script>\n# Response header:\nContent-Security-Policy: script-src 'self' 'sha384-<computed-sha384-hash>'; object-src 'none';",
+        "rollback_note": "If the SRI pinning or CSP update fails, revert to the previous configuration and maintain SRI as missing until vendor authorization is obtained."
+      }
+    }
+  },
+  {
+    "id": "del_a5ec1f012c19333c",
+    "finding_id": "pf_e7065ee9e3e9cf94",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-7206",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "203e47ac41cd7b3493f4206baa71cfd4e95aba621910adf2e995b7de97485f43",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (53.1/100): Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.touchSwipe.min.js",
+      "assignment_group": "Payment AppSec & Frontend Engineering",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_e7065ee9e3e9cf94",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_bfffcd6792dc78baef024234"
+      ],
+      "work_notes": "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/jquery.touchSwipe.min.js (PCI DSS v4.0.1 Req 6.4.3).\nPin exact Subresource Integrity (SRI) hash for the script and enforce via strict Content Security Policy (CSP) header.\nEnable automated drift alerts for script hash changes (PCI DSS v4.0.1 Req 11.6.1) and investigate any deviations."
+    }
+  },
+  {
+    "id": "del_2f256bb68990529d",
+    "finding_id": "pf_e7065ee9e3e9cf94",
+    "target_system": "slack",
+    "external_ref_id": "SLK-7206",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "c0ef5012874828ef7e6d09a7238a6a36118b01c24210b1e9e669f859942553ef",
+    "payload": {
+      "text": "[Mirage Act] Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.touchSwipe.min.js (score=53.1, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `53.1/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_bfffcd6792dc78baef024234`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Verify business justification and vendor authorization for https://www.aubank.in/assets/js/jquery.touchSwipe.min.js (PCI DSS v4.0.1 Req 6.4.3)."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_de5a31d442715f2f",
+    "finding_id": "pf_f126e49e427a4bf6",
+    "target_system": "jira",
+    "external_ref_id": "SEC-9076",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "51a51bec3ffc25979ac3f774b1e23c1a1f0f89b609a1849d2cb3a4b25519bedb",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.min.js",
+      "labels": [
+        "mirage",
+        "script_drift",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1220-055406",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_f126e49e427a4bf6",
+        "asset": "aubank.in",
+        "composite_score": 53.1,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ],
+        "remediation_steps": [
+          "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/jquery.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+          "Pin exact Subresource Integrity (SRI) hash for jquery.min.js and restrict script execution via strict CSP header.",
+          "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+        ],
+        "config_snippet": "<!-- PCI DSS v4.0.1 Req 6.4.3 & 11.6.1: Pin SRI + strict CSP for https://www.aubank.in/assets/js/jquery.min.js -->\n<script src=\"https://www.aubank.in/assets/js/jquery.min.js\" integrity=\"sha384-<computed-sha384-hash>\" crossorigin=\"anonymous\"></script>\n# Response header:\nContent-Security-Policy: script-src 'self' 'sha384-<computed-sha384-hash>'; object-src 'none';",
+        "rollback_note": "If SRI or CSP changes are not approved, revert to previous configuration and maintain current script loading behavior."
+      }
+    }
+  },
+  {
+    "id": "del_564f2f664cce3ccb",
+    "finding_id": "pf_f126e49e427a4bf6",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-9076",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "75893d5271668d9a19057b30c474db69438948e3ff409264dfd2ac8b4a227204",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (53.1/100): Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.min.js",
+      "assignment_group": "Payment AppSec & Frontend Engineering",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_f126e49e427a4bf6",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_bfffcd6792dc78baef024234"
+      ],
+      "work_notes": "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/jquery.min.js (PCI DSS v4.0.1 Req 6.4.3).\nPin exact Subresource Integrity (SRI) hash for jquery.min.js and restrict script execution via strict CSP header.\nEnable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+    }
+  },
+  {
+    "id": "del_8cd10f61303ddddc",
+    "finding_id": "pf_f126e49e427a4bf6",
+    "target_system": "slack",
+    "external_ref_id": "SLK-9076",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "3f8b69a83d0e6b7160e61ca66163d0f04745e1f836bcc2a35830f1757ac2e822",
+    "payload": {
+      "text": "[Mirage Act] Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.min.js (score=53.1, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `53.1/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_bfffcd6792dc78baef024234`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Verify business justification and vendor authorization for https://www.aubank.in/assets/js/jquery.min.js (PCI DSS v4.0.1 Req 6.4.3)."
+          }
+        }
+      ]
+    }
+  }
+]

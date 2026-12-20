@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "del_7655b7cbd477fc63",
+    "finding_id": "pf_0b24d239c7d975ea",
+    "target_system": "jira",
+    "external_ref_id": "SEC-8998",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "43622ed166f944e51ee56c61b59a89f29180986ebd76fb8fe8476b315c39ab5d",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Upstream vendor threat exposure: trendmicro.com (Tier 3 cdn_waf)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_0b24d239c7d975ea",
+        "asset": "aubank.in",
+        "composite_score": 68.37,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_14d5a7ca5da4836b01743b39",
+          "ev_d992524a42d4848a765d386e"
+        ],
+        "remediation_steps": [
+          "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for trendmicro.com\n# 1. Issue formal security inquiry referencing evidence IDs: ev_14d5a7ca5da4836b01743b39, ev_d992524a42d4848a765d386e\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+        "rollback_note": "If no IOC or patch attestation is received from trendmicro.com within SLA timeframe, revert to prior WAF configuration and isolate affected MX records."
+      }
+    }
+  },
+  {
+    "id": "del_492b73eadabf908a",
+    "finding_id": "pf_0b24d239c7d975ea",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-8998",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "bf6731cacff621935e0012a6a488e9bccf217c8e9a2b83a08efff644a34516c3",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (68.37/100): Upstream vendor threat exposure: trendmicro.com (Tier 3 cdn_waf)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_0b24d239c7d975ea",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_14d5a7ca5da4836b01743b39",
+        "ev_d992524a42d4848a765d386e"
+      ],
+      "work_notes": "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_0bc1154c5fbeb27f",
+    "finding_id": "pf_0b24d239c7d975ea",
+    "target_system": "slack",
+    "external_ref_id": "SLK-8998",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "d30d362cf540cd3ebe896e95a381de3e8927130d5b0087c81465ec6f66c445b6",
+    "payload": {
+      "text": "[Mirage Act] Upstream vendor threat exposure: trendmicro.com (Tier 3 cdn_waf) (score=68.37, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `68.37/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_14d5a7ca5da4836b01743b39, ev_d992524a42d4848a765d386e`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_264f56139db25c38",
+    "finding_id": "pf_ae573cf3c4eb857d",
+    "target_system": "jira",
+    "external_ref_id": "SEC-6830",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "a5f303953737414953fe2d1cb652c0ea20fdd25b4126985c525e1731a8a0fe6e",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Upstream vendor threat exposure: domaincontrol.com (Tier 3 cdn_waf)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_ae573cf3c4eb857d",
+        "asset": "aubank.in",
+        "composite_score": 68.37,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_ed201ccb1d4f707927148282",
+          "ev_190cedadd786d404c6ce4010",
+          "ev_112485e20a1c5b4acf9fc442"
+        ],
+        "remediation_steps": [
+          "Notify domaincontrol.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around domaincontrol.com integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for domaincontrol.com\n# 1. Issue formal security inquiry referencing evidence IDs: ev_ed201ccb1d4f707927148282, ev_190cedadd786d404c6ce4010, ev_112485e20a1c5b4acf9fc442\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+        "rollback_note": "If mitigation fails within SLA, revert to prior configuration and isolate the CNAME record until vendor remediation is confirmed."
+      }
+    }
+  },
+  {
+    "id": "del_b896c584a4457b0e",
+    "finding_id": "pf_ae573cf3c4eb857d",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-6830",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "50bd64b2cda6be07debb6f1e9ffc30870c57b4ed4c1d0215f6bfdf8208e38ec3",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (68.37/100): Upstream vendor threat exposure: domaincontrol.com (Tier 3 cdn_waf)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_ae573cf3c4eb857d",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_ed201ccb1d4f707927148282",
+        "ev_190cedadd786d404c6ce4010",
+        "ev_112485e20a1c5b4acf9fc442"
+      ],
+      "work_notes": "Notify domaincontrol.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around domaincontrol.com integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_2d4422b6c6b65ac6",
+    "finding_id": "pf_ae573cf3c4eb857d",
+    "target_system": "slack",
+    "external_ref_id": "SLK-6830",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "993c08d7af137fc7db861ef274b69d06817dee2341c2635317d1f4d12735c308",
+    "payload": {
+      "text": "[Mirage Act] Upstream vendor threat exposure: domaincontrol.com (Tier 3 cdn_waf) (score=68.37, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `68.37/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_ed201ccb1d4f707927148282, ev_190cedadd786d404c6ce4010, ev_112485e20a1c5b4acf9fc442`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify domaincontrol.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_6610cb7bd25f85ee",
+    "finding_id": "pf_d3d65e413da865e8",
+    "target_system": "jira",
+    "external_ref_id": "SEC-5058",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "6a53961bc1c14253cf8ddc0bfecc0e4aa03ce4840251393da5358489c7f2d36f",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Upstream vendor threat exposure: zoho.in (Tier 3 crm_chat)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_d3d65e413da865e8",
+        "asset": "aubank.in",
+        "composite_score": 68.37,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961",
+          "ev_faa38471abc75297fe96a5a4"
+        ],
+        "remediation_steps": [
+          "Notify zoho.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zoho.in integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for zoho.in\n# 1. Issue formal security inquiry referencing evidence IDs: ev_1fca0de9fdee74cc24e65961, ev_faa38471abc75297fe96a5a4\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+        "rollback_note": "If no IOC attestation is received within 24 hours, revert to pre-integration security posture and isolate zoho.in integration."
+      }
+    }
+  },
+  {
+    "id": "del_d2ba4bc7c93455ad",
+    "finding_id": "pf_d3d65e413da865e8",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-5058",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "240d6a8168130b72abb2560f04dd120b2b6d80c1d395016fb139a4cb3e6caa58",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (68.37/100): Upstream vendor threat exposure: zoho.in (Tier 3 crm_chat)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_d3d65e413da865e8",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_1fca0de9fdee74cc24e65961",
+        "ev_faa38471abc75297fe96a5a4"
+      ],
+      "work_notes": "Notify zoho.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zoho.in integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_48b7e9562ddc14e7",
+    "finding_id": "pf_d3d65e413da865e8",
+    "target_system": "slack",
+    "external_ref_id": "SLK-5058",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "178bc63448fcc2ad5c6a4a2dcbc93c1ef88fd37d871a0c6fb3ddad66adb96e67",
+    "payload": {
+      "text": "[Mirage Act] Upstream vendor threat exposure: zoho.in (Tier 3 crm_chat) (score=68.37, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `68.37/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_1fca0de9fdee74cc24e65961, ev_faa38471abc75297fe96a5a4`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify zoho.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_0baa3bc30167ff5a",
+    "finding_id": "pf_fd8252330be590a3",
+    "target_system": "jira",
+    "external_ref_id": "SEC-1932",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "f39e284d30b2396b064a7cbb51d5beb47dbf59b83b25e6adcf4dfb24b9be37a7",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Upstream vendor threat exposure: amazonses.com (Tier 3 email)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_fd8252330be590a3",
+        "asset": "aubank.in",
+        "composite_score": 68.37,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961",
+          "ev_1e8777fdec02eefc87dd476c"
+        ],
+        "remediation_steps": [
+          "Notify amazonses.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around amazonses.com integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for amazonses.com\n# 1. Issue formal security inquiry referencing evidence IDs: ev_1fca0de9fdee74cc24e65961, ev_1e8777fdec02eefc87dd476c\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+        "rollback_note": "If mitigation fails, revert to previous SPF configuration and maintain existing egress allowlisting rules until vendor patch is validated."
+      }
+    }
+  },
+  {
+    "id": "del_5314701b50b53beb",
+    "finding_id": "pf_fd8252330be590a3",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-1932",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "e602c960d5ad088d3582a236bc88218786e235983e43a8781efac8bae1ab69d9",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (68.37/100): Upstream vendor threat exposure: amazonses.com (Tier 3 email)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_fd8252330be590a3",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_1fca0de9fdee74cc24e65961",
+        "ev_1e8777fdec02eefc87dd476c"
+      ],
+      "work_notes": "Notify amazonses.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around amazonses.com integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_2eab0ed45c8b4528",
+    "finding_id": "pf_fd8252330be590a3",
+    "target_system": "slack",
+    "external_ref_id": "SLK-1932",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "e91bbd3151812daab86b9ace2788b291db44af13384b22f7c40c4f6b390f4f5b",
+    "payload": {
+      "text": "[Mirage Act] Upstream vendor threat exposure: amazonses.com (Tier 3 email) (score=68.37, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `68.37/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_1fca0de9fdee74cc24e65961, ev_1e8777fdec02eefc87dd476c`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify amazonses.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_d14a42ef844771e5",
+    "finding_id": "pf_8d4ae202fe50e4b7",
+    "target_system": "jira",
+    "external_ref_id": "SEC-8470",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "c12e72e6ca359693832cf671b72980dba1eadc925c394b9b47115c2c34a7b9ac",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Upstream vendor threat exposure: transmail.net.in (Tier 3 email)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_8d4ae202fe50e4b7",
+        "asset": "aubank.in",
+        "composite_score": 66.51,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961",
+          "ev_9b3d6cca29176d0975c61d11"
+        ],
+        "remediation_steps": [
+          "Notify transmail.net.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around transmail.net.in integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for transmail.net.in\n# 1. Issue formal security inquiry referencing evidence IDs: ev_1fca0de9fdee74cc24e65961, ev_9b3d6cca29176d0975c61d11\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+        "rollback_note": "If no patch or IOC is provided within SLA, revert to legacy email routing and isolate transmail.net.in integration until remediation is confirmed."
+      }
+    }
+  },
+  {
+    "id": "del_9374746e9aea41ee",
+    "finding_id": "pf_8d4ae202fe50e4b7",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-8470",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "e8e5831747dd73d430abd871402a58c18df8c89173aca6b1d15bb708f53ebde0",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (66.51/100): Upstream vendor threat exposure: transmail.net.in (Tier 3 email)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_8d4ae202fe50e4b7",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_1fca0de9fdee74cc24e65961",
+        "ev_9b3d6cca29176d0975c61d11"
+      ],
+      "work_notes": "Notify transmail.net.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around transmail.net.in integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_ee7bb336c5dfda34",
+    "finding_id": "pf_8d4ae202fe50e4b7",
+    "target_system": "slack",
+    "external_ref_id": "SLK-8470",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "237397db36784543b270d6ed08c9eaea53defd80a02844ac12c03daea27ed6da",
+    "payload": {
+      "text": "[Mirage Act] Upstream vendor threat exposure: transmail.net.in (Tier 3 email) (score=66.51, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `66.51/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_1fca0de9fdee74cc24e65961, ev_9b3d6cca29176d0975c61d11`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify transmail.net.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_450e26680c15b449",
+    "finding_id": "pf_c833c22431cda0ba",
+    "target_system": "jira",
+    "external_ref_id": "SEC-2540",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "b6fa3075b3f79b0997285fd5050667a27eb17fd4aff8ab0d0913184df120ca0f",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] [CORROBORATED_SIGNAL] brand_mention targeting zoho.in (Kudelski)",
+      "labels": [
+        "mirage",
+        "darkweb_threat",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_c833c22431cda0ba",
+        "asset": "aubank.in",
+        "composite_score": 63.32,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_968912330653358c19a24ba3",
+          "ev_faa38471abc75297fe96a5a4"
+        ],
+        "remediation_steps": [
+          "Correlate CORROBORATED_SIGNAL claim (Kudelski) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+          "Block confirmed malicious IOCs associated with zoho.in at proxy/DNS/WAF and audit privileged accounts.",
+          "No internal compromise is confirmed; no immediate CERT-In incident reporting required."
+        ],
+        "config_snippet": "# SOC Threat Triage Checklist (CORROBORATED_SIGNAL \u2014 zoho.in / Kudelski)\n# 1. Treat as unverified claim until internal telemetry corroborates\n# 2. Hunt SIEM/EDR for related IOCs and enforce MFA/password reset if infostealer exposure exists\n# 3. Prepare CERT-In 6-hour notification draft if internal compromise is confirmed",
+        "rollback_note": "No rollback required as no breach or system compromise has been confirmed."
+      }
+    }
+  },
+  {
+    "id": "del_0aae881d49b0c64a",
+    "finding_id": "pf_c833c22431cda0ba",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-2540",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "e95fb7d54073114e2e88696c1c659bfccd28a040e7e310a879a3f5b1f6f57b46",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (63.32/100): [CORROBORATED_SIGNAL] brand_mention targeting zoho.in (Kudelski)",
+      "assignment_group": "SOC Threat Intelligence & Incident Response",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_c833c22431cda0ba",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_968912330653358c19a24ba3",
+        "ev_faa38471abc75297fe96a5a4"
+      ],
+      "work_notes": "Correlate CORROBORATED_SIGNAL claim (Kudelski) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.\nBlock confirmed malicious IOCs associated with zoho.in at proxy/DNS/WAF and audit privileged accounts.\nNo internal compromise is confirmed; no immediate CERT-In incident reporting required."
+    }
+  },
+  {
+    "id": "del_6286fb18f089ebce",
+    "finding_id": "pf_c833c22431cda0ba",
+    "target_system": "slack",
+    "external_ref_id": "SLK-2540",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "2f4eba64e2e5b76cf7b74dfeb3cc2ef88cd1dfe82d98a779da6a78d7f9a4e822",
+    "payload": {
+      "text": "[Mirage Act] [CORROBORATED_SIGNAL] brand_mention targeting zoho.in (Kudelski) (score=63.32, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `63.32/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_968912330653358c19a24ba3, ev_faa38471abc75297fe96a5a4`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Correlate CORROBORATED_SIGNAL claim (Kudelski) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_9be181cdf46d54b9",
+    "finding_id": "pf_f03a428caa775fb8",
+    "target_system": "jira",
+    "external_ref_id": "SEC-2773",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "ab5048fbe000ba3d3265e2a1391dd41932fc28b81287e380a55b54ecd002b1c6",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] [tls_cert] cert-expiring @ au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_f03a428caa775fb8",
+        "asset": "au.bank.in",
+        "composite_score": 57.62,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_f5e2f7891447a570847ea75a"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "If changes fail, revert to previous TLS configuration and ensure certificate renewal is scheduled to avoid service disruption."
+      }
+    }
+  },
+  {
+    "id": "del_383ec9ea156ff464",
+    "finding_id": "pf_f03a428caa775fb8",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-2773",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "01d029c7f146f5fc86ec5667f0a39046d2dfb7be064223092b15c3d89efea47b",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (57.62/100): [tls_cert] cert-expiring @ au.bank.in",
+      "assignment_group": "Infrastructure & PKI Team",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_f03a428caa775fb8",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_f5e2f7891447a570847ea75a"
+      ],
+      "work_notes": "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on au.bank.in.\nValidate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+    }
+  },
+  {
+    "id": "del_8f5c026edce8235e",
+    "finding_id": "pf_f03a428caa775fb8",
+    "target_system": "slack",
+    "external_ref_id": "SLK-2773",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "bb3db8d4038bf59d47aa1b21f098fea4de423f1c69ed1a9556273eda88f17752",
+    "payload": {
+      "text": "[Mirage Act] [tls_cert] cert-expiring @ au.bank.in (score=57.62, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `57.62/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_f5e2f7891447a570847ea75a`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on au.bank.in."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_6c96949d70bb774a",
+    "finding_id": "pf_fb7d2c946d81d415",
+    "target_system": "jira",
+    "external_ref_id": "SEC-1648",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "2d9658c3791bb19a889c8ed1df70333811bd604019798b36f80e167848f9a9b5",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] [tls_cert] cert-expiring @ aubank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_fb7d2c946d81d415",
+        "asset": "aubank.in",
+        "composite_score": 57.62,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_e4090fc765cddb3859186ec6"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on aubank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "If changes fail, revert to previous TLS configuration and validate certificate expiration date remains unchanged."
+      }
+    }
+  },
+  {
+    "id": "del_434e8e070f39fa85",
+    "finding_id": "pf_fb7d2c946d81d415",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-1648",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "4d72afc3bf359f1c8d95843d33a321ea5406fa74c06b4307dfefc7c484f298cc",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (57.62/100): [tls_cert] cert-expiring @ aubank.in",
+      "assignment_group": "Infrastructure & PKI Team",
+      "cmdb_ci": "aubank.in",
+      "u_mirage_finding_id": "pf_fb7d2c946d81d415",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_e4090fc765cddb3859186ec6"
+      ],
+      "work_notes": "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on aubank.in.\nValidate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+    }
+  },
+  {
+    "id": "del_aee6c1a139bbbeb5",
+    "finding_id": "pf_fb7d2c946d81d415",
+    "target_system": "slack",
+    "external_ref_id": "SLK-1648",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "0201ff1b26de1935b5ea36c1642715eff93d0cb546fdb08d79c63c409d796280",
+    "payload": {
+      "text": "[Mirage Act] [tls_cert] cert-expiring @ aubank.in (score=57.62, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `aubank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `57.62/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Perimeter"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_e4090fc765cddb3859186ec6`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on aubank.in."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_fad08ade66a271b4",
+    "finding_id": "pf_383d389b525985f9",
+    "target_system": "jira",
+    "external_ref_id": "SEC-1772",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "40c2b41dfd11016487b9e32fca4165bfbaf1e0a0894b71729d5f6938fbee4772",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] CVE-2020-11022 on jQuery (1.12.4) @ strapi-netbanking.cug.au.bank.in",
+      "labels": [
+        "mirage",
+        "cve",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_383d389b525985f9",
+        "asset": "strapi-netbanking.cug.au.bank.in",
+        "composite_score": 54.03,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "NetBanking"
+        ],
+        "evidence_ids": [
+          "ev_2f6a97de37d0b2d5cbb932f6",
+          "ev_f8f51eeeb6b20058424585fc"
+        ],
+        "remediation_steps": [
+          "Upgrade jQuery on strapi-netbanking.cug.au.bank.in from 1.12.4 to >= 3.7.1 (fixes CVE-2020-11022 DOM XSS / prototype pollution).",
+          "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+          "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+        ],
+        "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+        "rollback_note": "If upgrade fails, revert to jQuery 1.12.4 and maintain WAF XSS virtual patch until a secure fix is deployed."
+      }
+    }
+  },
+  {
+    "id": "del_b86897fc02cedad4",
+    "finding_id": "pf_9ea9e07a78e80dd1",
+    "target_system": "jira",
+    "external_ref_id": "SEC-6224",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "841fe32d75b339e20d817379ca4978a69b172bf9cc5e13c4589b9857c5ece69f",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] Upstream vendor threat exposure: exclaimer.net (Tier 3 email)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_9ea9e07a78e80dd1",
+        "asset": "aubank.in",
+        "composite_score": 53.56,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961",
+          "ev_c8caab0656a2d5aa04d8ede4"
+        ],
+        "remediation_steps": [
+          "Notify exclaimer.net security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around exclaimer.net integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for exclaimer.net\n# 1. Issue formal security inquiry referencing evidence IDs: ev_1fca0de9fdee74cc24e65961, ev_c8caab0656a2d5aa04d8ede4\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+        "rollback_note": "If no valid patch or IOC is provided within SLA, revert to prior configuration and isolate exclaimer.net integration until remediation is confirmed."
+      }
+    }
+  },
+  {
+    "id": "del_c891855efae492ae",
+    "finding_id": "pf_3e54a80b42343bad",
+    "target_system": "jira",
+    "external_ref_id": "SEC-4484",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "39246fc9163595443e283f689e989614b55d6f7219e65f611d2500b28a454ede",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] CVE-2020-11023 on jQuery (1.12.4) @ strapi-netbanking.cug.au.bank.in",
+      "labels": [
+        "mirage",
+        "cve",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_3e54a80b42343bad",
+        "asset": "strapi-netbanking.cug.au.bank.in",
+        "composite_score": 53.19,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "NetBanking"
+        ],
+        "evidence_ids": [
+          "ev_1c9b5da7823538b5c4e34e5e",
+          "ev_f8f51eeeb6b20058424585fc"
+        ],
+        "remediation_steps": [
+          "Upgrade jQuery on strapi-netbanking.cug.au.bank.in from 1.12.4 to >= 3.7.1 (fixes CVE-2020-11023 DOM XSS / prototype pollution).",
+          "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+          "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+        ],
+        "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+        "rollback_note": "If upgrade fails, revert to jQuery 1.12.4 and maintain WAF XSS virtual patch until a verified fix is deployed."
+      }
+    }
+  },
+  {
+    "id": "del_bcc506df85e42e11",
+    "finding_id": "pf_08cd01f0d7a3e9e7",
+    "target_system": "jira",
+    "external_ref_id": "SEC-5987",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "d5e41b73219ed73c9744b4a0525e8cb47ca2dc8a49ff940607dd41d448c1736b",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ website-logs.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_08cd01f0d7a3e9e7",
+        "asset": "website-logs.au.bank.in",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_9352f09a93d04d6150fdb114"
+        ],
+        "remediation_steps": [
+          "Validate certificate chain and SAN coverage for website-logs.au.bank.in using evidence ev_9352f09a93d04d6150fdb114.",
+          "Ensure automated ACME/PKI renewal timers are configured to prevent certificate expiry."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "If renewal fails, revert to previous certificate configuration and notify security team for manual intervention."
+      }
+    }
+  },
+  {
+    "id": "del_ff250c2114d5c777",
+    "finding_id": "pf_2b0c00b3ded28ced",
+    "target_system": "jira",
+    "external_ref_id": "SEC-3104",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "8d333a4bcb426e95c929f058db47d2c6fed6f3bde66ccad518437388e2d46fae",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ ww1.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_2b0c00b3ded28ced",
+        "asset": "ww1.au.bank.in",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_590e3e2262bf1b367b8726ba"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on ww1.au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades."
+      }
+    }
+  },
+  {
+    "id": "del_10d2232121a48523",
+    "finding_id": "pf_4355970b58ec091f",
+    "target_system": "jira",
+    "external_ref_id": "SEC-3301",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "4d45800d9c5e20aef840eb5c4dfd45e23b83b3740f762b8ba28faea9d7101e73",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ web-api.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_4355970b58ec091f",
+        "asset": "web-api.au.bank.in",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_42791e7018ac9cb26d7ece7e"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on web-api.au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades."
+      }
+    }
+  },
+  {
+    "id": "del_d4b42afdc6233fb8",
+    "finding_id": "pf_4bbf80c1815e0aed",
+    "target_system": "jira",
+    "external_ref_id": "SEC-5689",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "3b2f8914f6eed5a0aaf6f7fe6c7484a5e72928d9f4850e18cceb35cf19f1c493",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ mcard.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_4bbf80c1815e0aed",
+        "asset": "mcard.au.bank.in",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_1b361c5fb3d0860e39ee48e7"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on mcard.au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades."
+      }
+    }
+  },
+  {
+    "id": "del_79b457f5b2be4eed",
+    "finding_id": "pf_cfe1b40cfa282c88",
+    "target_system": "jira",
+    "external_ref_id": "SEC-1999",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "35e249e876fd0cb9a3ad7b55ff0f892d814c96540c0457ec993b5eb5a0df94f1",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ we-api.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_cfe1b40cfa282c88",
+        "asset": "we-api.au.bank.in",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_afa545115a9e69c80992e204"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on we-api.au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades."
+      }
+    }
+  },
+  {
+    "id": "del_7c811f569ce9d775",
+    "finding_id": "pf_d22f9cf03ba784e6",
+    "target_system": "jira",
+    "external_ref_id": "SEC-5752",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "98540878ccf64ac49f986e982d6745b41d5c59e4054c737f0aa5ab59d35ceb99",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ aeps.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_d22f9cf03ba784e6",
+        "asset": "aeps.au.bank.in",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_48a50dace343f8d18e147fe1"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on aeps.au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades."
+      }
+    }
+  },
+  {
+    "id": "del_613d5e58628902c0",
+    "finding_id": "pf_e4042152bb089902",
+    "target_system": "jira",
+    "external_ref_id": "SEC-2636",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "8dfb69a35b64eacd9500f4293cfadbc8e34d5e378b46fb26333b5438f9bb31de",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ clientengine.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_e4042152bb089902",
+        "asset": "clientengine.au.bank.in",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_538fc612ac47e4d80ffd6cc6"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on clientengine.au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades."
+      }
+    }
+  },
+  {
+    "id": "del_9a1f4b782e5ee41b",
+    "finding_id": "pf_2080e35941fe61e7",
+    "target_system": "jira",
+    "external_ref_id": "SEC-3085",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "d64ff2a9ddec70674aad43e302f2aa3ad122cff86e8611475dcf65b3fd727adb",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ aemassets.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_2080e35941fe61e7",
+        "asset": "aemassets.au.bank.in",
+        "composite_score": 50.75,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_f8e492721dd068dcf0f41e72"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on aemassets.au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades."
+      }
+    }
+  },
+  {
+    "id": "del_3fe6d81167d50b48",
+    "finding_id": "pf_d4350c84e1752057",
+    "target_system": "jira",
+    "external_ref_id": "SEC-7807",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "4369392d7da8320a2b710389210c35eb2ff9f6f7f2ba5f2f159d82d7ec36769c",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] [tls_cert] cert-expiring @ sr.au.bank.in",
+      "labels": [
+        "mirage",
+        "misconfiguration",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_d4350c84e1752057",
+        "asset": "sr.au.bank.in",
+        "composite_score": 50.75,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_823973f1a61927344f1f65ef"
+        ],
+        "remediation_steps": [
+          "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on sr.au.bank.in.",
+          "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+        ],
+        "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+        "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades."
+      }
+    }
+  },
+  {
+    "id": "del_ff9b542205702fb5",
+    "finding_id": "pf_2232b8b526ba3c34",
+    "target_system": "jira",
+    "external_ref_id": "SEC-8571",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "b7d472a6075d85420d2d5a64f4fbf18b7fd73262278df471380e23e69a262616",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] CVE-2019-11358 on jQuery (1.12.4) @ strapi-netbanking.cug.au.bank.in",
+      "labels": [
+        "mirage",
+        "cve",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_2232b8b526ba3c34",
+        "asset": "strapi-netbanking.cug.au.bank.in",
+        "composite_score": 50.24,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "NetBanking"
+        ],
+        "evidence_ids": [
+          "ev_ccdd4401bc2ec19984253184",
+          "ev_f8f51eeeb6b20058424585fc"
+        ],
+        "remediation_steps": [
+          "Upgrade jQuery on strapi-netbanking.cug.au.bank.in from 1.12.4 to >= 3.7.1 (fixes CVE-2019-11358 DOM XSS / prototype pollution).",
+          "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+          "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+        ],
+        "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+        "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs."
+      }
+    }
+  },
+  {
+    "id": "del_5235914d90c7d619",
+    "finding_id": "pf_5a0265d7fc64f4da",
+    "target_system": "jira",
+    "external_ref_id": "SEC-3152",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "3f188f235e3b03bb15904a87c278d278a3ad2c577ec9e3f8d9f2a63d3ae3991f",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] CVE-2020-11022 on jQuery (1.12.4) @ 104.18.18.242",
+      "labels": [
+        "mirage",
+        "cve",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_5a0265d7fc64f4da",
+        "asset": "104.18.18.242",
+        "composite_score": 46.55,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "NetBanking"
+        ],
+        "evidence_ids": [
+          "ev_628de6152792a9ad5c48f77e",
+          "ev_96cd29ef7ab7f660dabd0b12"
+        ],
+        "remediation_steps": [
+          "Upgrade jQuery on 104.18.18.242 from 1.12.4 to >= 3.7.1 (fixes CVE-2020-11022 DOM XSS / prototype pollution).",
+          "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+          "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+        ],
+        "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+        "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs."
+      }
+    }
+  },
+  {
+    "id": "del_6dfe783b748e06df",
+    "finding_id": "pf_a71265d78cf61fdf",
+    "target_system": "jira",
+    "external_ref_id": "SEC-4720",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "b81b0133c99e57be5f8c88303744b96ac4e4c81ed7c671c67a8eee7abf9822ef",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] CVE-2020-11023 on jQuery (1.12.4) @ 104.18.18.242",
+      "labels": [
+        "mirage",
+        "cve",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_a71265d78cf61fdf",
+        "asset": "104.18.18.242",
+        "composite_score": 45.71,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "NetBanking"
+        ],
+        "evidence_ids": [
+          "ev_941aba91301a03615dbd5144",
+          "ev_96cd29ef7ab7f660dabd0b12"
+        ],
+        "remediation_steps": [
+          "Upgrade jQuery on 104.18.18.242 from 1.12.4 to >= 3.7.1 (fixes CVE-2020-11023 DOM XSS / prototype pollution).",
+          "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+          "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+        ],
+        "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+        "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs."
+      }
+    }
+  },
+  {
+    "id": "del_e3fcbf2f47a0ab61",
+    "finding_id": "pf_0720867544adbce0",
+    "target_system": "jira",
+    "external_ref_id": "SEC-5322",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "7c8c7f3138b71519e4f4a511e4e507b36bd039bd193f3b2c3875352a11ac3488",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] CVE-2019-11358 on jQuery (1.12.4) @ 104.18.18.242",
+      "labels": [
+        "mirage",
+        "cve",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_0720867544adbce0",
+        "asset": "104.18.18.242",
+        "composite_score": 42.76,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "NetBanking"
+        ],
+        "evidence_ids": [
+          "ev_95f31ea32ef3f59c77b3c7cd",
+          "ev_96cd29ef7ab7f660dabd0b12"
+        ],
+        "remediation_steps": [
+          "Upgrade jQuery on 104.18.18.242 from 1.12.4 to >= 3.7.1 (fixes CVE-2019-11358 DOM XSS / prototype pollution).",
+          "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+          "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+        ],
+        "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+        "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs."
+      }
+    }
+  },
+  {
+    "id": "del_3664d7aaee986250",
+    "finding_id": "pf_d2295e57ccc7296e",
+    "target_system": "jira",
+    "external_ref_id": "SEC-7794",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "7599711ff298de2dbb28c375363e9df0bd13dfdbf94b4c9646174272e1554cbd",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] CVE-2015-9251 on jQuery (1.12.4) @ strapi-netbanking.cug.au.bank.in",
+      "labels": [
+        "mirage",
+        "cve",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_d2295e57ccc7296e",
+        "asset": "strapi-netbanking.cug.au.bank.in",
+        "composite_score": 38.76,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "NetBanking"
+        ],
+        "evidence_ids": [
+          "ev_b239458d47628f2e7a7e3b59",
+          "ev_f8f51eeeb6b20058424585fc"
+        ],
+        "remediation_steps": [
+          "Upgrade jQuery on strapi-netbanking.cug.au.bank.in from 1.12.4 to >= 3.7.1 (fixes CVE-2015-9251 DOM XSS / prototype pollution).",
+          "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+          "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+        ],
+        "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+        "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs."
+      }
+    }
+  },
+  {
+    "id": "del_af54944bf3fef6b7",
+    "finding_id": "pf_d68ef5e022b61562",
+    "target_system": "jira",
+    "external_ref_id": "SEC-1373",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "28a9a68f245c4e2c6ed23d17a98ea923c7e892ab0a2282739bf3cbef0c2f37b5",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] CVE-2015-9251 on jQuery (1.12.4) @ 104.18.18.242",
+      "labels": [
+        "mirage",
+        "cve",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-live-02",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_d68ef5e022b61562",
+        "asset": "104.18.18.242",
+        "composite_score": 31.28,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "NetBanking"
+        ],
+        "evidence_ids": [
+          "ev_1613d6cc93062161a082255e",
+          "ev_96cd29ef7ab7f660dabd0b12"
+        ],
+        "remediation_steps": [
+          "Upgrade jQuery on 104.18.18.242 from 1.12.4 to >= 3.7.1 (fixes CVE-2015-9251 DOM XSS / prototype pollution).",
+          "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+          "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+        ],
+        "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+        "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs."
+      }
+    }
+  }
+]

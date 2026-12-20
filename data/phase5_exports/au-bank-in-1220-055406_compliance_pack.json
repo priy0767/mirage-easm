@@ -1,0 +1,845 @@
+{
+  "scan_id": "au-bank-in-1220-055406",
+  "scope_id": "au_bank_real",
+  "scope_mode": "passive_readonly",
+  "generated_at": "2026-12-20T06:32:30Z",
+  "rbi_it_outsourcing": {
+    "standard": "RBI Master Direction on Outsourcing of Information Technology Services (2023)",
+    "scan_id": "au-bank-in-1220-055406",
+    "scope_id": "au_bank_real",
+    "scope_mode": "passive_readonly",
+    "generated_at": "2026-12-20T06:32:30Z",
+    "summary": {
+      "total_vendor_links": 19,
+      "tier3_direct_vendors": 18,
+      "tier4_fourth_parties": 1,
+      "prioritized_vendor_risks": 4
+    },
+    "vendor_register": [
+      {
+        "vendor_domain": "adobedtm.com",
+        "vendor_name": "Adobedtm",
+        "tier": 3,
+        "category": "analytics",
+        "anchor_type": "xhr_endpoint",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_c41636a5f056baa5b1d0b232"
+        ]
+      },
+      {
+        "vendor_domain": "amazonaws.com",
+        "vendor_name": "AWS",
+        "tier": 3,
+        "category": "cloud",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_5242a2a12a660af25c8d3852"
+        ]
+      },
+      {
+        "vendor_domain": "amazonses.com",
+        "vendor_name": "Amazon SES",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_2741a098fe36dddf86907c54"
+        ]
+      },
+      {
+        "vendor_domain": "bootstrapcdn.com",
+        "vendor_name": "Bootstrapcdn",
+        "tier": 3,
+        "category": "analytics",
+        "anchor_type": "xhr_endpoint",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "vendor_domain": "cloudflare.net",
+        "vendor_name": "Cloudflare",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_adee940000b18f08a0c4aefa"
+        ]
+      },
+      {
+        "vendor_domain": "cloudflareinsights.com",
+        "vendor_name": "Cloudflare",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "xhr_endpoint",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "vendor_domain": "exclaimer.net",
+        "vendor_name": "Exclaimer",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_cdb0365697eda98e9f5dfa19"
+        ]
+      },
+      {
+        "vendor_domain": "google.com",
+        "vendor_name": "Google",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "xhr_endpoint",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_c41636a5f056baa5b1d0b232"
+        ]
+      },
+      {
+        "vendor_domain": "googleapis.com",
+        "vendor_name": "Google APIs",
+        "tier": 3,
+        "category": "cloud",
+        "anchor_type": "xhr_endpoint",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "vendor_domain": "googletagmanager.com",
+        "vendor_name": "Google",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "xhr_endpoint",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_c41636a5f056baa5b1d0b232"
+        ]
+      },
+      {
+        "vendor_domain": "ocmail.in",
+        "vendor_name": "Ocmail",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_2741a098fe36dddf86907c54"
+        ]
+      },
+      {
+        "vendor_domain": "outlook.com",
+        "vendor_name": "Microsoft 365",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_cdb0365697eda98e9f5dfa19"
+        ]
+      },
+      {
+        "vendor_domain": "transmail.net.in",
+        "vendor_name": "Transmail",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_cdb0365697eda98e9f5dfa19"
+        ]
+      },
+      {
+        "vendor_domain": "trendmicro.com",
+        "vendor_name": "Trend Micro",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "mx_record",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_52d987db1344a96500881b6d"
+        ]
+      },
+      {
+        "vendor_domain": "trsmtp.com",
+        "vendor_name": "Netcore TRSMTP",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_2741a098fe36dddf86907c54"
+        ]
+      },
+      {
+        "vendor_domain": "ves.io",
+        "vendor_name": "Ves",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_c890378c73e100258591492e"
+        ]
+      },
+      {
+        "vendor_domain": "zoho.in",
+        "vendor_name": "Zoho",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_cdb0365697eda98e9f5dfa19"
+        ]
+      },
+      {
+        "vendor_domain": "zsend.in",
+        "vendor_name": "Zoho ZSend",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_cdb0365697eda98e9f5dfa19"
+        ]
+      },
+      {
+        "vendor_domain": "nlsmtp.com",
+        "vendor_name": "Nlsmtp",
+        "tier": 4,
+        "category": "cloud",
+        "anchor_type": "spf_include",
+        "confidence": 0.78,
+        "evidence_ids": [
+          "ev_3bd98b46aef0f4bccb5a3958"
+        ]
+      }
+    ],
+    "prioritized_vendor_risks": [
+      {
+        "finding_id": "pf_7c94cd9eb22c86e2",
+        "title": "Upstream vendor threat exposure: trendmicro.com (Tier 3 email)",
+        "ssvc_decision": "Act",
+        "composite_score": 64.15,
+        "sla": "24-72 hrs",
+        "affected_journeys": [],
+        "evidence_ids": [
+          "ev_52d987db1344a96500881b6d",
+          "ev_2aa17149fa60c26dc74a2a00",
+          "ev_4ad9010dea260d6b14f6cfcf"
+        ]
+      },
+      {
+        "finding_id": "pf_b6e807bce3780a4e",
+        "title": "Supply-chain chokepoint: cloudflare (cloudflareinsights.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 59.1,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_d0c103e344b3a196",
+        "title": "Supply-chain chokepoint: aws (amazonaws.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 59.05,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_5242a2a12a660af25c8d3852"
+        ]
+      },
+      {
+        "finding_id": "pf_1075f6911afc35a3",
+        "title": "Supply-chain chokepoint: ves (ves.io) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 59.0,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_c890378c73e100258591492e"
+        ]
+      }
+    ]
+  },
+  "pci_dss_v4_0_1": {
+    "standard": "PCI DSS v4.0.1 \u2014 Requirements 6.4.3 (Script Integrity) & 11.6.1 (HTTP Header & Tamper Detection)",
+    "scan_id": "au-bank-in-1220-055406",
+    "scope_id": "au_bank_real",
+    "generated_at": "2026-12-20T06:32:30Z",
+    "summary": {
+      "observed_external_scripts": 7,
+      "scripts_missing_sri": 6,
+      "scripts_missing_csp": 4,
+      "scripts_with_hash_drift": 0,
+      "pci_relevant_findings": 16
+    },
+    "script_inventory": [
+      {
+        "script_url": "https://www.aubank.in/assets/js/jquery.min.js",
+        "sha256_hash": null,
+        "has_sri": false,
+        "csp_covered": true,
+        "hash_changed": false,
+        "behavior_risk_signal": "new_external_domain",
+        "verdict": "MONITOR",
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "script_url": "https://www.aubank.in/assets/js/jquery.touchSwipe.min.js",
+        "sha256_hash": null,
+        "has_sri": false,
+        "csp_covered": true,
+        "hash_changed": false,
+        "behavior_risk_signal": "new_external_domain",
+        "verdict": "MONITOR",
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "script_url": "https://www.aubank.in/assets/js/bootstrap.min.js",
+        "sha256_hash": null,
+        "has_sri": false,
+        "csp_covered": true,
+        "hash_changed": false,
+        "behavior_risk_signal": "new_external_domain",
+        "verdict": "MONITOR",
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "script_url": "https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js",
+        "sha256_hash": null,
+        "has_sri": false,
+        "csp_covered": false,
+        "hash_changed": false,
+        "behavior_risk_signal": "new_external_domain",
+        "verdict": "ESCALATE",
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "script_url": "https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015",
+        "sha256_hash": null,
+        "has_sri": true,
+        "csp_covered": false,
+        "hash_changed": false,
+        "behavior_risk_signal": "new_external_domain",
+        "verdict": "ESCALATE",
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "script_url": "https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js",
+        "sha256_hash": null,
+        "has_sri": false,
+        "csp_covered": false,
+        "hash_changed": false,
+        "behavior_risk_signal": "new_external_domain",
+        "verdict": "ESCALATE",
+        "evidence_ids": [
+          "ev_360220ffa16d628c2557a0ee"
+        ]
+      },
+      {
+        "script_url": "https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js",
+        "sha256_hash": null,
+        "has_sri": false,
+        "csp_covered": false,
+        "hash_changed": false,
+        "behavior_risk_signal": "new_external_domain",
+        "verdict": "ESCALATE",
+        "evidence_ids": [
+          "ev_360220ffa16d628c2557a0ee"
+        ]
+      }
+    ],
+    "controls_gaps": [
+      {
+        "finding_id": "pf_6410281d801a56bb",
+        "finding_type": "script_drift",
+        "asset": "au.bank.in",
+        "title": "Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js",
+        "ssvc_decision": "Act",
+        "composite_score": 71.3,
+        "evidence_ids": [
+          "ev_360220ffa16d628c2557a0ee"
+        ]
+      },
+      {
+        "finding_id": "pf_fba0261fe64fa67f",
+        "finding_type": "script_drift",
+        "asset": "au.bank.in",
+        "title": "Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js",
+        "ssvc_decision": "Act",
+        "composite_score": 71.3,
+        "evidence_ids": [
+          "ev_360220ffa16d628c2557a0ee"
+        ]
+      },
+      {
+        "finding_id": "pf_f792869c2b03722b",
+        "finding_type": "script_drift",
+        "asset": "aubank.in",
+        "title": "Third-party script risk (ESCALATE) on aubank.in: https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js",
+        "ssvc_decision": "Act",
+        "composite_score": 70.36,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_b19dfc75d0df711f",
+        "finding_type": "script_drift",
+        "asset": "aubank.in",
+        "title": "Third-party script risk (ESCALATE) on aubank.in: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015",
+        "ssvc_decision": "Act",
+        "composite_score": 68.56,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_73202790da371c1c",
+        "finding_type": "script_drift",
+        "asset": "aubank.in",
+        "title": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/bootstrap.min.js",
+        "ssvc_decision": "Act",
+        "composite_score": 53.1,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_e7065ee9e3e9cf94",
+        "finding_type": "script_drift",
+        "asset": "aubank.in",
+        "title": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.touchSwipe.min.js",
+        "ssvc_decision": "Act",
+        "composite_score": 53.1,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_f126e49e427a4bf6",
+        "finding_type": "script_drift",
+        "asset": "aubank.in",
+        "title": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.min.js",
+        "ssvc_decision": "Act",
+        "composite_score": 53.1,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_5acf16f746c15c78",
+        "finding_type": "misconfiguration",
+        "asset": "au.bank.in",
+        "title": "[http_header] missing-csp @ au.bank.in",
+        "ssvc_decision": "Track*",
+        "composite_score": 35.74,
+        "evidence_ids": [
+          "ev_2a1b26c90a4880c23158295d"
+        ]
+      },
+      {
+        "finding_id": "pf_f59bb2f60699fbd1",
+        "finding_type": "misconfiguration",
+        "asset": "au.bank.in",
+        "title": "[http_header] missing-clickjack-guard @ au.bank.in",
+        "ssvc_decision": "Track*",
+        "composite_score": 31.61,
+        "evidence_ids": [
+          "ev_2a1b26c90a4880c23158295d"
+        ]
+      },
+      {
+        "finding_id": "pf_6a8d673df9f72d91",
+        "finding_type": "misconfiguration",
+        "asset": "104.19.237.20",
+        "title": "[http_header] exposed-mgmt-ports @ 104.19.237.20",
+        "ssvc_decision": "Track*",
+        "composite_score": 29.62,
+        "evidence_ids": [
+          "ev_380e2036cf2a3e3872c657d4"
+        ]
+      },
+      {
+        "finding_id": "pf_9d8872a817f75f96",
+        "finding_type": "misconfiguration",
+        "asset": "104.19.236.20",
+        "title": "[http_header] exposed-mgmt-ports @ 104.19.236.20",
+        "ssvc_decision": "Track*",
+        "composite_score": 29.62,
+        "evidence_ids": [
+          "ev_339a74d95415c14ef2dc440a"
+        ]
+      },
+      {
+        "finding_id": "pf_224b8ad9381acc78",
+        "finding_type": "misconfiguration",
+        "asset": "159.60.134.138",
+        "title": "[http_header] exposed-mgmt-ports @ 159.60.134.138",
+        "ssvc_decision": "Track*",
+        "composite_score": 19.67,
+        "evidence_ids": [
+          "ev_d7500e48eefacc6856770236"
+        ]
+      },
+      {
+        "finding_id": "pf_3b1b989cebb16169",
+        "finding_type": "misconfiguration",
+        "asset": "104.18.195.66",
+        "title": "[http_header] exposed-mgmt-ports @ 104.18.195.66",
+        "ssvc_decision": "Track*",
+        "composite_score": 18.35,
+        "evidence_ids": [
+          "ev_0f56d0e386a2da06cf7ccebc"
+        ]
+      },
+      {
+        "finding_id": "pf_489dcb750e8d6763",
+        "finding_type": "misconfiguration",
+        "asset": "104.18.194.66",
+        "title": "[http_header] exposed-mgmt-ports @ 104.18.194.66",
+        "ssvc_decision": "Track*",
+        "composite_score": 18.35,
+        "evidence_ids": [
+          "ev_8368be358a69eb070a22f62a"
+        ]
+      },
+      {
+        "finding_id": "pf_d90d44a31806cf73",
+        "finding_type": "misconfiguration",
+        "asset": "104.18.7.127",
+        "title": "[http_header] exposed-mgmt-ports @ 104.18.7.127",
+        "ssvc_decision": "Track*",
+        "composite_score": 18.35,
+        "evidence_ids": [
+          "ev_c13cc1bc513e52a4de90bd0a"
+        ]
+      },
+      {
+        "finding_id": "pf_e3e5a80ee2fc8ffd",
+        "finding_type": "misconfiguration",
+        "asset": "104.18.6.127",
+        "title": "[http_header] exposed-mgmt-ports @ 104.18.6.127",
+        "ssvc_decision": "Track*",
+        "composite_score": 18.35,
+        "evidence_ids": [
+          "ev_149f344c7bb5005dbbbc6885"
+        ]
+      }
+    ]
+  },
+  "cert_in_6h_brief": {
+    "standard": "CERT-In Cyber Security Directions (28 April 2022) \u2014 6-Hour Reporting Triage Brief",
+    "scan_id": "au-bank-in-1220-055406",
+    "scope_id": "au_bank_real",
+    "generated_at": "2026-12-20T06:32:30Z",
+    "reporting_caveat": "Passive external telemetry only. Unverified leak-site claims MUST be corroborated against internal SIEM/EDR logs before formal CERT-In incident submission. Zero PII stored.",
+    "summary": {
+      "active_threat_iocs": 3,
+      "ssvc_act_findings": 11,
+      "unverified_darkweb_claims_pending_owner_review": 8,
+      "infostealer_domains_monitored": 4
+    },
+    "active_iocs": [
+      {
+        "feed_source": "otx",
+        "ioc_value": "trendmicro.com",
+        "threat_category": "malware_host",
+        "malware_family": "The Belasco Chain",
+        "confidence": 0.82,
+        "evidence_ids": [
+          "ev_2aa17149fa60c26dc74a2a00"
+        ]
+      },
+      {
+        "feed_source": "otx",
+        "ioc_value": "trendmicro.com",
+        "threat_category": "malware_host",
+        "malware_family": "May the 4th be with...",
+        "confidence": 0.82,
+        "evidence_ids": [
+          "ev_2aa17149fa60c26dc74a2a00"
+        ]
+      },
+      {
+        "feed_source": "otx",
+        "ioc_value": "trendmicro.com",
+        "threat_category": "malware_host",
+        "malware_family": "TheCallisComingFromInsideTheHouse",
+        "confidence": 0.82,
+        "evidence_ids": [
+          "ev_2aa17149fa60c26dc74a2a00"
+        ]
+      }
+    ],
+    "infostealer_aggregates_no_pii": [
+      {
+        "domain": "au.bank.in",
+        "compromised_employees": 0,
+        "compromised_users": 331,
+        "third_party_domains_count": 0,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_394773c2dc42d32e03b6f43e"
+        ]
+      },
+      {
+        "domain": "aubank.in",
+        "compromised_employees": 54,
+        "compromised_users": 7152,
+        "third_party_domains_count": 301,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_bd896c031569bc184f3f9cf0"
+        ]
+      },
+      {
+        "domain": "trendmicro.com",
+        "compromised_employees": 100,
+        "compromised_users": 20752,
+        "third_party_domains_count": 66,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_4ad9010dea260d6b14f6cfcf"
+        ]
+      },
+      {
+        "domain": "zsend.in",
+        "compromised_employees": 0,
+        "compromised_users": 0,
+        "third_party_domains_count": 0,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_1aa37b6954bf45eea5079a5a"
+        ]
+      }
+    ],
+    "priority_6h_review_items": [
+      {
+        "finding_id": "pf_6410281d801a56bb",
+        "title": "Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 71.3,
+        "evidence_ids": [
+          "ev_360220ffa16d628c2557a0ee"
+        ]
+      },
+      {
+        "finding_id": "pf_fba0261fe64fa67f",
+        "title": "Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 71.3,
+        "evidence_ids": [
+          "ev_360220ffa16d628c2557a0ee"
+        ]
+      },
+      {
+        "finding_id": "pf_f792869c2b03722b",
+        "title": "Third-party script risk (ESCALATE) on aubank.in: https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 70.36,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_b19dfc75d0df711f",
+        "title": "Third-party script risk (ESCALATE) on aubank.in: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 68.56,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_7c94cd9eb22c86e2",
+        "title": "Upstream vendor threat exposure: trendmicro.com (Tier 3 email)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 64.15,
+        "evidence_ids": [
+          "ev_52d987db1344a96500881b6d",
+          "ev_2aa17149fa60c26dc74a2a00",
+          "ev_4ad9010dea260d6b14f6cfcf"
+        ]
+      },
+      {
+        "finding_id": "pf_b6e807bce3780a4e",
+        "title": "Supply-chain chokepoint: cloudflare (cloudflareinsights.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 59.1,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_d0c103e344b3a196",
+        "title": "Supply-chain chokepoint: aws (amazonaws.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 59.05,
+        "evidence_ids": [
+          "ev_5242a2a12a660af25c8d3852"
+        ]
+      },
+      {
+        "finding_id": "pf_1075f6911afc35a3",
+        "title": "Supply-chain chokepoint: ves (ves.io) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 59.0,
+        "evidence_ids": [
+          "ev_c890378c73e100258591492e"
+        ]
+      },
+      {
+        "finding_id": "pf_73202790da371c1c",
+        "title": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/bootstrap.min.js",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 53.1,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_e7065ee9e3e9cf94",
+        "title": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.touchSwipe.min.js",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 53.1,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_f126e49e427a4bf6",
+        "title": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.min.js",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 53.1,
+        "evidence_ids": [
+          "ev_bfffcd6792dc78baef024234"
+        ]
+      },
+      {
+        "finding_id": "pf_085e1c5c2e6bd1eb",
+        "title": "[UNVERIFIED_CLAIM] ransomware_claim targeting au.bank.in (Scarlettgroup)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 62.34,
+        "evidence_ids": [
+          "ev_93c6cac9e682ea3d4eab8a35"
+        ]
+      },
+      {
+        "finding_id": "pf_f470125851af50b1",
+        "title": "[UNVERIFIED_CLAIM] ransomware_claim targeting au.bank.in (alphv)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 62.34,
+        "evidence_ids": [
+          "ev_3aeceb8327603b7a6218e2e9"
+        ]
+      },
+      {
+        "finding_id": "pf_66d7041cd54ba28a",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (not-a-bank/open-banking-tracker-data)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 41.71,
+        "evidence_ids": [
+          "ev_081d9f95faff19acf993038b"
+        ]
+      },
+      {
+        "finding_id": "pf_9de1d65c9f44a7b0",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (falkTX/Carla)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 41.71,
+        "evidence_ids": [
+          "ev_573f2ae6f2adcfcda06137f2"
+        ]
+      },
+      {
+        "finding_id": "pf_e123b0cf7ca9a445",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (activemerchant/active_merchant)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 41.71,
+        "evidence_ids": [
+          "ev_78ee607dbb1174bba3602aba"
+        ]
+      },
+      {
+        "finding_id": "pf_09c74c399f39751b",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (Affanaf21/AUBANK-Analysis)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 40.44,
+        "evidence_ids": [
+          "ev_c5188dbddf76fb007045a188"
+        ]
+      },
+      {
+        "finding_id": "pf_767d139f17c1e29c",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (vsjha18/nsetools)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 40.44,
+        "evidence_ids": [
+          "ev_c3889d03d37369da85160852"
+        ]
+      },
+      {
+        "finding_id": "pf_95895072eb68ef8b",
+        "title": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (theandroidlord/Android-Workspace)",
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "composite_score": 40.44,
+        "evidence_ids": [
+          "ev_221e42bbd6723e868c3e966e"
+        ]
+      }
+    ]
+  }
+}

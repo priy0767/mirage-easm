@@ -1,0 +1,2162 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Mirage EASM",
+          "version": "1.0.0",
+          "informationUri": "https://mirage.local/phase5",
+          "rules": [
+            {
+              "id": "MIRAGE-SCRIPT_DRIFT-ACT",
+              "name": "Mirage script_drift (Act)",
+              "shortDescription": {
+                "text": "Mirage deterministic script_drift finding classified SSVC Act"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "script_drift"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-VENDOR_RISK-ACT",
+              "name": "Mirage vendor_risk (Act)",
+              "shortDescription": {
+                "text": "Mirage deterministic vendor_risk finding classified SSVC Act"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "vendor_risk"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+              "name": "Mirage darkweb_threat (Track*)",
+              "shortDescription": {
+                "text": "Mirage deterministic darkweb_threat finding classified SSVC Track*"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "darkweb_threat"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+              "name": "Mirage misconfiguration (Track*)",
+              "shortDescription": {
+                "text": "Mirage deterministic misconfiguration finding classified SSVC Track*"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "misconfiguration"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "MIRAGE-SCRIPT_DRIFT-ACT",
+          "level": "error",
+          "message": {
+            "text": "Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js \u2014 SRI=MISSING, CSP=MISSING, hash_changed=False, behavior=new_external_domain"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_6410281d801a56bb"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_6410281d801a56bb",
+            "source_finding_id": "sc_c1c9bbd0697f28",
+            "composite_score": 71.3,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.85,
+              "impact": 0.595,
+              "exposure": 0.88,
+              "threat": 0.82,
+              "cvss": 0.88,
+              "p_belief": 0.9,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_360220ffa16d628c2557a0ee"
+            ],
+            "remediation_steps": [
+              "Verify business justification and vendor authorization for https://www.au.bank.in/etc.clientlibs/aubank/components/appPage/customerfeedback/clientlibs.lc-ff82c1be70e0176d2774e280af6b82a8-lc.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+              "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+              "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-SCRIPT_DRIFT-ACT",
+          "level": "error",
+          "message": {
+            "text": "Third-party script risk (ESCALATE) on au.bank.in: https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js \u2014 SRI=MISSING, CSP=MISSING, hash_changed=False, behavior=new_external_domain"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_fba0261fe64fa67f"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_fba0261fe64fa67f",
+            "source_finding_id": "sc_bbb9e3b25e2eab",
+            "composite_score": 71.3,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.85,
+              "impact": 0.595,
+              "exposure": 0.88,
+              "threat": 0.82,
+              "cvss": 0.88,
+              "p_belief": 0.9,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_360220ffa16d628c2557a0ee"
+            ],
+            "remediation_steps": [
+              "Verify business justification and vendor authorization for https://www.au.bank.in/cdn-cgi/challenge-platform/h/g/scripts/jsd/d39f91d70ce1/main.js (PCI DSS v4.0.1 Req 6.4.3).",
+              "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+              "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-SCRIPT_DRIFT-ACT",
+          "level": "error",
+          "message": {
+            "text": "Third-party script risk (ESCALATE) on aubank.in: https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js \u2014 SRI=MISSING, CSP=MISSING, hash_changed=False, behavior=new_external_domain"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_f792869c2b03722b"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_f792869c2b03722b",
+            "source_finding_id": "sc_4e5b58e9872583",
+            "composite_score": 70.36,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.85,
+              "impact": 0.595,
+              "exposure": 0.88,
+              "threat": 0.75,
+              "cvss": 0.88,
+              "p_belief": 0.9,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_bfffcd6792dc78baef024234"
+            ],
+            "remediation_steps": [
+              "Verify business justification and vendor authorization for https://assets.adobedtm.com/8e068bb67c90/07a78f6404f1/launch-5e1bff55b076.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+              "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+              "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-SCRIPT_DRIFT-ACT",
+          "level": "error",
+          "message": {
+            "text": "Third-party script risk (ESCALATE) on aubank.in: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015 \u2014 SRI=present, CSP=MISSING, hash_changed=False, behavior=new_external_domain"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_b19dfc75d0df711f"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_b19dfc75d0df711f",
+            "source_finding_id": "sc_ffa3fa8a7379e2",
+            "composite_score": 68.56,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.85,
+              "impact": 0.595,
+              "exposure": 0.78,
+              "threat": 0.75,
+              "cvss": 0.88,
+              "p_belief": 0.9,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN",
+                  "SRI"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_bfffcd6792dc78baef024234"
+            ],
+            "remediation_steps": [
+              "Verify business justification and vendor authorization for https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015 (PCI DSS v4.0.1 Req 6.4.3).",
+              "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+              "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Upstream vendor threat exposure: trendmicro.com (Tier 3 email) \u2014 Anchored to au.bank.in via mx_record; CTI IOC score=0.82, infostealer_users=20752"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_7c94cd9eb22c86e2"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_7c94cd9eb22c86e2",
+            "source_finding_id": "vnd_abe7dd639ae9d3",
+            "composite_score": 64.15,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.6,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.7,
+              "p_belief": 0.9,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_52d987db1344a96500881b6d",
+              "ev_2aa17149fa60c26dc74a2a00",
+              "ev_4ad9010dea260d6b14f6cfcf"
+            ],
+            "remediation_steps": [
+              "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: cloudflare (cloudflareinsights.com) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0259, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_b6e807bce3780a4e"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_b6e807bce3780a4e",
+            "source_finding_id": "cp_c03eb61f93deb4",
+            "composite_score": 59.1,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.6953,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0259,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_bfffcd6792dc78baef024234"
+            ],
+            "remediation_steps": [
+              "Notify cloudflare (cloudflareinsights.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around cloudflare (cloudflareinsights.com) integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: aws (amazonaws.com) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0244, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_d0c103e344b3a196"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_d0c103e344b3a196",
+            "source_finding_id": "cp_efedad5343da17",
+            "composite_score": 59.05,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.6927,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0244,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_5242a2a12a660af25c8d3852"
+            ],
+            "remediation_steps": [
+              "Notify AWS (amazonaws.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around AWS (amazonaws.com) integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Supply-chain chokepoint: ves (ves.io) (provider_failover) \u2014 Mode=outage, leverage_delta=0.0232, affected_journeys=['Customer Web & Portal', 'Email & Brand Trust']"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_1075f6911afc35a3"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_1075f6911afc35a3",
+            "source_finding_id": "cp_669feadccc7c18",
+            "composite_score": 59.0,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.55,
+              "impact": 0.6906,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.5,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0232,
+                "affected_journeys": [
+                  "Customer Web & Portal",
+                  "Email & Brand Trust"
+                ],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_c890378c73e100258591492e"
+            ],
+            "remediation_steps": [
+              "Notify ves (ves.io) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around ves (ves.io) integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-SCRIPT_DRIFT-ACT",
+          "level": "error",
+          "message": {
+            "text": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/bootstrap.min.js \u2014 SRI=MISSING, CSP=covered, hash_changed=False, behavior=new_external_domain"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_73202790da371c1c"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_73202790da371c1c",
+            "source_finding_id": "sc_9c97e40a21709c",
+            "composite_score": 53.1,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.78,
+              "threat": 0.75,
+              "cvss": 0.55,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN",
+                  "CSP"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_bfffcd6792dc78baef024234"
+            ],
+            "remediation_steps": [
+              "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/bootstrap.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+              "Pin exact Subresource Integrity (SRI) hash for bootstrap.min.js and restrict script execution via strict Content Security Policy (CSP) header.",
+              "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-SCRIPT_DRIFT-ACT",
+          "level": "error",
+          "message": {
+            "text": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.touchSwipe.min.js \u2014 SRI=MISSING, CSP=covered, hash_changed=False, behavior=new_external_domain"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_e7065ee9e3e9cf94"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_e7065ee9e3e9cf94",
+            "source_finding_id": "sc_73805f80064dbb",
+            "composite_score": 53.1,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.78,
+              "threat": 0.75,
+              "cvss": 0.55,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN",
+                  "CSP"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_bfffcd6792dc78baef024234"
+            ],
+            "remediation_steps": [
+              "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/jquery.touchSwipe.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+              "Pin exact Subresource Integrity (SRI) hash for the script and enforce via strict Content Security Policy (CSP) header.",
+              "Enable automated drift alerts for script hash changes (PCI DSS v4.0.1 Req 11.6.1) and investigate any deviations."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-SCRIPT_DRIFT-ACT",
+          "level": "error",
+          "message": {
+            "text": "Third-party script risk (MONITOR) on aubank.in: https://www.aubank.in/assets/js/jquery.min.js \u2014 SRI=MISSING, CSP=covered, hash_changed=False, behavior=new_external_domain"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_f126e49e427a4bf6"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_f126e49e427a4bf6",
+            "source_finding_id": "sc_c07b5be6192d00",
+            "composite_score": 53.1,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.78,
+              "threat": 0.75,
+              "cvss": 0.55,
+              "p_belief": 0.85,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN",
+                  "CSP"
+                ],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_bfffcd6792dc78baef024234"
+            ],
+            "remediation_steps": [
+              "Verify business justification and vendor authorization for https://www.aubank.in/assets/js/jquery.min.js (PCI DSS v4.0.1 Req 6.4.3).",
+              "Pin exact Subresource Integrity (SRI) hash for jquery.min.js and restrict script execution via strict CSP header.",
+              "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] ransomware_claim targeting au.bank.in (Scarlettgroup) \u2014 Source=ransomware_live, claim_status=UNVERIFIED_CLAIM, p_belief=0.82. RELEVANT  \nThe target domain 'au.bank.in' is explicitly listed in the leak entry, and 'aubank.in' is a direct variant or likely subdomain, confirming relevance to the reported data."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_085e1c5c2e6bd1eb"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_085e1c5c2e6bd1eb",
+            "source_finding_id": "dw_0e67b59f614e7a",
+            "composite_score": 62.34,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.7,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.85,
+              "p_belief": 0.82,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_93c6cac9e682ea3d4eab8a35"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (Scarlettgroup) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "No action to block IOCs due to lack of confirmed malicious activity or internal validation.",
+              "Maintain current security posture and monitor for further evidence via evidence_id ev_93c6cac9e682ea3d4eab8a35."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] ransomware_claim targeting au.bank.in (alphv) \u2014 Source=ransomware_live, claim_status=UNVERIFIED_CLAIM, p_belief=0.82. RELEVANT  \nThe victim \"ambitco - finvestambitco Private Banking\" is associated with a private banking entity that may have operational ties to au.bank.in or aubank.in, and the group \"alphv\" is known for targeting financial institutions, suggesting a plausible link."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_f470125851af50b1"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_f470125851af50b1",
+            "source_finding_id": "dw_c98ec409302ebb",
+            "composite_score": 62.34,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.7,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.85,
+              "p_belief": 0.82,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_3aeceb8327603b7a6218e2e9"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (alphv) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with au.bank.in at proxy/DNS/WAF and audit privileged accounts.",
+              "No action required until internal compromise is corroborated via evidence_id ev_3aeceb8327603b7a6218e2e9."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (not-a-bank/open-banking-tracker-data) \u2014 Source=ahmia_clearnet, claim_status=UNVERIFIED_CLAIM, p_belief=0.62. Public GitHub repo 'not-a-bank/open-banking-tracker-data' references 'au.bank.in': The open banking API directory. Held for lawful code-exposure review."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_66d7041cd54ba28a"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_66d7041cd54ba28a",
+            "source_finding_id": "dw_9983fb5c03c6a2",
+            "composite_score": 41.71,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.6,
+              "p_belief": 0.62,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_081d9f95faff19acf993038b"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "No action required to block IOCs as no confirmed malicious activity is established.",
+              "No incident reporting workflow initiation due to lack of internal compromise evidence."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (falkTX/Carla) \u2014 Source=ahmia_clearnet, claim_status=UNVERIFIED_CLAIM, p_belief=0.62. Public GitHub repo 'falkTX/Carla' references 'au.bank.in': Audio plugin host. Held for lawful code-exposure review."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_9de1d65c9f44a7b0"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_9de1d65c9f44a7b0",
+            "source_finding_id": "dw_56a6c3b2ce77ea",
+            "composite_score": 41.71,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.6,
+              "p_belief": 0.62,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_573f2ae6f2adcfcda06137f2"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (falkTX/Carla) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with au.bank.in at proxy/DNS/WAF and audit privileged accounts.",
+              "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (activemerchant/active_merchant) \u2014 Source=ahmia_clearnet, claim_status=UNVERIFIED_CLAIM, p_belief=0.62. Public GitHub repo 'activemerchant/active_merchant' references 'au.bank.in': Active Merchant is a simple payment abstraction library extracted from Shopify. The aim of the project is to feel natural to Ruby users and . Held for lawful code-exposure review."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_e123b0cf7ca9a445"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_e123b0cf7ca9a445",
+            "source_finding_id": "dw_fce08709a52d1d",
+            "composite_score": 41.71,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.6,
+              "p_belief": 0.62,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_78ee607dbb1174bba3602aba"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (activemerchant/active_merchant) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with au.bank.in at proxy/DNS/WAF and audit privileged accounts.",
+              "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (Affanaf21/AUBANK-Analysis) \u2014 Source=ahmia_clearnet, claim_status=UNVERIFIED_CLAIM, p_belief=0.62. Public GitHub repo 'Affanaf21/AUBANK-Analysis' references 'aubank.in': no description. Held for lawful code-exposure review."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_09c74c399f39751b"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_09c74c399f39751b",
+            "source_finding_id": "dw_201d48eb58e364",
+            "composite_score": 40.44,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.88,
+              "threat": 0.75,
+              "cvss": 0.6,
+              "p_belief": 0.62,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_c5188dbddf76fb007045a188"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (Affanaf21/AUBANK-Analysis) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with aubank.in at proxy/DNS/WAF and audit privileged accounts.",
+              "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (vsjha18/nsetools) \u2014 Source=ahmia_clearnet, claim_status=UNVERIFIED_CLAIM, p_belief=0.62. Public GitHub repo 'vsjha18/nsetools' references 'aubank.in': Realtime Data From National Stock Exchange (India). Held for lawful code-exposure review."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_767d139f17c1e29c"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_767d139f17c1e29c",
+            "source_finding_id": "dw_fe4d5debe91b32",
+            "composite_score": 40.44,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.88,
+              "threat": 0.75,
+              "cvss": 0.6,
+              "p_belief": 0.62,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_c3889d03d37369da85160852"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (vsjha18/nsetools) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with aubank.in at proxy/DNS/WAF and audit privileged accounts.",
+              "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] brand_mention targeting aubank.in (theandroidlord/Android-Workspace) \u2014 Source=ahmia_clearnet, claim_status=UNVERIFIED_CLAIM, p_belief=0.62. Public GitHub repo 'theandroidlord/Android-Workspace' references 'aubank.in': Android WorkSpace brings Antigravity, Codex, and OpenCode to your Android phone in one clean Material 3 Expressive app \u2014 with live voice mod. Held for lawful code-exposure review."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_95895072eb68ef8b"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_95895072eb68ef8b",
+            "source_finding_id": "dw_21d138c5860495",
+            "composite_score": 40.44,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 0.88,
+              "threat": 0.75,
+              "cvss": 0.6,
+              "p_belief": 0.62,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_221e42bbd6723e868c3e966e"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (theandroidlord/Android-Workspace) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with aubank.in at proxy/DNS/WAF and audit privileged accounts.",
+              "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] missing-csp @ au.bank.in \u2014 au.bank.in lacks Content-Security-Policy (CSP)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_5acf16f746c15c78"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_5acf16f746c15c78",
+            "source_finding_id": "mis_227a08ebf1c0f2",
+            "composite_score": 35.74,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.45,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.53,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_2a1b26c90a4880c23158295d"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `missing-csp` at edge proxy / WAF / Nginx for au.bank.in.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[tls_cert] caa-missing @ au.bank.in \u2014 No DNS CAA record on au.bank.in."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_7522cf531afc6448"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_7522cf531afc6448",
+            "source_finding_id": "mis_9f83c5cafd03a2",
+            "composite_score": 33.67,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.45,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.28,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_3269967d94a9fc3045d81895"
+            ],
+            "remediation_steps": [
+              "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on au.bank.in.",
+              "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] missing-clickjack-guard @ au.bank.in \u2014 au.bank.in lacks X-Frame-Options / CSP frame-ancestors."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://au.bank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "au.bank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/au.bank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_f59bb2f60699fbd1"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_f59bb2f60699fbd1",
+            "source_finding_id": "mis_c85aaff2e93c0d",
+            "composite_score": 31.61,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.595,
+              "exposure": 0.93,
+              "threat": 0.82,
+              "cvss": 0.28,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_2a1b26c90a4880c23158295d"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `missing-clickjack-guard` at edge proxy / WAF / Nginx for au.bank.in.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] exposed-mgmt-ports @ 104.19.237.20 \u2014 Shodan InternetDB reports non-standard ports [8080, 8443] on 104.19.237.20."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://104.19.237.20"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "104.19.237.20",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/104.19.237.20"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_6a8d673df9f72d91"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_6a8d673df9f72d91",
+            "source_finding_id": "mis_c507c3fa553c21",
+            "composite_score": 29.62,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.3825,
+              "exposure": 0.88,
+              "threat": 0.75,
+              "cvss": 0.53,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.45,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_380e2036cf2a3e3872c657d4"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `exposed-mgmt-ports` at edge proxy / WAF / Nginx for 104.19.237.20.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] exposed-mgmt-ports @ 104.19.236.20 \u2014 Shodan InternetDB reports non-standard ports [8080, 8443] on 104.19.236.20."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://104.19.236.20"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "104.19.236.20",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/104.19.236.20"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_9d8872a817f75f96"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_9d8872a817f75f96",
+            "source_finding_id": "mis_3f8f51f2dd82af",
+            "composite_score": 29.62,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.3825,
+              "exposure": 0.88,
+              "threat": 0.75,
+              "cvss": 0.53,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.45,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_339a74d95415c14ef2dc440a"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `exposed-mgmt-ports` at edge proxy / WAF / Nginx for 104.19.236.20.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] exposed-mgmt-ports @ 159.60.134.138 \u2014 Shodan InternetDB reports non-standard ports [8443] on 159.60.134.138."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://159.60.134.138"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "159.60.134.138",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/159.60.134.138"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_224b8ad9381acc78"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_224b8ad9381acc78",
+            "source_finding_id": "mis_7f2fb49da4d661",
+            "composite_score": 19.67,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.2125,
+              "exposure": 0.75,
+              "threat": 0.0,
+              "cvss": 0.53,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.25,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "unknown",
+                "compensating_controls": [],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_d7500e48eefacc6856770236"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `exposed-mgmt-ports` at edge proxy / WAF / Nginx for 159.60.134.138.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] exposed-mgmt-ports @ 104.18.195.66 \u2014 Shodan InternetDB reports non-standard ports [8080, 8443] on 104.18.195.66."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://104.18.195.66"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "104.18.195.66",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/104.18.195.66"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_3b1b989cebb16169"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_3b1b989cebb16169",
+            "source_finding_id": "mis_8bf7645c7000f8",
+            "composite_score": 18.35,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.2125,
+              "exposure": 0.63,
+              "threat": 0.0,
+              "cvss": 0.53,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.25,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "unknown",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_0f56d0e386a2da06cf7ccebc"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `exposed-mgmt-ports` at edge proxy / WAF / Nginx for 104.18.195.66.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] exposed-mgmt-ports @ 104.18.194.66 \u2014 Shodan InternetDB reports non-standard ports [8080, 8443] on 104.18.194.66."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://104.18.194.66"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "104.18.194.66",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/104.18.194.66"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_489dcb750e8d6763"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_489dcb750e8d6763",
+            "source_finding_id": "mis_5b8ebdf32e07dc",
+            "composite_score": 18.35,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.2125,
+              "exposure": 0.63,
+              "threat": 0.0,
+              "cvss": 0.53,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.25,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "unknown",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_8368be358a69eb070a22f62a"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `exposed-mgmt-ports` at edge proxy / WAF / Nginx for 104.18.194.66.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] exposed-mgmt-ports @ 104.18.7.127 \u2014 Shodan InternetDB reports non-standard ports [8080, 8443] on 104.18.7.127."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://104.18.7.127"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "104.18.7.127",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/104.18.7.127"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_d90d44a31806cf73"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_d90d44a31806cf73",
+            "source_finding_id": "mis_97863b774887c0",
+            "composite_score": 18.35,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.2125,
+              "exposure": 0.63,
+              "threat": 0.0,
+              "cvss": 0.53,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.25,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "unknown",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_c13cc1bc513e52a4de90bd0a"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `exposed-mgmt-ports` at edge proxy / WAF / Nginx for 104.18.7.127.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[http_header] exposed-mgmt-ports @ 104.18.6.127 \u2014 Shodan InternetDB reports non-standard ports [8080, 8443] on 104.18.6.127."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://104.18.6.127"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "104.18.6.127",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/104.18.6.127"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_e3e5a80ee2fc8ffd"
+          },
+          "properties": {
+            "scan_id": "au-bank-in-1220-055406",
+            "finding_id": "pf_e3e5a80ee2fc8ffd",
+            "source_finding_id": "mis_062a4f7a21be49",
+            "composite_score": 18.35,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.2125,
+              "exposure": 0.63,
+              "threat": 0.0,
+              "cvss": 0.53,
+              "p_belief": 0.55,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.25,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "unknown",
+                "compensating_controls": [
+                  "WAF/CDN"
+                ],
+                "conflict_state": "NEEDS_REVIEW"
+              }
+            },
+            "evidence_ids": [
+              "ev_149f344c7bb5005dbbbc6885"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `exposed-mgmt-ports` at edge proxy / WAF / Nginx for 104.18.6.127.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

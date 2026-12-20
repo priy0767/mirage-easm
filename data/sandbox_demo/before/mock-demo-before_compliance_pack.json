@@ -1,0 +1,133 @@
+{
+  "scan_id": "mock-demo-before",
+  "scope_id": "mock_bank_sandbox",
+  "scope_mode": "sandbox_operational",
+  "generated_at": "2026-12-17T14:40:24Z",
+  "rbi_it_outsourcing": {
+    "standard": "RBI Master Direction on Outsourcing of Information Technology Services (2023)",
+    "scan_id": "mock-demo-before",
+    "scope_id": "mock_bank_sandbox",
+    "scope_mode": "sandbox_operational",
+    "generated_at": "2026-12-17T14:40:24Z",
+    "summary": {
+      "total_vendor_links": 1,
+      "tier3_direct_vendors": 1,
+      "tier4_fourth_parties": 0,
+      "prioritized_vendor_risks": 0
+    },
+    "vendor_register": [
+      {
+        "vendor_domain": "paywidget.sandbox.local",
+        "vendor_name": "Sandbox PayWidget",
+        "tier": 3,
+        "category": "payment",
+        "anchor_type": "script_src",
+        "confidence": 0.95,
+        "evidence_ids": [
+          "ev_13fb27b89120c0882ead663f"
+        ]
+      }
+    ],
+    "prioritized_vendor_risks": []
+  },
+  "pci_dss_v4_0_1": {
+    "standard": "PCI DSS v4.0.1 \u2014 Requirements 6.4.3 (Script Integrity) & 11.6.1 (HTTP Header & Tamper Detection)",
+    "scan_id": "mock-demo-before",
+    "scope_id": "mock_bank_sandbox",
+    "generated_at": "2026-12-17T14:40:24Z",
+    "summary": {
+      "observed_external_scripts": 1,
+      "scripts_missing_sri": 1,
+      "scripts_missing_csp": 1,
+      "scripts_with_hash_drift": 1,
+      "pci_relevant_findings": 3
+    },
+    "script_inventory": [
+      {
+        "script_url": "https://paywidget.sandbox.local/v1/checkout.js",
+        "sha256_hash": "cb0ce10c356b80dc13cbb1358521c32bdff0add90322f8f2167317c0635f3538",
+        "has_sri": false,
+        "csp_covered": false,
+        "hash_changed": true,
+        "behavior_risk_signal": "form_access_suspected",
+        "verdict": "ESCALATE",
+        "evidence_ids": [
+          "ev_67e252f1daf6f3f0f06aa18b"
+        ]
+      }
+    ],
+    "controls_gaps": [
+      {
+        "finding_id": "pf_69ee3695d434cac2",
+        "finding_type": "script_drift",
+        "asset": "127.0.0.1:8080",
+        "title": "Third-party script risk (ESCALATE) on 127.0.0.1:8080: https://paywidget.sandbox.local/v1/checkout.js",
+        "ssvc_decision": "Act",
+        "composite_score": 78.26,
+        "evidence_ids": [
+          "ev_67e252f1daf6f3f0f06aa18b"
+        ]
+      },
+      {
+        "finding_id": "pf_b460be5dca0683aa",
+        "finding_type": "misconfiguration",
+        "asset": "127.0.0.1:8080",
+        "title": "[http_header] missing-hsts @ 127.0.0.1:8080",
+        "ssvc_decision": "Attend",
+        "composite_score": 53.2,
+        "evidence_ids": [
+          "ev_13fb27b89120c0882ead663f"
+        ]
+      },
+      {
+        "finding_id": "pf_f2c0249d6d847833",
+        "finding_type": "misconfiguration",
+        "asset": "127.0.0.1:8080",
+        "title": "[http_header] missing-content-security-policy @ 127.0.0.1:8080",
+        "ssvc_decision": "Attend",
+        "composite_score": 53.2,
+        "evidence_ids": [
+          "ev_13fb27b89120c0882ead663f"
+        ]
+      }
+    ]
+  },
+  "cert_in_6h_brief": {
+    "standard": "CERT-In Cyber Security Directions (28 April 2022) \u2014 6-Hour Reporting Triage Brief",
+    "scan_id": "mock-demo-before",
+    "scope_id": "mock_bank_sandbox",
+    "generated_at": "2026-12-17T14:40:24Z",
+    "reporting_caveat": "Passive external telemetry only. Unverified leak-site claims MUST be corroborated against internal SIEM/EDR logs before formal CERT-In incident submission. Zero PII stored.",
+    "summary": {
+      "active_threat_iocs": 0,
+      "ssvc_act_findings": 2,
+      "unverified_darkweb_claims_pending_owner_review": 0,
+      "infostealer_domains_monitored": 0
+    },
+    "active_iocs": [],
+    "infostealer_aggregates_no_pii": [],
+    "priority_6h_review_items": [
+      {
+        "finding_id": "pf_69ee3695d434cac2",
+        "title": "Third-party script risk (ESCALATE) on 127.0.0.1:8080: https://paywidget.sandbox.local/v1/checkout.js",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 78.26,
+        "evidence_ids": [
+          "ev_67e252f1daf6f3f0f06aa18b"
+        ]
+      },
+      {
+        "finding_id": "pf_1b51e59a1f753e7b",
+        "title": "CVE-2020-11022 on jQuery (3.4.1) @ 127.0.0.1:8080",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 77.36,
+        "evidence_ids": [
+          "ev_e4d1921cd22f5dbe25bdc8e3",
+          "ev_13fb27b89120c0882ead663f"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "scan_id": "au-bank-in-1219-153522",
+  "scope_id": "au_bank_real",
+  "scope_mode": "passive_readonly",
+  "generated_at": "2026-12-19T15:52:53Z",
+  "rbi_it_outsourcing": {
+    "standard": "RBI Master Direction on Outsourcing of Information Technology Services (2023)",
+    "scan_id": "au-bank-in-1219-153522",
+    "scope_id": "au_bank_real",
+    "scope_mode": "passive_readonly",
+    "generated_at": "2026-12-19T15:52:53Z",
+    "summary": {
+      "total_vendor_links": 8,
+      "tier3_direct_vendors": 6,
+      "tier4_fourth_parties": 2,
+      "prioritized_vendor_risks": 7
+    },
+    "vendor_register": [
+      {
+        "vendor_domain": "exclaimer.net",
+        "vendor_name": "Exclaimer",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "vendor_domain": "outlook.com",
+        "vendor_name": "Microsoft 365",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "vendor_domain": "transmail.net.in",
+        "vendor_name": "Transmail",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "vendor_domain": "trendmicro.com",
+        "vendor_name": "Trendmicro",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "mx_record",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_76789b4a37f062d9ad8ed3a5"
+        ]
+      },
+      {
+        "vendor_domain": "zoho.in",
+        "vendor_name": "Zoho",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "vendor_domain": "zsend.in",
+        "vendor_name": "Zsend",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "vendor_domain": "nlsmtp.com",
+        "vendor_name": "Nlsmtp",
+        "tier": 4,
+        "category": "cloud",
+        "anchor_type": "spf_include",
+        "confidence": 0.78,
+        "evidence_ids": [
+          "ev_4d9833c4bec32f868ef29454"
+        ]
+      },
+      {
+        "vendor_domain": "trsmtp.com",
+        "vendor_name": "Trsmtp",
+        "tier": 4,
+        "category": "cloud",
+        "anchor_type": "spf_include",
+        "confidence": 0.78,
+        "evidence_ids": [
+          "ev_4d9833c4bec32f868ef29454"
+        ]
+      }
+    ],
+    "prioritized_vendor_risks": [
+      {
+        "finding_id": "pf_5e26d448c2fe61c1",
+        "title": "Supply-chain chokepoint: nlsmtp (nlsmtp.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 58.97,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_4d9833c4bec32f868ef29454"
+        ]
+      },
+      {
+        "finding_id": "pf_77448cb97faf0c88",
+        "title": "Supply-chain chokepoint: trsmtp (trsmtp.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 58.97,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_4d9833c4bec32f868ef29454"
+        ]
+      },
+      {
+        "finding_id": "pf_65c73f4d976fa4ac",
+        "title": "Supply-chain chokepoint: exclaimer (exclaimer.net) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 58.72,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "finding_id": "pf_afe3c26932748e7d",
+        "title": "Supply-chain chokepoint: zoho (zoho.in) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 58.72,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "finding_id": "pf_b64e201c1c476731",
+        "title": "Supply-chain chokepoint: trendmicro (trendmicro.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 58.72,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_76789b4a37f062d9ad8ed3a5"
+        ]
+      },
+      {
+        "finding_id": "pf_fac97f25c360e1e1",
+        "title": "Supply-chain chokepoint: zsend (zsend.in) (provider_failover)",
+        "ssvc_decision": "Act",
+        "composite_score": 58.72,
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "finding_id": "pf_3abb2309e7b357ad",
+        "title": "Upstream vendor threat exposure: trendmicro.com (Tier 3 email)",
+        "ssvc_decision": "Attend",
+        "composite_score": 58.5,
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_76789b4a37f062d9ad8ed3a5",
+          "ev_67b2688548c77b9edc60b68b"
+        ]
+      }
+    ]
+  },
+  "pci_dss_v4_0_1": {
+    "standard": "PCI DSS v4.0.1 \u2014 Requirements 6.4.3 (Script Integrity) & 11.6.1 (HTTP Header & Tamper Detection)",
+    "scan_id": "au-bank-in-1219-153522",
+    "scope_id": "au_bank_real",
+    "generated_at": "2026-12-19T15:52:53Z",
+    "summary": {
+      "observed_external_scripts": 0,
+      "scripts_missing_sri": 0,
+      "scripts_missing_csp": 0,
+      "scripts_with_hash_drift": 0,
+      "pci_relevant_findings": 0
+    },
+    "script_inventory": [],
+    "controls_gaps": []
+  },
+  "cert_in_6h_brief": {
+    "standard": "CERT-In Cyber Security Directions (28 April 2022) \u2014 6-Hour Reporting Triage Brief",
+    "scan_id": "au-bank-in-1219-153522",
+    "scope_id": "au_bank_real",
+    "generated_at": "2026-12-19T15:52:53Z",
+    "reporting_caveat": "Passive external telemetry only. Unverified leak-site claims MUST be corroborated against internal SIEM/EDR logs before formal CERT-In incident submission. Zero PII stored.",
+    "summary": {
+      "active_threat_iocs": 0,
+      "ssvc_act_findings": 6,
+      "unverified_darkweb_claims_pending_owner_review": 0,
+      "infostealer_domains_monitored": 3
+    },
+    "active_iocs": [],
+    "infostealer_aggregates_no_pii": [
+      {
+        "domain": "au.bank.in",
+        "compromised_employees": 0,
+        "compromised_users": 331,
+        "third_party_domains_count": 0,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_de44af98d18070913eb085ad"
+        ]
+      },
+      {
+        "domain": "trendmicro.com",
+        "compromised_employees": 100,
+        "compromised_users": 20752,
+        "third_party_domains_count": 66,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_67b2688548c77b9edc60b68b"
+        ]
+      },
+      {
+        "domain": "zsend.in",
+        "compromised_employees": 0,
+        "compromised_users": 0,
+        "third_party_domains_count": 0,
+        "delta_since_prev_scan": 0,
+        "evidence_ids": [
+          "ev_83ccd96b6b5322a30bb341a1"
+        ]
+      }
+    ],
+    "priority_6h_review_items": [
+      {
+        "finding_id": "pf_5e26d448c2fe61c1",
+        "title": "Supply-chain chokepoint: nlsmtp (nlsmtp.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 58.97,
+        "evidence_ids": [
+          "ev_4d9833c4bec32f868ef29454"
+        ]
+      },
+      {
+        "finding_id": "pf_77448cb97faf0c88",
+        "title": "Supply-chain chokepoint: trsmtp (trsmtp.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 58.97,
+        "evidence_ids": [
+          "ev_4d9833c4bec32f868ef29454"
+        ]
+      },
+      {
+        "finding_id": "pf_65c73f4d976fa4ac",
+        "title": "Supply-chain chokepoint: exclaimer (exclaimer.net) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 58.72,
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "finding_id": "pf_afe3c26932748e7d",
+        "title": "Supply-chain chokepoint: zoho (zoho.in) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 58.72,
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      },
+      {
+        "finding_id": "pf_b64e201c1c476731",
+        "title": "Supply-chain chokepoint: trendmicro (trendmicro.com) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 58.72,
+        "evidence_ids": [
+          "ev_76789b4a37f062d9ad8ed3a5"
+        ]
+      },
+      {
+        "finding_id": "pf_fac97f25c360e1e1",
+        "title": "Supply-chain chokepoint: zsend (zsend.in) (provider_failover)",
+        "ssvc_decision": "Act",
+        "status": "open",
+        "composite_score": 58.72,
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ]
+      }
+    ]
+  }
+}

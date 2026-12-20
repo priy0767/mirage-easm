@@ -1,0 +1,77 @@
+{
+  "scan_id": "mock-demo-after",
+  "scope_id": "mock_bank_sandbox",
+  "scope_mode": "sandbox_operational",
+  "generated_at": "2026-12-20T07:15:16Z",
+  "rbi_it_outsourcing": {
+    "standard": "RBI Master Direction on Outsourcing of Information Technology Services (2023)",
+    "scan_id": "mock-demo-after",
+    "scope_id": "mock_bank_sandbox",
+    "scope_mode": "sandbox_operational",
+    "generated_at": "2026-12-20T07:15:16Z",
+    "summary": {
+      "total_vendor_links": 1,
+      "tier3_direct_vendors": 1,
+      "tier4_fourth_parties": 0,
+      "prioritized_vendor_risks": 0
+    },
+    "vendor_register": [
+      {
+        "vendor_domain": "paywidget.sandbox.local",
+        "vendor_name": "Sandbox PayWidget",
+        "tier": 3,
+        "category": "payment",
+        "anchor_type": "script_src",
+        "confidence": 0.95,
+        "evidence_ids": [
+          "ev_576daf508016d995af323a87"
+        ]
+      }
+    ],
+    "prioritized_vendor_risks": []
+  },
+  "pci_dss_v4_0_1": {
+    "standard": "PCI DSS v4.0.1 \u2014 Requirements 6.4.3 (Script Integrity) & 11.6.1 (HTTP Header & Tamper Detection)",
+    "scan_id": "mock-demo-after",
+    "scope_id": "mock_bank_sandbox",
+    "generated_at": "2026-12-20T07:15:16Z",
+    "summary": {
+      "observed_external_scripts": 1,
+      "scripts_missing_sri": 0,
+      "scripts_missing_csp": 0,
+      "scripts_with_hash_drift": 0,
+      "pci_relevant_findings": 0
+    },
+    "script_inventory": [
+      {
+        "script_url": "https://paywidget.sandbox.local/v1/checkout.js",
+        "sha256_hash": "cb0ce10c356b80dc13cbb1358521c32bdff0add90322f8f2167317c0635f3538",
+        "has_sri": true,
+        "csp_covered": true,
+        "hash_changed": false,
+        "behavior_risk_signal": "none",
+        "verdict": "BENIGN",
+        "evidence_ids": [
+          "ev_8a569fb9b2e7640a4cabd96d"
+        ]
+      }
+    ],
+    "controls_gaps": []
+  },
+  "cert_in_6h_brief": {
+    "standard": "CERT-In Cyber Security Directions (28 April 2022) \u2014 6-Hour Reporting Triage Brief",
+    "scan_id": "mock-demo-after",
+    "scope_id": "mock_bank_sandbox",
+    "generated_at": "2026-12-20T07:15:16Z",
+    "reporting_caveat": "Passive external telemetry only. Unverified leak-site claims MUST be corroborated against internal SIEM/EDR logs before formal CERT-In incident submission. Zero PII stored.",
+    "summary": {
+      "active_threat_iocs": 0,
+      "ssvc_act_findings": 0,
+      "unverified_darkweb_claims_pending_owner_review": 0,
+      "infostealer_domains_monitored": 0
+    },
+    "active_iocs": [],
+    "infostealer_aggregates_no_pii": [],
+    "priority_6h_review_items": []
+  }
+}

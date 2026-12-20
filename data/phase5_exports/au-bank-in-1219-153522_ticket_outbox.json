@@ -1,0 +1,736 @@
+[
+  {
+    "id": "del_d0f61ba6b0c868c4",
+    "finding_id": "pf_5e26d448c2fe61c1",
+    "target_system": "jira",
+    "external_ref_id": "SEC-6080",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "1abd70864509d56f02761a6e9da1ef91b2d71d4048f6780767452f6d6a718676",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: nlsmtp (nlsmtp.com) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1219-153522",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_5e26d448c2fe61c1",
+        "asset": "au.bank.in",
+        "composite_score": 58.97,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_4d9833c4bec32f868ef29454"
+        ],
+        "remediation_steps": [
+          "Notify nlsmtp (nlsmtp.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around nlsmtp (nlsmtp.com) integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for nlsmtp (nlsmtp.com)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_4d9833c4bec32f868ef29454\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If no remediation is provided within SLA (24-72 hrs), initiate rollback to prior stable vendor configuration with documented fallback path."
+      }
+    }
+  },
+  {
+    "id": "del_82e00b21efdefd23",
+    "finding_id": "pf_5e26d448c2fe61c1",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-6080",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "d93f70aeced3b5cbfe2856172ac5c9dd421315c16fd6d9327ff9e8a0fb0ddf10",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (58.97/100): Supply-chain chokepoint: nlsmtp (nlsmtp.com) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_5e26d448c2fe61c1",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_4d9833c4bec32f868ef29454"
+      ],
+      "work_notes": "Notify nlsmtp (nlsmtp.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around nlsmtp (nlsmtp.com) integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_37f6c7442308856d",
+    "finding_id": "pf_5e26d448c2fe61c1",
+    "target_system": "slack",
+    "external_ref_id": "SLK-6080",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "d8ecdb2cecd0249262d4fdf9328bafef454d8c05197c4ea84c4ef1e926edb6df",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: nlsmtp (nlsmtp.com) (provider_failover) (score=58.97, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `58.97/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_4d9833c4bec32f868ef29454`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify nlsmtp (nlsmtp.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_65a57218e767a4a0",
+    "finding_id": "pf_77448cb97faf0c88",
+    "target_system": "jira",
+    "external_ref_id": "SEC-5308",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "1ec412add2d666b932bcc763e86ef74c23f8424029ed398ccdaecc498cb39167",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: trsmtp (trsmtp.com) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1219-153522",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_77448cb97faf0c88",
+        "asset": "au.bank.in",
+        "composite_score": 58.97,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_4d9833c4bec32f868ef29454"
+        ],
+        "remediation_steps": [
+          "Notify trsmtp (trsmtp.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trsmtp (trsmtp.com) integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for trsmtp (trsmtp.com)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_4d9833c4bec32f868ef29454\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If no patch or IOC is provided within 24 hours, initiate rollback to prior stable configuration of trsmtp integration with documented evidence."
+      }
+    }
+  },
+  {
+    "id": "del_e5c02e562da03d62",
+    "finding_id": "pf_77448cb97faf0c88",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-5308",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "0415e1cf449f57ed741ee128469e2bdb02c99ab84500b5f2f029773ab2e238f0",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (58.97/100): Supply-chain chokepoint: trsmtp (trsmtp.com) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_77448cb97faf0c88",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_4d9833c4bec32f868ef29454"
+      ],
+      "work_notes": "Notify trsmtp (trsmtp.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trsmtp (trsmtp.com) integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_3254b39a57c82792",
+    "finding_id": "pf_77448cb97faf0c88",
+    "target_system": "slack",
+    "external_ref_id": "SLK-5308",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "ed71fed66c06b8d24b7f02d35a9b1814d0d09ab02d188512ab3735b25efd405f",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: trsmtp (trsmtp.com) (provider_failover) (score=58.97, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `58.97/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_4d9833c4bec32f868ef29454`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify trsmtp (trsmtp.com) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_2041fd111965fa1a",
+    "finding_id": "pf_65c73f4d976fa4ac",
+    "target_system": "jira",
+    "external_ref_id": "SEC-5390",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "205421128ba12be06e32e311b8882f4ce50a73cdc857e9878a66ac2fbdcb83db",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: exclaimer (exclaimer.net) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1219-153522",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_65c73f4d976fa4ac",
+        "asset": "au.bank.in",
+        "composite_score": 58.72,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ],
+        "remediation_steps": [
+          "Notify exclaimer (exclaimer.net) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around exclaimer (exclaimer.net) integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for exclaimer (exclaimer.net)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_f672ae032bbaca5cc210696a\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If no patch or IOC is provided within 24 hours, initiate rollback to prior stable configuration of exclaimer integration."
+      }
+    }
+  },
+  {
+    "id": "del_2c00715f50eac49a",
+    "finding_id": "pf_65c73f4d976fa4ac",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-5390",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "8eba6df4073a1122cb288d8de8e5f4acbd88d63c35e9866377dda2164383fd0e",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (58.72/100): Supply-chain chokepoint: exclaimer (exclaimer.net) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_65c73f4d976fa4ac",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_f672ae032bbaca5cc210696a"
+      ],
+      "work_notes": "Notify exclaimer (exclaimer.net) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around exclaimer (exclaimer.net) integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_08439a53b27d8c0a",
+    "finding_id": "pf_65c73f4d976fa4ac",
+    "target_system": "slack",
+    "external_ref_id": "SLK-5390",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "de8f8e6b257c7baee9c7a166f923922453580cd772b68196ad1561fa609a5855",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: exclaimer (exclaimer.net) (provider_failover) (score=58.72, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `58.72/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_f672ae032bbaca5cc210696a`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify exclaimer (exclaimer.net) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_58427f5a89739480",
+    "finding_id": "pf_afe3c26932748e7d",
+    "target_system": "jira",
+    "external_ref_id": "SEC-9225",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "3fd8daadcb904ea277edeb54662f15748054edb68e7e4d56fcc7590d94f4fcbd",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: zoho (zoho.in) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1219-153522",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_afe3c26932748e7d",
+        "asset": "au.bank.in",
+        "composite_score": 58.72,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ],
+        "remediation_steps": [
+          "Notify zoho (zoho.in) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zoho (zoho.in) integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for zoho (zoho.in)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_f672ae032bbaca5cc210696a\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If remediation fails, revert to prior configuration and isolate the zoho (zoho.in) integration until a verified patch or alternative vendor is available."
+      }
+    }
+  },
+  {
+    "id": "del_2f75c16894fa06e4",
+    "finding_id": "pf_afe3c26932748e7d",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-9225",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "64126502b32ec6ad49e8f16bd90b0a48c64a0270491fdf9f399c2e2097525ce6",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (58.72/100): Supply-chain chokepoint: zoho (zoho.in) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_afe3c26932748e7d",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_f672ae032bbaca5cc210696a"
+      ],
+      "work_notes": "Notify zoho (zoho.in) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zoho (zoho.in) integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_9d0994e3eae00148",
+    "finding_id": "pf_afe3c26932748e7d",
+    "target_system": "slack",
+    "external_ref_id": "SLK-9225",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "adbad095fe03d156398e5665e06cf3418f7f8a88ee9a093f2ae9c7923b6f3816",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: zoho (zoho.in) (provider_failover) (score=58.72, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `58.72/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_f672ae032bbaca5cc210696a`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify zoho (zoho.in) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_f9b3b3e22acdc196",
+    "finding_id": "pf_b64e201c1c476731",
+    "target_system": "jira",
+    "external_ref_id": "SEC-8590",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "3d5a28a0c24346eafb0e5d2ee6c880925011911a33bf9e7ef6994e70deddc5b1",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: trendmicro (trendmicro.com) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1219-153522",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_b64e201c1c476731",
+        "asset": "au.bank.in",
+        "composite_score": 58.72,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_76789b4a37f062d9ad8ed3a5"
+        ],
+        "remediation_steps": [
+          "Notify TrendMicro security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around TrendMicro integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for trendmicro (trendmicro.com)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_76789b4a37f062d9ad8ed3a5\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If TrendMicro service remains unavailable, revert to pre-integration security configurations and enforce existing CSP/SRI policies to maintain brand trust and journey integrity."
+      }
+    }
+  },
+  {
+    "id": "del_75c813e161a6c3bd",
+    "finding_id": "pf_b64e201c1c476731",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-8590",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "fd70e21ff1075aca9a7b8d6e6352bb21e2dc91da6027546da090e19218bfb78c",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (58.72/100): Supply-chain chokepoint: trendmicro (trendmicro.com) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_b64e201c1c476731",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_76789b4a37f062d9ad8ed3a5"
+      ],
+      "work_notes": "Notify TrendMicro security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around TrendMicro integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_2b8b190ac0ffa4e1",
+    "finding_id": "pf_b64e201c1c476731",
+    "target_system": "slack",
+    "external_ref_id": "SLK-8590",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "4997f8f5838a0a1ec7ec9431d1814c4fbd53b0a28da2da0fe37ea1fc479778b1",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: trendmicro (trendmicro.com) (provider_failover) (score=58.72, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `58.72/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_76789b4a37f062d9ad8ed3a5`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify TrendMicro security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_cff16e11b774de7a",
+    "finding_id": "pf_fac97f25c360e1e1",
+    "target_system": "jira",
+    "external_ref_id": "SEC-7917",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "46aa35621f9914272ecaaf8bf18ada8461c7589daff9d2741200c1f6018d1680",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P1 - Critical",
+      "summary": "[Mirage][Act] Supply-chain chokepoint: zsend (zsend.in) (provider_failover)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-act"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1219-153522",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_fac97f25c360e1e1",
+        "asset": "au.bank.in",
+        "composite_score": 58.72,
+        "ssvc_decision": "Act",
+        "sla": "24-72 hrs",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_f672ae032bbaca5cc210696a"
+        ],
+        "remediation_steps": [
+          "Notify zsend (zsend.in) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zsend (zsend.in) integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for zsend (zsend.in)\n# 1. Issue formal security inquiry referencing evidence IDs: ev_f672ae032bbaca5cc210696a\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "If no remediation is provided by zsend within SLA timeframe, revert to pre-integration configuration and isolate the zsend (zsend.in) integration."
+      }
+    }
+  },
+  {
+    "id": "del_a2de465aa3b6153c",
+    "finding_id": "pf_fac97f25c360e1e1",
+    "target_system": "servicenow",
+    "external_ref_id": "INC-7917",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "f7f2afee2b3ef337db1a30c5cc9776fab2d27b6a152cc775289b4c7a9de09a79",
+    "payload": {
+      "table": "sn_si_incident",
+      "urgency": "1 - High",
+      "short_description": "Mirage Act (58.72/100): Supply-chain chokepoint: zsend (zsend.in) (provider_failover)",
+      "assignment_group": "Third-Party Risk Management (TPRM) & Architecture",
+      "cmdb_ci": "au.bank.in",
+      "u_mirage_finding_id": "pf_fac97f25c360e1e1",
+      "u_ssvc_decision": "Act",
+      "u_sla": "24-72 hrs",
+      "u_evidence_ids": [
+        "ev_f672ae032bbaca5cc210696a"
+      ],
+      "work_notes": "Notify zsend (zsend.in) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.\nVerify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zsend (zsend.in) integration.\nTest failover or graceful degradation path for dependent banking journeys."
+    }
+  },
+  {
+    "id": "del_f891d3e8ac9636be",
+    "finding_id": "pf_fac97f25c360e1e1",
+    "target_system": "slack",
+    "external_ref_id": "SLK-7917",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "4aca0a927316f170986c6a4c012ae83e153ed7d073f8c47324441a78a513dfec",
+    "payload": {
+      "text": "[Mirage Act] Supply-chain chokepoint: zsend (zsend.in) (provider_failover) (score=58.72, SLA=24-72 hrs)",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "Mirage SOC Alert \u2014 SSVC Act"
+          }
+        },
+        {
+          "type": "section",
+          "fields": [
+            {
+              "type": "mrkdwn",
+              "text": "*Asset:* `au.bank.in`"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Score / SLA:* `58.72/100` (24-72 hrs)"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Journeys:* Customer Web & Portal, Email & Brand Trust"
+            },
+            {
+              "type": "mrkdwn",
+              "text": "*Evidence:* `ev_f672ae032bbaca5cc210696a`"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Recommended Action:* Notify zsend (zsend.in) security contact under RBI IT Outsourcing SLA and request IOC/patch attestation."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "del_314f12fd499b4fe4",
+    "finding_id": "pf_3abb2309e7b357ad",
+    "target_system": "jira",
+    "external_ref_id": "SEC-6209",
+    "delivery_status": "simulated_readonly",
+    "deduplicated": false,
+    "payload_hash": "7b561ca975420fff3d0164c9ba3ec5ca215e6587bd06cb4b36c58768bd475dac",
+    "payload": {
+      "project": "SEC",
+      "issuetype": "Security Finding",
+      "priority": "P2 - High",
+      "summary": "[Mirage][Attend] Upstream vendor threat exposure: trendmicro.com (Tier 3 email)",
+      "labels": [
+        "mirage",
+        "vendor_risk",
+        "ssvc-attend"
+      ],
+      "fields": {
+        "scan_id": "au-bank-in-1219-153522",
+        "scope_mode": "passive_readonly",
+        "finding_id": "pf_3abb2309e7b357ad",
+        "asset": "au.bank.in",
+        "composite_score": 58.5,
+        "ssvc_decision": "Attend",
+        "sla": "7-14 days",
+        "affected_journeys": [
+          "Customer Web & Portal",
+          "Email & Brand Trust"
+        ],
+        "evidence_ids": [
+          "ev_76789b4a37f062d9ad8ed3a5",
+          "ev_67b2688548c77b9edc60b68b"
+        ],
+        "remediation_steps": [
+          "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+          "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.",
+          "Test failover or graceful degradation path for dependent banking journeys."
+        ],
+        "config_snippet": "# Vendor Risk & Concentration Control for trendmicro.com\n# 1. Issue formal security inquiry referencing evidence IDs: ev_76789b4a37f062d9ad8ed3a5, ev_67b2688548c77b9edc60b68b\n# 2. Validate secondary failover / circuit-breaker path for Customer Web & Portal, Email & Brand Trust",
+        "rollback_note": "Maintain primary route configuration during failover drills with automated health-check fallback."
+      }
+    }
+  }
+]

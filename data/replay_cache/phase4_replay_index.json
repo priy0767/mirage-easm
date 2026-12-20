@@ -1,0 +1,1115 @@
+{
+  "abuseipdb:104.18.18.242": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=104.18.18.242&maxAgeInDays=90"
+    },
+    "sha256": "1172a7e93e4e43b3cbc3e1709aa5ce06d429e2d9ce297dda899d92e885fe4870"
+  },
+  "abuseipdb:104.18.19.242": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=104.18.19.242&maxAgeInDays=90"
+    },
+    "sha256": "0632bca3892fe13e93bfc199f71881d95f4d9f4b9b740455964c9089f2b94794"
+  },
+  "abuseipdb:104.18.194.66": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=104.18.194.66&maxAgeInDays=90"
+    },
+    "sha256": "0fa469871084d4d78652ce91d29fb7bdfd319285061657bf5414486b616f7a4d"
+  },
+  "abuseipdb:104.18.195.66": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=104.18.195.66&maxAgeInDays=90"
+    },
+    "sha256": "1d994e9bbbcd5a507b0183412b532778669fad304260c092dcfb24083927bad1"
+  },
+  "abuseipdb:104.18.6.127": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=104.18.6.127&maxAgeInDays=90"
+    },
+    "sha256": "dd4252c1152788441ea37b4b6c2e4bf8e736a308d87dea38df40262283c98938"
+  },
+  "abuseipdb:104.18.7.127": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=104.18.7.127&maxAgeInDays=90"
+    },
+    "sha256": "8f3abdcd1409632b76b1401e47f2ebe8d09fe97babf967303a91d1e08105f559"
+  },
+  "abuseipdb:159.60.134.138": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=159.60.134.138&maxAgeInDays=90"
+    },
+    "sha256": "f9e2e8a92316de4e0b01d30540d200596c24e8f2195266eebc337b9e3b73e173"
+  },
+  "abuseipdb:180.179.240.97": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=180.179.240.97&maxAgeInDays=90"
+    },
+    "sha256": "ccc6f87e2cec063d3fc4801bba217d1541ad053a2b232f4ed0286fb9bd797cb9"
+  },
+  "abuseipdb:203.112.147.237": {
+    "meta": {
+      "source": "abuseipdb",
+      "url": "https://api.abuseipdb.com/api/v2/check?ipAddress=203.112.147.237&maxAgeInDays=90"
+    },
+    "sha256": "c31dac3cd562a1a38a55b768a8ec0d9ff81eb5e994d65e1a61966d1d496f40f0"
+  },
+  "ahmia:au 0101": {
+    "meta": {
+      "source": "ahmia",
+      "url": "https://ahmia.fi/search/?q=AU%200101"
+    },
+    "sha256": "72234673e0881837d555eb29c411e35cd5b3ffaa6f6242cccec27ec74ea45548"
+  },
+  "ahmia:au sfb": {
+    "meta": {
+      "source": "ahmia",
+      "url": "https://ahmia.fi/search/?q=AU%20SFB"
+    },
+    "sha256": "72234673e0881837d555eb29c411e35cd5b3ffaa6f6242cccec27ec74ea45548"
+  },
+  "ahmia:au small finance bank": {
+    "meta": {
+      "source": "ahmia",
+      "url": "https://ahmia.fi/search/?q=AU%20Small%20Finance%20Bank"
+    },
+    "sha256": "72234673e0881837d555eb29c411e35cd5b3ffaa6f6242cccec27ec74ea45548"
+  },
+  "ahmia:au.bank.in": {
+    "meta": {
+      "source": "ahmia",
+      "url": "https://ahmia.fi/search/?q=au.bank.in"
+    },
+    "sha256": "72234673e0881837d555eb29c411e35cd5b3ffaa6f6242cccec27ec74ea45548"
+  },
+  "ahmia:aubank.in": {
+    "meta": {
+      "source": "ahmia",
+      "url": "https://ahmia.fi/search/?q=aubank.in"
+    },
+    "sha256": "72234673e0881837d555eb29c411e35cd5b3ffaa6f6242cccec27ec74ea45548"
+  },
+  "hudson_rock:amazonses.com": {
+    "meta": {
+      "source": "hudson_rock_cavalier",
+      "url": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=amazonses.com"
+    },
+    "sha256": "bea0782bfef5a04c6dfbdecc094af665e042d555878def8066b70c8493e6835e"
+  },
+  "hudson_rock:au.bank.in": {
+    "meta": {
+      "source": "hudson_rock_cavalier",
+      "url": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=au.bank.in"
+    },
+    "sha256": "dd4a9424f782fb498e614c2fb748a6d1bbc836c6243b09133a55e10e6437e123"
+  },
+  "hudson_rock:aubank.in": {
+    "meta": {
+      "source": "hudson_rock_cavalier",
+      "url": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=aubank.in"
+    },
+    "sha256": "a34bcce12f071b6bc39766b82e4b58120b418161a83687358630fbe7d28e97fe"
+  },
+  "hudson_rock:domaincontrol.com": {
+    "meta": {
+      "source": "hudson_rock_cavalier",
+      "url": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=domaincontrol.com"
+    },
+    "sha256": "f1a4a00b804dd94458478d938a71cc769333535e316248852f6dc625b5a6e1ff"
+  },
+  "hudson_rock:exclaimer.net": {
+    "meta": {
+      "source": "hudson_rock_cavalier",
+      "url": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=exclaimer.net"
+    },
+    "sha256": "4e00b8c31ca48235de58edaa187d09df062b23923d03af5894354d594a05c876"
+  },
+  "hudson_rock:mail2india.org": {
+    "meta": {
+      "source": "hudson_rock_cavalier",
+      "url": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=mail2india.org"
+    },
+    "sha256": "ddd3d76e2a96343076c148b59a902925d0384d2345458278903983ab4afc1736"
+  },
+  "hudson_rock:nlsmtp.com": {
+    "meta": {
+      "source": "hudson_rock_cavalier",
+      "url": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=nlsmtp.com"
+    },
+    "sha256": "16e9bf47c1a88f0185ecc5022b40c0195036bdd65da5914664e854dd8f72c1c7"
+  },
+  "otx:IPv4:104.18.18.242": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/104.18.18.242/general"
+    },
+    "sha256": "1bda575d6121b30765ed90061fb54ffa165d48a07dd6e4f0c8d260e9e8575016"
+  },
+  "otx:IPv4:104.18.19.242": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/104.18.19.242/general"
+    },
+    "sha256": "57deccbdbdd2e05c40c321940d49289a733521336c0fd7a1a93099859f62d022"
+  },
+  "otx:IPv4:104.18.194.66": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/104.18.194.66/general"
+    },
+    "sha256": "dd92591283ec9242d18206fc552452fad16ad586b9285099bb0644ccb480402d"
+  },
+  "otx:IPv4:104.18.195.66": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/104.18.195.66/general"
+    },
+    "sha256": "6ca5a8f730c9348658da0ab58d2c312a0ac8e1329c82ca0f980db375f84275e3"
+  },
+  "otx:IPv4:104.18.6.127": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/104.18.6.127/general"
+    },
+    "sha256": "d14b0085f3f1573e1ef080b782c1c1f94ce8808fe8f2dce0871b84d93ef737fa"
+  },
+  "otx:IPv4:104.18.7.127": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/104.18.7.127/general"
+    },
+    "sha256": "38a88d2cf2e71c8c0002f953f6dbfef795507888f735887694953bea1f103303"
+  },
+  "otx:IPv4:159.60.134.138": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/159.60.134.138/general"
+    },
+    "sha256": "58cf692ea3e44c740f7160d2c6c824a34ec9a4a3a0766e12809f49b924f8a5d6"
+  },
+  "otx:IPv4:180.179.240.97": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/180.179.240.97/general"
+    },
+    "sha256": "8fc8ac0ed0716adea524379636da7c4a3ecfe8a699f0d4139f99b42c8b07f7c3"
+  },
+  "otx:IPv4:203.112.147.237": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/203.112.147.237/general"
+    },
+    "sha256": "310e8d5a36802c60e078e05576a743444d5a70299e2e8a9107ff14d77fc7e65b"
+  },
+  "otx:IPv4:2606:4700::6812:12f2": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/2606%3A4700%3A%3A6812%3A12f2/general"
+    },
+    "sha256": "ad99a4e29dd67f349803af865acf19ddf5d31fc56a853ca88f95492d2285d960"
+  },
+  "otx:IPv4:2606:4700::6812:13f2": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/2606%3A4700%3A%3A6812%3A13f2/general"
+    },
+    "sha256": "ed129f74f1a0097ae90b7098693e3af7a1143530590c782eb6c1eb2630befbbb"
+  },
+  "otx:IPv4:2606:4700::6812:67f": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/2606%3A4700%3A%3A6812%3A67f/general"
+    },
+    "sha256": "1f74c3e206bba9d5cce6e9a0ebcf1caefcf2007423aec8031d22956bc442d915"
+  },
+  "otx:IPv4:2606:4700::6812:77f": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/IPv4/2606%3A4700%3A%3A6812%3A77f/general"
+    },
+    "sha256": "2af7c6fa9bc161795c816956bc41cb9429cb2ab73ae754883b1fd757a6bbc0cd"
+  },
+  "otx:domain:aemassets.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/aemassets.au.bank.in/general"
+    },
+    "sha256": "7532a53a40fc2fc9262376fa9cc33bd923ac531818943d544de35fa40262ccd1"
+  },
+  "otx:domain:aeps.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/aeps.au.bank.in/general"
+    },
+    "sha256": "0ba127bbc4d26fc4a31293d855018f979840793437ba3ecce02c6518c173c48a"
+  },
+  "otx:domain:akamai.net": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/akamai.net/general"
+    },
+    "sha256": "19d2d76aadc39ffd2912b2bc93b76f70809ad2c0f127a15735a2fcc80933250c"
+  },
+  "otx:domain:amazonses.com": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/amazonses.com/general"
+    },
+    "sha256": "e8dda6ad884e2252c58d5b5d166637a5afa890df62bde7ddfccc69046f6b8842"
+  },
+  "otx:domain:au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/au.bank.in/general"
+    },
+    "sha256": "8eff2f5a792202cbe13111d9647c6cc7babe83c2ee5b151a4694feb22343e437"
+  },
+  "otx:domain:aubank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/aubank.in/general"
+    },
+    "sha256": "6adffa7354de00d0a9a2811630ffa88139fa11aa7143ce7a7d3ab18b619f332a"
+  },
+  "otx:domain:boardpac.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/boardpac.au.bank.in/general"
+    },
+    "sha256": "011430cb6dad5c5e2447fcbc66b88dc0a38dfde41d037ab3a6081fc20c6c387c"
+  },
+  "otx:domain:clientengine.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/clientengine.au.bank.in/general"
+    },
+    "sha256": "d6f5cfb957ed4c6adfd20ded0c47c41bcad25a60e7a6829501569eb1bcc5840d"
+  },
+  "otx:domain:dcvpn.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/dcvpn.au.bank.in/general"
+    },
+    "sha256": "26e5c4fa6d33853e6e43276de35e3fa4b9be52a6c55bbba97bdd8927ca9ab9b0"
+  },
+  "otx:domain:domaincontrol.com": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/domaincontrol.com/general"
+    },
+    "sha256": "612c55d5dc17ea6ea7a943d50436a718516de328af0a7d9fd153c2148166cd28"
+  },
+  "otx:domain:drvpn.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/drvpn.au.bank.in/general"
+    },
+    "sha256": "aa9a44c21c8ad088a9c53b3d76f2824b16f3bb2887e65476cb08a0bfb87161b7"
+  },
+  "otx:domain:exclaimer.net": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/exclaimer.net/general"
+    },
+    "sha256": "1adf8bd1ade28879398687b0c78498df8b19f2f6f65699bd534b25dbed2ea800"
+  },
+  "otx:domain:mail2india.org": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/mail2india.org/general"
+    },
+    "sha256": "8964c53e85db75c190ba89c84422b5a52c597e6a18d5d4cf6fbad575c6ebfabb"
+  },
+  "otx:domain:mcard.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/mcard.au.bank.in/general"
+    },
+    "sha256": "ed387b03a6c9bc870a131f2edb877afe51c98576148ede3afbeb9ee02c3ec03d"
+  },
+  "otx:domain:metaintegration.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/metaintegration.au.bank.in/general"
+    },
+    "sha256": "9ac8156e80d85e5fb1121b0f9e20e3692c58a6027b5faddb94f4bfc823809abd"
+  },
+  "otx:domain:motorinsurance.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/motorinsurance.au.bank.in/general"
+    },
+    "sha256": "4aaa02508e759d0f0249d2d5e66ee8a9f064034b45874c2a216d7ecc9b70f7fe"
+  },
+  "otx:domain:mupi.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/mupi.au.bank.in/general"
+    },
+    "sha256": "7899c1804cc0641b3255a50e9320fa57638fb1740507ae597a28eb20ccedb7ff"
+  },
+  "otx:domain:mupiadmin.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/mupiadmin.au.bank.in/general"
+    },
+    "sha256": "ac93c0efd41e6d9f0a2460bb831dc5c3134fc9d5c9113cdcb635832a0a75f886"
+  },
+  "otx:domain:nlsmtp.com": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/nlsmtp.com/general"
+    },
+    "sha256": "96413595ed9d805d0145e3377b359ba5a2955485f2ad906530770b02413e91b3"
+  },
+  "otx:domain:ocmail.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/ocmail.in/general"
+    },
+    "sha256": "8d0bcd92899a2021c73f5e655fef61184d5099ca9c61fa33b5b7a900bc7d51a5"
+  },
+  "otx:domain:oil-ext.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/oil-ext.au.bank.in/general"
+    },
+    "sha256": "f108ad36fdafdbd738132bbbbb7f4f08a3060f7706a7d72585443919d52e93cc"
+  },
+  "otx:domain:outlook.com": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/outlook.com/general"
+    },
+    "sha256": "db341b207bd1f91d1862bc81ad819adf0e4e9a4b68c201bdc0645d33dd1dc78c"
+  },
+  "otx:domain:smtprelay.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/smtprelay.au.bank.in/general"
+    },
+    "sha256": "c4203cc353f9989b397f6b43bdf29dfc4d26de009bac2c02ec2d870b65fa7d9f"
+  },
+  "otx:domain:smtprelay.aubank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/smtprelay.aubank.in/general"
+    },
+    "sha256": "bd4b04c5284dadf8b126467815355a38af7cb7d4461dd711dba0abbf37bf0208"
+  },
+  "otx:domain:sr.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/sr.au.bank.in/general"
+    },
+    "sha256": "44035387c88e66a0a8ed419488eaa77e15e4e69a323c62e6ffeee3084b4952b3"
+  },
+  "otx:domain:strapi-netbanking.cug.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/strapi-netbanking.cug.au.bank.in/general"
+    },
+    "sha256": "0f99eb999727b89eaef0f1bbc25f48dd1bc1f6d5bcd3ed52bffdb2fbf90dfdf1"
+  },
+  "otx:domain:transmail.net.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/transmail.net.in/general"
+    },
+    "sha256": "0f75e94c2c6fcfd2f82553e1f8f89d11cf3c8f46af9b00fe4e68307fefa7478c"
+  },
+  "otx:domain:trendmicro.com": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/trendmicro.com/general"
+    },
+    "sha256": "604bff3f40ced9b4b23e0fef2f20675abb73c09c7fb00f88594b22a72dcafd47"
+  },
+  "otx:domain:trsmtp.com": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/trsmtp.com/general"
+    },
+    "sha256": "30fc5dad0ba3396d328d5cd370f4803eee658f531d3830455e20181c16bd48de"
+  },
+  "otx:domain:ves.io": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/ves.io/general"
+    },
+    "sha256": "bd5bdab46f496226009ca5df5f19b9287492f06d23ac4ea4a5316a7969f0f129"
+  },
+  "otx:domain:we-api.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/we-api.au.bank.in/general"
+    },
+    "sha256": "2dd386c972405d884e91da9d6bc8ff2915f5e85dc1edcd0fdeaeefcf5cae033d"
+  },
+  "otx:domain:web-api.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/web-api.au.bank.in/general"
+    },
+    "sha256": "c14cedffe92845aa380f82c49a9bf14f3abb875428e05c32632bf2f34fa45e61"
+  },
+  "otx:domain:website-logs.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/website-logs.au.bank.in/general"
+    },
+    "sha256": "02088bf6356ed0ee462507a4023c7bf6a8d5f40e86165bce8041fae725dc50a1"
+  },
+  "otx:domain:ww1.au.bank.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/ww1.au.bank.in/general"
+    },
+    "sha256": "2000711194629c6e47208e0d8c11ad4787c6b6431b321f879f9624281021539e"
+  },
+  "otx:domain:zoho.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/zoho.in/general"
+    },
+    "sha256": "98fc3e2112d3ddfbc12932463ae704aff5973666afc8927bab21002dc20c7fc6"
+  },
+  "otx:domain:zsend.in": {
+    "meta": {
+      "source": "otx",
+      "url": "https://otx.alienvault.com/api/v1/indicators/domain/zsend.in/general"
+    },
+    "sha256": "1c07207bcfbb2ad6c0d7d71915fa2ffe48d0a60a30a5136ebb628f02f0198b10"
+  },
+  "ransomware_live:au small finance bank": {
+    "meta": {
+      "source": "ransomware_live",
+      "url": "https://api.ransomware.live/v2/searchvictims/AU%20Small%20Finance%20Bank"
+    },
+    "sha256": "82b93f1a38babd07dc1eae40846ebb69484855db34b09c66cc85fc6b37fc5086"
+  },
+  "ransomware_live:au.bank.in": {
+    "meta": {
+      "source": "ransomware_live",
+      "url": "https://api.ransomware.live/v2/searchvictims/au.bank.in"
+    },
+    "sha256": "82b93f1a38babd07dc1eae40846ebb69484855db34b09c66cc85fc6b37fc5086"
+  },
+  "ransomware_live:aubank.in": {
+    "meta": {
+      "source": "ransomware_live",
+      "url": "https://api.ransomware.live/v2/searchvictims/aubank.in"
+    },
+    "sha256": "92751f3ac44896e72dc0f12c39dd2bf54683e66c6d9ea23ee94122082181c668"
+  },
+  "ransomware_live:outlook.com": {
+    "meta": {
+      "source": "ransomware_live",
+      "url": "https://api.ransomware.live/v2/searchvictims/outlook.com"
+    },
+    "sha256": "4200e53826d7b94f5acedb6266051a734ad4a0e297813d958f53143db8c32c5e"
+  },
+  "threatfox:104.18.18.242": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:104.18.19.242": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:104.18.194.66": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:104.18.195.66": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:104.18.6.127": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:104.18.7.127": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:159.60.134.138": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:180.179.240.97": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:203.112.147.237": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:2606:4700::6812:12f2": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:2606:4700::6812:13f2": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:2606:4700::6812:67f": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:2606:4700::6812:77f": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:aemassets.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:aeps.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:akamai.net": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:amazonses.com": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:aubank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:boardpac.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:clientengine.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:dcvpn.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:domaincontrol.com": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:drvpn.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:exclaimer.net": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:mail2india.org": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:mcard.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:metaintegration.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:motorinsurance.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:mupi.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:mupiadmin.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:nlsmtp.com": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:ocmail.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:oil-ext.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:outlook.com": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:smtprelay.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:smtprelay.aubank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:sr.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:strapi-netbanking.cug.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:transmail.net.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:trendmicro.com": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:trsmtp.com": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:ves.io": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:we-api.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:web-api.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:website-logs.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:ww1.au.bank.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:zoho.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "threatfox:zsend.in": {
+    "meta": {
+      "source": "threatfox",
+      "url": "https://threatfox-api.abuse.ch/api/v1/"
+    },
+    "sha256": "31ee520611b7898cb9c686fbbdcb8c6cf1b34f31484dd3e30431643cfd1f9b25"
+  },
+  "urlhaus:domain:aemassets.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:aeps.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:akamai.net": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:amazonses.com": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:aubank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:boardpac.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:clientengine.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:dcvpn.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:domaincontrol.com": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:drvpn.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:exclaimer.net": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:mail2india.org": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:mcard.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:metaintegration.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:motorinsurance.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:mupi.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:mupiadmin.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:nlsmtp.com": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:ocmail.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:oil-ext.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:outlook.com": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:smtprelay.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:smtprelay.aubank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:sr.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:strapi-netbanking.cug.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:transmail.net.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:trendmicro.com": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:trsmtp.com": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:ves.io": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:we-api.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:web-api.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:website-logs.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:ww1.au.bank.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:zoho.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  },
+  "urlhaus:domain:zsend.in": {
+    "meta": {
+      "source": "urlhaus",
+      "url": "https://urlhaus-api.abuse.ch/v1/host/"
+    },
+    "sha256": "3b3e5e4b7acf29002049c7dcb15f934f0b55ce9b0b6f5060e3fbc9f9b46141f0"
+  }
+}

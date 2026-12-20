@@ -1,0 +1,695 @@
+{
+  "scan_id": "au-bank-in-1220-055406",
+  "track_a_benchmarks": {
+    "eval_run_id": "eval_656b3140b0f6d7",
+    "eval_mode": "benchmark_sandbox",
+    "dataset_version": "mirage-gt-v1.0.0",
+    "real_bank_probed": false,
+    "modules": {
+      "phase1_discovery": {
+        "tp": 9,
+        "fp": 0,
+        "tn": 4,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "fpr": 0.0,
+        "fnr": 0.1,
+        "environment_accuracy": 1.0,
+        "shadow_recovered": 5,
+        "shadow_total": 6
+      },
+      "phase2_cve": {
+        "mirage": {
+          "tp": 8,
+          "fp": 0,
+          "tn": 14,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "fpr": 0.0,
+          "fnr": 0.1111
+        },
+        "naive_baseline": {
+          "tp": 8,
+          "fp": 10,
+          "tn": 4,
+          "fn": 1,
+          "precision": 0.4444,
+          "recall": 0.8889,
+          "f1": 0.5926,
+          "fpr": 0.7143,
+          "fnr": 0.1111
+        },
+        "fp_reduction_pct": 100.0,
+        "fp_taxonomy": {
+          "distro_backport_fp": {
+            "naive_fps": 6,
+            "mirage_confirmed_fps": 0,
+            "routed_to_owner_review": 1
+          },
+          "pattern_fp": {
+            "naive_fps": 3,
+            "mirage_confirmed_fps": 0,
+            "routed_to_owner_review": 0
+          },
+          "ai_hallucinated_fp": {
+            "naive_fps": 1,
+            "mirage_confirmed_fps": 0,
+            "routed_to_owner_review": 0
+          }
+        },
+        "brier_score": 0.022222,
+        "naive_brier_score": 0.392609,
+        "calibration": {
+          "bins": [
+            {
+              "bin_range": [
+                0.0,
+                0.2
+              ],
+              "count": 13,
+              "mean_predicted_prob": 0.0515,
+              "empirical_positive_rate": 0.0
+            },
+            {
+              "bin_range": [
+                0.4,
+                0.6
+              ],
+              "count": 2,
+              "mean_predicted_prob": 0.53,
+              "empirical_positive_rate": 0.5
+            },
+            {
+              "bin_range": [
+                0.8,
+                1.0
+              ],
+              "count": 8,
+              "mean_predicted_prob": 0.9175,
+              "empirical_positive_rate": 1.0
+            }
+          ],
+          "sklearn_curve": [
+            {
+              "mean_predicted_prob": 0.0515,
+              "empirical_positive_rate": 0.0
+            },
+            {
+              "mean_predicted_prob": 0.53,
+              "empirical_positive_rate": 0.5
+            },
+            {
+              "mean_predicted_prob": 0.9175,
+              "empirical_positive_rate": 1.0
+            }
+          ],
+          "ece": 0.0604,
+          "backend": "scikit-learn"
+        }
+      },
+      "phase3_graph": {
+        "tp": 8,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1": 0.9412,
+        "fpr": 0.0,
+        "fnr": 0.1111,
+        "vendor_role_precision": 1.0
+      },
+      "phase4_cti": {
+        "mirage": {
+          "tp": 6,
+          "fp": 0,
+          "tn": 10,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0
+        },
+        "naive_baseline": {
+          "tp": 6,
+          "fp": 10,
+          "tn": 0,
+          "fn": 0,
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5455,
+          "fpr": 1.0,
+          "fnr": 0.0
+        },
+        "noise_reduction_pct": 100.0,
+        "brier_score": 0.006113,
+        "naive_brier_score": 0.46
+      },
+      "phase5_ssvc": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 6,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "fnr": 0.0,
+        "conflicts_leaked_to_act": 0
+      }
+    },
+    "overall_calibration": {
+      "brier_score": 0.015613,
+      "bins": [
+        {
+          "bin_range": [
+            0.0,
+            0.2
+          ],
+          "count": 23,
+          "mean_predicted_prob": 0.0483,
+          "empirical_positive_rate": 0.0
+        },
+        {
+          "bin_range": [
+            0.4,
+            0.6
+          ],
+          "count": 2,
+          "mean_predicted_prob": 0.53,
+          "empirical_positive_rate": 0.5
+        },
+        {
+          "bin_range": [
+            0.8,
+            1.0
+          ],
+          "count": 14,
+          "mean_predicted_prob": 0.9071,
+          "empirical_positive_rate": 1.0
+        }
+      ],
+      "sklearn_curve": [
+        {
+          "mean_predicted_prob": 0.0483,
+          "empirical_positive_rate": 0.0
+        },
+        {
+          "mean_predicted_prob": 0.53,
+          "empirical_positive_rate": 0.5
+        },
+        {
+          "mean_predicted_prob": 0.9071,
+          "empirical_positive_rate": 1.0
+        }
+      ],
+      "ece": 0.0633,
+      "backend": "scikit-learn"
+    },
+    "scorecard": {
+      "precision_p2": {
+        "value": 1.0,
+        "pass": true
+      },
+      "recall_p2": {
+        "value": 0.8889,
+        "pass": true
+      },
+      "fpr_p2": {
+        "value": 0.0,
+        "baseline": 0.7143,
+        "pass": true
+      },
+      "fnr_p2": {
+        "value": 0.1111,
+        "pass": true
+      },
+      "brier_overall": {
+        "value": 0.015613,
+        "pass": true
+      },
+      "ssvc_act_precision": {
+        "value": 1.0,
+        "pass": true
+      },
+      "conflicts_leaked_to_act": {
+        "value": 0,
+        "pass": true
+      }
+    },
+    "all_targets_met": true,
+    "sandbox_closed_loop": {
+      "scope_id": "mock_bank_sandbox",
+      "scope_mode": "sandbox_operational",
+      "target": "127.0.0.1:8080",
+      "before_scan_id": "mock-demo-before",
+      "after_scan_id": "mock-demo-after",
+      "applied_patches": [
+        "Upgraded jQuery 3.4.1 -> 3.7.1 (resolved CVE-2020-11022)",
+        "Pinned Subresource Integrity (SRI sha384) on paywidget.sandbox.local/v1/checkout.js",
+        "Enforced strict Content-Security-Policy & HSTS max-age=31536000 headers",
+        "Disabled public access to /api/legacy/debug endpoint"
+      ],
+      "before": {
+        "total_findings": 5,
+        "ssvc_counts": {
+          "Act": 2,
+          "Attend": 3,
+          "Track*": 0,
+          "Track": 0
+        },
+        "blast_radius_index": 325.16
+      },
+      "after": {
+        "total_findings": 0,
+        "ssvc_counts": {
+          "Act": 0,
+          "Attend": 0,
+          "Track*": 0,
+          "Track": 0
+        },
+        "blast_radius_index": 0.0
+      },
+      "delta": {
+        "findings_remediated": 5,
+        "act_findings_before": 2,
+        "act_findings_after": 0,
+        "blast_radius_reduction_pct": 100.0,
+        "tickets_verified_closed": 11
+      },
+      "closed_tickets": [
+        {
+          "delivery_id": "del_d0e0df261263758d",
+          "finding_id": "pf_69ee3695d434cac2",
+          "target_system": "defectdojo_sarif",
+          "external_ref_id": "SARIF-9616",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_a353799e9b6096ec",
+          "finding_id": "pf_69ee3695d434cac2",
+          "target_system": "jira",
+          "external_ref_id": "SEC-9616",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_fabc887837eda240",
+          "finding_id": "pf_69ee3695d434cac2",
+          "target_system": "servicenow",
+          "external_ref_id": "INC-9616",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_bdae16e499fc20cc",
+          "finding_id": "pf_69ee3695d434cac2",
+          "target_system": "siem_cef",
+          "external_ref_id": "CEF-9616",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_2918545de7144e63",
+          "finding_id": "pf_69ee3695d434cac2",
+          "target_system": "slack",
+          "external_ref_id": "SLK-9616",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_8eb6a34012f631eb",
+          "finding_id": "pf_1b51e59a1f753e7b",
+          "target_system": "jira",
+          "external_ref_id": "SEC-5029",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_a25518f4e1a812a0",
+          "finding_id": "pf_1b51e59a1f753e7b",
+          "target_system": "servicenow",
+          "external_ref_id": "INC-5029",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_f4ec3aa74b5e0dce",
+          "finding_id": "pf_1b51e59a1f753e7b",
+          "target_system": "slack",
+          "external_ref_id": "SLK-5029",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_8aa1f02e9dd6125d",
+          "finding_id": "pf_39f96ada8d25e844",
+          "target_system": "jira",
+          "external_ref_id": "SEC-2942",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_618a860db151e62d",
+          "finding_id": "pf_b460be5dca0683aa",
+          "target_system": "jira",
+          "external_ref_id": "SEC-8676",
+          "delivery_status": "closed"
+        },
+        {
+          "delivery_id": "del_903acc321efed629",
+          "finding_id": "pf_f2c0249d6d847833",
+          "target_system": "jira",
+          "external_ref_id": "SEC-6257",
+          "delivery_status": "closed"
+        }
+      ],
+      "ai_status": {
+        "mode": "live",
+        "ner": "securebert2-ner-onnx",
+        "biencoder": "securebert2-biencoder-onnx",
+        "llm": "llama-server",
+        "is_mock": false,
+        "degraded_components": []
+      },
+      "verified_at": "2026-12-20T07:15:16Z"
+    },
+    "performance": {
+      "wall_clock_sec": 2557.1779,
+      "peak_ram_mb": 1148.31,
+      "profiler_backend": "psutil"
+    },
+    "ai_status": {
+      "mode": "live",
+      "ner": "securebert2-ner-onnx",
+      "biencoder": "securebert2-biencoder-onnx",
+      "llm": "llama-server",
+      "is_mock": false,
+      "degraded_components": []
+    },
+    "executed_at": "2026-12-20T07:15:16Z"
+  },
+  "track_b_passive_audit": {
+    "eval_run_id": "eval_b06c12616b70f7",
+    "eval_mode": "au_bank_passive_audit",
+    "scan_id": "au-bank-in-1220-055406",
+    "scope_id": "au_bank_real",
+    "scope_mode": "passive_readonly",
+    "coverage": {
+      "total_assets_in_scope": 170,
+      "bank_fqdns_discovered": 97,
+      "bank_fqdns_corroborated_ge2_groups": 21,
+      "coverage_ratio": 0.2165,
+      "evidenced_assets_corroboration_ratio": 0.3816,
+      "dual_apex_breakdown": {
+        "au.bank.in": 47,
+        "aubank.in": 34,
+        "razorpay.com": 16
+      },
+      "ownership_breakdown": {
+        "CONFIRMED_OWNED": 14,
+        "SHADOW_CANDIDATE": 83
+      },
+      "environment_breakdown": {
+        "prod": 96,
+        "unknown": 1
+      },
+      "migrated_to_aliases": 0,
+      "evidence_source_groups": {
+        "ct_logs": 66,
+        "dns_records": 94,
+        "ip_asn": 14,
+        "cti_feed": 21,
+        "urlscan_render": 4,
+        "wayback_archive": 2,
+        "darkweb_cti": 8
+      },
+      "vendors": {
+        "total": 19,
+        "tier3": 18,
+        "tier4": 1
+      },
+      "policy_compliance_proof": {
+        "total_audit_log_entries": 62,
+        "active_operational_actions_allowed": 0,
+        "blocked_policy_attempts_logged": 0,
+        "zero_active_packets_proven": true
+      }
+    },
+    "freshness": {
+      "reference_timestamp": "2026-12-20T05:58:58Z",
+      "evidence_records_audited": 209,
+      "overall_p50_hours": 0.076,
+      "overall_p95_hours": 0.08,
+      "capture_p50_hours": 0.077,
+      "capture_p95_hours": 0.08,
+      "capture_sla_hours": 168.0,
+      "feed_p50_hours": 0.035,
+      "feed_p95_hours": 0.064,
+      "feed_sla_hours": 24.0,
+      "stale_evidence_count": 2,
+      "stale_evidence_sample": [
+        {
+          "evidence_id": "ev_3aeceb8327603b7a6218e2e9",
+          "source_name": "ransomware_live",
+          "source_group": "darkweb_cti",
+          "age_hours": 29822.94,
+          "sla_hours": 168.0
+        },
+        {
+          "evidence_id": "ev_93c6cac9e682ea3d4eab8a35",
+          "source_name": "ransomware_live",
+          "source_group": "darkweb_cti",
+          "age_hours": 1238.23,
+          "sla_hours": 168.0
+        }
+      ],
+      "by_source_group": {
+        "ct_logs": {
+          "count": 66,
+          "p50_hours": 0.08,
+          "p95_hours": 0.08
+        },
+        "cti_feed": {
+          "count": 21,
+          "p50_hours": 0.035,
+          "p95_hours": 0.064
+        },
+        "darkweb_cti": {
+          "count": 8,
+          "p50_hours": 0.008,
+          "p95_hours": 19818.289
+        },
+        "dns_records": {
+          "count": 94,
+          "p50_hours": 0.075,
+          "p95_hours": 0.079
+        },
+        "ip_asn": {
+          "count": 14,
+          "p50_hours": 0.068,
+          "p95_hours": 0.069
+        },
+        "urlscan_render": {
+          "count": 4,
+          "p50_hours": 0.059,
+          "p95_hours": 40.531
+        },
+        "wayback_archive": {
+          "count": 2,
+          "p50_hours": 0.058,
+          "p95_hours": 0.06
+        }
+      }
+    },
+    "grounding": {
+      "scan_id": "au-bank-in-1220-055406",
+      "total_citations_checked": 140,
+      "valid_citations": 140,
+      "citation_grounding_rate": 1.0,
+      "llm_json_outputs_checked": 37,
+      "llm_json_schema_valid": 37,
+      "fabricated_cves_detected": [],
+      "violation_count": 0,
+      "violations": [],
+      "table_summary": {
+        "technologies": {
+          "rows": 15,
+          "citations": 15,
+          "valid_citations": 15
+        },
+        "vulnerabilities": {
+          "rows": 0,
+          "citations": 0,
+          "valid_citations": 0
+        },
+        "misconfigurations": {
+          "rows": 10,
+          "citations": 10,
+          "valid_citations": 10
+        },
+        "vendors": {
+          "rows": 19,
+          "citations": 19,
+          "valid_citations": 19
+        },
+        "script_inventory": {
+          "rows": 7,
+          "citations": 7,
+          "valid_citations": 7
+        },
+        "graph_edges": {
+          "rows": 15,
+          "citations": 15,
+          "valid_citations": 15
+        },
+        "ioc_enrichments": {
+          "rows": 3,
+          "citations": 3,
+          "valid_citations": 3
+        },
+        "darkweb_mentions": {
+          "rows": 8,
+          "citations": 8,
+          "valid_citations": 8
+        },
+        "infostealer_telemetry": {
+          "rows": 4,
+          "citations": 4,
+          "valid_citations": 4
+        },
+        "drift_events": {
+          "rows": 8,
+          "citations": 8,
+          "valid_citations": 8
+        },
+        "prioritized_findings": {
+          "rows": 29,
+          "citations": 31,
+          "valid_citations": 31
+        },
+        "owner_questions": {
+          "rows": 20,
+          "citations": 20,
+          "valid_citations": 20
+        }
+      },
+      "passed_100pct_grounding": true
+    },
+    "performance": {
+      "wall_clock_sec": 7.7521,
+      "peak_ram_mb": 54.79,
+      "profiler_backend": "psutil",
+      "sqlite_size_mb": 2.242,
+      "live_llm_throughput": {
+        "endpoint": "http://127.0.0.1:8080",
+        "latency_sec": 7.706,
+        "completion_tokens": 29,
+        "tokens_per_sec": 3.76
+      }
+    },
+    "scorecard": {
+      "zero_active_packets": {
+        "value": true,
+        "pass": true
+      },
+      "coverage_ratio": {
+        "value": 0.2165,
+        "pass": false
+      },
+      "capture_freshness_p50_hrs": {
+        "value": 0.077,
+        "pass": true
+      },
+      "feed_freshness_p50_hrs": {
+        "value": 0.035,
+        "pass": true
+      },
+      "citation_grounding_rate": {
+        "value": 1.0,
+        "pass": true
+      },
+      "peak_ram_mb": {
+        "value": 54.79,
+        "pass": true
+      }
+    },
+    "ai_status": {
+      "mode": "live",
+      "ner": "securebert2-ner-onnx",
+      "biencoder": "securebert2-biencoder-onnx",
+      "llm": "llama-server",
+      "is_mock": false,
+      "degraded_components": []
+    },
+    "executed_at": "2026-12-20T07:15:24Z"
+  },
+  "usability_trial": {
+    "eval_run_id": "eval_832032a273961f",
+    "eval_mode": "usability_trial",
+    "trial_source": "structured_rubric_simulation",
+    "scenario_count": 6,
+    "mttt_raw_sec": 405.0,
+    "mttt_mirage_sec": 115.0,
+    "mttt_reduction_pct": 71.6,
+    "sus_score": 84.17,
+    "targets_met": {
+      "mttt_reduction_pct": true,
+      "sus_score": true
+    },
+    "scenarios": [
+      {
+        "scenario": "S1: Triage distro-backported OpenSSL CVE false alarm",
+        "raw_table_sec": 420.0,
+        "mirage_sec": 110.0
+      },
+      {
+        "scenario": "S2: Trace NetBanking chokepoint vendor blast radius",
+        "raw_table_sec": 540.0,
+        "mirage_sec": 135.0
+      },
+      {
+        "scenario": "S3: Filter 'AU' Australia dark-web noise collisions",
+        "raw_table_sec": 360.0,
+        "mirage_sec": 75.0
+      },
+      {
+        "scenario": "S4: Verify PCI DSS 6.4.3 missing SRI on checkout script",
+        "raw_table_sec": 310.0,
+        "mirage_sec": 95.0
+      },
+      {
+        "scenario": "S5: Draft CERT-In 6-hour evidence-cited SOC brief",
+        "raw_table_sec": 600.0,
+        "mirage_sec": 160.0
+      },
+      {
+        "scenario": "S6: Resolve unverified ransomware claim via Owner Question",
+        "raw_table_sec": 390.0,
+        "mirage_sec": 120.0
+      }
+    ],
+    "executed_at": "2026-12-20T07:15:24Z"
+  },
+  "replay_bundle": {
+    "bundle_path": "data\\phase6_exports\\au-bank-in-1220-055406_replay_bundle.json",
+    "runbook_path": "data\\phase6_exports\\au-bank-in-1220-055406_judge_demo_runbook.md",
+    "bundle_sha256": "269e1da504666631161cc3108e5903070afbd6802dba1d730716998f036ae821",
+    "offline_resilient": true,
+    "counts": {
+      "assets": 170,
+      "vendors": 19,
+      "graph_nodes": 24,
+      "graph_edges": 15,
+      "prioritized_findings": 29,
+      "owner_questions": 20
+    }
+  },
+  "ai_status": {
+    "mode": "live",
+    "ner": "securebert2-ner-onnx",
+    "biencoder": "securebert2-biencoder-onnx",
+    "llm": "llama-server",
+    "is_mock": false,
+    "degraded_components": []
+  },
+  "executed_at": "2026-12-20T07:15:24Z",
+  "report_markdown": "# Mirage Phase 6 Validation & Demonstration Report (`au-bank-in-1220-055406`)\n\n- **Generated (UTC):** 2026-12-20T07:15:24Z\n- **AI Engine:** mode=`live`, llm=`llama-server`, is_mock=`False`\n\n## Track A \u2014 Ground-Truth Sandbox Benchmarks (Zero Active Real-Bank Probing)\n- **Eval Run ID:** `eval_656b3140b0f6d7` (dataset `mirage-gt-v1.0.0`)\n- **Phase 1 Ownership & Env:** Precision=1.0, Recall=0.9, Env Accuracy=1.0\n- **Phase 2 CVE (Mirage vs. Naive Baseline):** Precision=1.0 (naive 0.4444), Recall=0.8889, FPR=0.0 (naive 0.7143, **100.0% FP reduction**), FNR=0.1111\n- **Phase 3 Vendor & Script Recovery:** Role Precision=1.0, Recall=0.8889, FNR=0.1111\n- **Phase 4 'AU' Noise Filtering:** Precision=1.0 (naive 0.375), FPR=0.0 (naive 1.0, **100.0% noise reduction**)\n- **Phase 5 SSVC `Act`:** Precision=1.0, Recall=1.0, Conflicts leaked to `Act`=0\n- **Probability Calibration:** Brier Score=**0.015613** (target <= 0.12, backend=`scikit-learn`, ECE=0.0633)\n- **All Track A Targets Met:** `True`\n\n## Track B \u2014 Real AU Bank Passive Telemetry Audit (`au-bank-in-1220-055406`)\n- **Eval Run ID:** `eval_b06c12616b70f7` (`au_bank_real` / `passive_readonly`)\n- **Zero Active Packets Proof:** `zero_active_packets_proven=True` (`62` audit rows, `0` blocked attempts)\n- **Surface Coverage:** `21/97` bank FQDNs corroborated by >=2 independent source groups (`coverage_ratio=0.2165`); dual-apex={'au.bank.in': 47, 'aubank.in': 34, 'razorpay.com': 16}; vendors={'total': 19, 'tier3': 18, 'tier4': 1}\n- **Freshness SLA:** Capture p50=0.077h / p95=0.08h (SLA <= 168.0h); Feed p50=0.035h / p95=0.064h (SLA <= 24.0h); stale=2\n- **100% Evidence Grounding Audit:** `140/140` valid SQLite citations (`rate=1.0`, violations=0, passed=`True`)\n- **Performance Profile:** wall_clock=7.7521s, peak_ram=54.79 MB (`psutil`), sqlite_size=2.242 MB, live_llm={'endpoint': 'http://127.0.0.1:8080', 'latency_sec': 7.706, 'completion_tokens': 29, 'tokens_per_sec': 3.76}\n\n## Analyst Usability Trial\n- **Eval Run ID:** `eval_832032a273961f` (`structured_rubric_simulation`)\n- **Median Time-to-Triage (MTTT):** `405.0s -> 115.0s` (**71.6% faster**, target >= 50%)\n- **SUS Score:** **84.17/100** (target >= 80)\n\n## Offline-Resilient Judge Demo Harness\n- **Replay Bundle:** `data\\phase6_exports\\au-bank-in-1220-055406_replay_bundle.json` (SHA-256 `269e1da504666631...`)\n- **5-Minute Judge Runbook:** `data\\phase6_exports\\au-bank-in-1220-055406_judge_demo_runbook.md`\n"
+}

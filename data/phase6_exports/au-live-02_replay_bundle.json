@@ -1,0 +1,4526 @@
+{
+  "bundle_version": "1.0.0",
+  "offline_resilient": true,
+  "generated_at": "2026-12-17T14:54:15Z",
+  "scan": {
+    "scan_id": "au-live-02",
+    "scope_id": "au_bank_real",
+    "scope_mode": "passive_readonly",
+    "policy_hash": "2a5aa77564c0132a2e4adb6093f84a835a7a17978ff2d0e69e3cfcc2857874e2",
+    "replay_mode": false,
+    "started_at": "2026-12-17T06:07:58Z",
+    "completed_at": "2026-12-17T08:34:08Z"
+  },
+  "real_bank_passive_snapshot": {
+    "assets": [
+      {
+        "asset_id": "7950e22fcee4c1b0",
+        "entity_type": "cert",
+        "canonical_key": "044157fb330e5388ec253464a1c64b114b41e83c02680783c26b311796dc88e0",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "c3411cc40ea6ac2b",
+        "entity_type": "cert",
+        "canonical_key": "0575ca5847b575ac257f096f99d2a3d17334ad7de51d17950fcb4a5f8f2adec8",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "6138f05463c7a05b",
+        "entity_type": "cert",
+        "canonical_key": "0e2c988ca1293a545bbd68c35704c758afc90676bc94ed4abbc8b768f7c48481",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "2e92bc3a96d34fe6",
+        "entity_type": "cert",
+        "canonical_key": "0ec72cf16c6061100587e9d40dfb84d5b8b2925af445aad7602491e5bc0a12aa",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "949a0820edc6fcfa",
+        "entity_type": "ip",
+        "canonical_key": "104.18.18.242",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "1e4c0e7fa47c2f47",
+        "entity_type": "ip",
+        "canonical_key": "104.18.19.242",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "7929f75e6ba58cea",
+        "entity_type": "ip",
+        "canonical_key": "104.18.194.66",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "dd0b2788fd2095fd",
+        "entity_type": "ip",
+        "canonical_key": "104.18.195.66",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "f71c5aacb515c441",
+        "entity_type": "ip",
+        "canonical_key": "104.18.6.127",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "aed714e5729d30c9",
+        "entity_type": "ip",
+        "canonical_key": "104.18.7.127",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "96c0e24576e62aca",
+        "entity_type": "cert",
+        "canonical_key": "13a0d6b7a168602afcf4efb051321f67489320030df6050e1dc665a0dec531db",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "1d0017ee88525156",
+        "entity_type": "ip",
+        "canonical_key": "159.60.134.138",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "beab887f88d2dbb6",
+        "entity_type": "cert",
+        "canonical_key": "160ad4358eb20bb54122ea8786ca282d1233a213b971e4b3e4a8740b6510cbbc",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "1dee707740d90db8",
+        "entity_type": "ip",
+        "canonical_key": "180.179.240.97",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "8c48ecf2e06f1c19",
+        "entity_type": "ip",
+        "canonical_key": "203.112.147.237",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "a9f92bf0544949e7",
+        "entity_type": "ip",
+        "canonical_key": "2606:4700::6812:12f2",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "b42973b799000f76",
+        "entity_type": "ip",
+        "canonical_key": "2606:4700::6812:13f2",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "e467bc0da310eda7",
+        "entity_type": "ip",
+        "canonical_key": "2606:4700::6812:67f",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "232f874220cf91ae",
+        "entity_type": "ip",
+        "canonical_key": "2606:4700::6812:77f",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "fb1ce8acf678a925",
+        "entity_type": "cert",
+        "canonical_key": "3956a68b36785e9401277a1d566f2032107ed0ec1341bd710c5c3c83c2e9b6ac",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "d521de45ea07169c",
+        "entity_type": "cert",
+        "canonical_key": "3b5439690278b5255c18732bb6a6d7f20bf8ba0a7419fea05e504549dc38c180",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "434e44366f715437",
+        "entity_type": "cert",
+        "canonical_key": "3e8b9763a01b036bd023bf1bfc8a936a444ee046fd14c73b54bd727127f64757",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "7be6d520f5fcde5f",
+        "entity_type": "cert",
+        "canonical_key": "4460dae28f7a2bf786efe92987a0da0a3fee94b56feae5f8dcc25c3e172c4871",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "65204d6da2094a1b",
+        "entity_type": "cert",
+        "canonical_key": "51f1884c0ebb68df3f8a30f92e80e553f1905518cf97e0c56740b398057d24c2",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "ec38ee804d8a4b1a",
+        "entity_type": "cert",
+        "canonical_key": "530b3470422cadc2909347c960fd982eea8e1b82f93dd360e929af72b86d4492",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "fc87a82e62e1c60f",
+        "entity_type": "cert",
+        "canonical_key": "54dfb7396dc275f4a17cc4fa6c20df2283d664b8a017a061d02ff267a03e7328",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "e7a734aa6bdb8dff",
+        "entity_type": "cert",
+        "canonical_key": "5cceff8b362399654f44bced3aaaafacc2e87eb836cc42d9575b07c8433bf35e",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "c51baac055725356",
+        "entity_type": "cert",
+        "canonical_key": "5e044c8a0dc28cd30b1f28a381f166e592d111eea9942b19412203a62a83878f",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "6d3e58e6f5b200c3",
+        "entity_type": "cert",
+        "canonical_key": "605a8bedf52d1d8d3041e9a05029c4d55bb44377c9b8cc93421ceeff9657b103",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "20c40bcce2563bd6",
+        "entity_type": "cert",
+        "canonical_key": "6bcc781bb9de54fe7c1f37539764b7d997a1b6556a726c979873b7277cc8a207",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "2de1d0a1f277a3ec",
+        "entity_type": "cert",
+        "canonical_key": "79611b2980c8b5c47cdd360d988de1f7f29496c572eec5ad86d7dfe38dbff865",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "071d46d80ab27864",
+        "entity_type": "cert",
+        "canonical_key": "7f59f1fd98425f4eca2dda996844d5fca71502222c73a883a9aed97229ef0203",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "a87028c1564ead3c",
+        "entity_type": "cert",
+        "canonical_key": "93784b5e0e1a1ace872ac653f6b6249346a3185b1ed861e2e8cb52f1d95bb04f",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "8f7aee0ed6d3a3aa",
+        "entity_type": "cert",
+        "canonical_key": "9c2a3f204871a5b2b2f6220928f31f192519fb7b195b8e6c714afd0d91374a69",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "b5cb6938d3e73d6e",
+        "entity_type": "cert",
+        "canonical_key": "9cb2eaa789e5cefb68f079db69a92de7adf7b80c683405cb81a0dab8776d318f",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "0d6fc2a15e247a43",
+        "entity_type": "cert",
+        "canonical_key": "9d403e3405d119c29fbfe9f1c4356f4ce02af8844f734532e9fbbdb710a86de1",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "36b5fddde492856d",
+        "entity_type": "cert",
+        "canonical_key": "a6e760a761eefbc5f11117c004cea52db303073597073257181c5a3997009ce0",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "6651d5e7edba4604",
+        "entity_type": "cert",
+        "canonical_key": "aeccde2e9a39f55e112d9f662ebc2194090397c2d8b11e85b234397858f953ba",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "99b53ac0c7195eaf",
+        "entity_type": "fqdn",
+        "canonical_key": "aemassets.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "e20658868a7374f4",
+        "entity_type": "fqdn",
+        "canonical_key": "au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "a63fd2b009a5b70f",
+        "entity_type": "fqdn",
+        "canonical_key": "aubank.in",
+        "apex_domain": "aubank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "6b758066f0abaf5b",
+        "entity_type": "cert",
+        "canonical_key": "b0903973b5dc4b7b10e97b790493f48ec07f1afa799c4d470f21c538376dfa29",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "08828f4ffab92ef4",
+        "entity_type": "cert",
+        "canonical_key": "b1dbac08ba64ea5c2827f0bc3b0ae94c7550b2e0c4b87b836e4a91605b29d39c",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "ffa2200bbbf625d1",
+        "entity_type": "cert",
+        "canonical_key": "b3b7ad16d3422c1cf420f724ce17c120cd1f1d116ea869ae53ab74013465b846",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "33c0265b4acaeb37",
+        "entity_type": "cert",
+        "canonical_key": "b3ef548de0984f99eab2d72e1377ee69db6301d7a5f3bb52b6b3bae873684d5f",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "4aea7fc5e4eb00f6",
+        "entity_type": "cert",
+        "canonical_key": "b541355529f1ef4b428f55bfcbeed1aa195097b730dd1c59fc33df8df6cc0017",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "7f12b48143265683",
+        "entity_type": "cert",
+        "canonical_key": "bd429fa176caf4f72a4682857fa55c77642236328e676c221456c5a8208197f1",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "dc532c6cae657660",
+        "entity_type": "cert",
+        "canonical_key": "bfe46f9f70d553c98b48a9cc88f7a8ad9ead72aff4bdd58702a4683b822164d3",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "64a3f1f96011a936",
+        "entity_type": "fqdn",
+        "canonical_key": "boardpac.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "d25855d18a09a6a5",
+        "entity_type": "cert",
+        "canonical_key": "c2a7e2353053b6a8babb5b1d3afe4332e67d8828b1f114fb64671c2fffba9506",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "6df1cb64d68bf7f5",
+        "entity_type": "cert",
+        "canonical_key": "c3fdeeb958b19747a6af2f5604fc2c066b949aae7b47bf7d5efa06ad3fba116c",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "1fbb2b8fb5bb082d",
+        "entity_type": "cert",
+        "canonical_key": "cad2f3e4ba64b98d1df5bdad6a392e8db120308da70290b20a4aeebbb9d591ef",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "004e25c1ce21c5e2",
+        "entity_type": "cert",
+        "canonical_key": "d0e1790696c39ba3595eaf77a27560878ed4aed614c16d36371e14c39fbabd9d",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "62485016528522b5",
+        "entity_type": "cert",
+        "canonical_key": "d5830f9f1780e376fc1c799b55792f0294011cd99d118bf4f6404f3c9cafb040",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "6b3117dad78a6e07",
+        "entity_type": "cert",
+        "canonical_key": "d7dffacf0bca7cb2a10b38e4d09eaadff0eea17c7b7abd58864fa3e2de8080a3",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "3dc8b07b84456b9f",
+        "entity_type": "cert",
+        "canonical_key": "db94b652224c8358dc7af1a68ab60a03b559470b49ef7bee622fb3cc5986373a",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "942b636dcf39bdf0",
+        "entity_type": "cert",
+        "canonical_key": "dcb0b16e24b9fb7900c44f72d31fdfa9a4b873b94f1bf47c443f9e6f9ed77221",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "2e83c41a9e358907",
+        "entity_type": "fqdn",
+        "canonical_key": "dcvpn.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "090322dc874efc10",
+        "entity_type": "cert",
+        "canonical_key": "df7936f756348d48ca1c8984cb2722a9e484bc13afb51233e6669ff775c0aa0f",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "e760352a27b62504",
+        "entity_type": "fqdn",
+        "canonical_key": "drvpn.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "e3805a5a122ae053",
+        "entity_type": "cert",
+        "canonical_key": "f91a0748ed65dcf8c238006706b757b5b4220a5a733abfbbdf7756dfca5af781",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "8fbe6731d1888508",
+        "entity_type": "cert",
+        "canonical_key": "fa5558ce6bfed1b99b1d63ebdf9f632e14308cdf200c29ab2bd8751c43f0b0f2",
+        "apex_domain": null,
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "62859a0f6ab1067a",
+        "entity_type": "fqdn",
+        "canonical_key": "motorinsurance.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "f9fe6d408a72a666",
+        "entity_type": "fqdn",
+        "canonical_key": "oil-ext.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "062ad9a7f4dd38d1",
+        "entity_type": "fqdn",
+        "canonical_key": "sr.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "cc25b04712e6cda4",
+        "entity_type": "fqdn",
+        "canonical_key": "strapi-netbanking.cug.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "CONFIRMED_OWNED",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "1261b48148d2cc84",
+        "entity_type": "cert",
+        "canonical_key": "0b66a4005d7ac3f5c79d3231db1d4b86450383962c8428ae2b74e432d847aa1b",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "92dba826b192000e",
+        "entity_type": "cert",
+        "canonical_key": "138aedbb3ba4fb5145eb6b34c1ba337e0c851569cdbc115f0ba7841da5194900",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "5140326be52d127f",
+        "entity_type": "cert",
+        "canonical_key": "1b872a79d833191ae108ecc7451781bc3e5a8580671a90e1c7f2cdf425155c16",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "b1700f47cdb49d4f",
+        "entity_type": "cert",
+        "canonical_key": "26a56ad8f7610de8a9022f3f8a609d17d4f432a84dd2c46a64111f262c39d86b",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "1bb8ac0c3c3485fb",
+        "entity_type": "cert",
+        "canonical_key": "3a6206c0d574ebbf281ffeb4341c44a11a2930106338b2a5285400eda6a3fd48",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "ee1ec889b38ee0d8",
+        "entity_type": "cert",
+        "canonical_key": "4509385ba78265150f892216a8782a70a7e4820740939609f73162a85427b44d",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "65921c4da9f6ce04",
+        "entity_type": "cert",
+        "canonical_key": "6cfd3bea3c0509b5177d88c6cc2a73010de74d9d8cdc8826c0f0f66924882564",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "66a7b696f30b1e58",
+        "entity_type": "cert",
+        "canonical_key": "70f8ed2cbb1a20782c5e5d3543995d01cf8983e97b04f702de17a10d4820de02",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "2c56da31c4ec6cce",
+        "entity_type": "fqdn",
+        "canonical_key": "aeps.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "0fba25dc95ba6108",
+        "entity_type": "cert",
+        "canonical_key": "bb95da50b061936334ee7e63801d43d92916b274c98bf0c7cf36857d1ca246de",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "2222c46ae0a236f9",
+        "entity_type": "cert",
+        "canonical_key": "c1ab7deedb184ad10abc121134235b6e8e23056e52ea4f0f0fd4faf8355eb269",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "b5f4aa630d657f83",
+        "entity_type": "fqdn",
+        "canonical_key": "clientengine.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "bfbf8a2a1f33856e",
+        "entity_type": "cert",
+        "canonical_key": "f85a8150dc786b26c1939ed601179a9c0d78ef416a23000ff8783926ed9c3c9f",
+        "apex_domain": null,
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "b6ed0529fcb7ffca",
+        "entity_type": "fqdn",
+        "canonical_key": "mcard.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "77f27009275e509c",
+        "entity_type": "fqdn",
+        "canonical_key": "metaintegration.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "6e594bafb33fca76",
+        "entity_type": "fqdn",
+        "canonical_key": "mupi.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "9ab59e37a45c1912",
+        "entity_type": "fqdn",
+        "canonical_key": "mupiadmin.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "0e9b7fd46270935e",
+        "entity_type": "fqdn",
+        "canonical_key": "smtprelay.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "d216ca3d3dd7fed1",
+        "entity_type": "fqdn",
+        "canonical_key": "smtprelay.aubank.in",
+        "apex_domain": "aubank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "unknown"
+      },
+      {
+        "asset_id": "2b921fb79e8e19a5",
+        "entity_type": "fqdn",
+        "canonical_key": "we-api.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "05415eb1829759e8",
+        "entity_type": "fqdn",
+        "canonical_key": "web-api.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "4934a88e95e85f69",
+        "entity_type": "fqdn",
+        "canonical_key": "website-logs.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      },
+      {
+        "asset_id": "2c71be5fe9d0bd1f",
+        "entity_type": "fqdn",
+        "canonical_key": "ww1.au.bank.in",
+        "apex_domain": "au.bank.in",
+        "ownership_status": "SHADOW_CANDIDATE",
+        "environment": "prod"
+      }
+    ],
+    "vendors": [
+      {
+        "id": "v_b1bc7b33928dc6ec389c",
+        "vendor_domain": "amazonses.com",
+        "vendor_name": "Amazon SES",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961"
+        ]
+      },
+      {
+        "id": "v_f22abf0465f40d8e55a6",
+        "vendor_domain": "domaincontrol.com",
+        "vendor_name": "domaincontrol.com",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_ed201ccb1d4f707927148282"
+        ]
+      },
+      {
+        "id": "v_6ae04f172fba3dfe42a0",
+        "vendor_domain": "domaincontrol.com",
+        "vendor_name": "domaincontrol.com",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_ed201ccb1d4f707927148282"
+        ]
+      },
+      {
+        "id": "v_086546810fa48bf830de",
+        "vendor_domain": "exclaimer.net",
+        "vendor_name": "exclaimer.net",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961"
+        ]
+      },
+      {
+        "id": "v_285a01836a842e2a12eb",
+        "vendor_domain": "exclaimer.net",
+        "vendor_name": "exclaimer.net",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_8dd41d26e5d425a687cd5998"
+        ]
+      },
+      {
+        "id": "v_88d11e608ec32548ce53",
+        "vendor_domain": "mail2india.org",
+        "vendor_name": "mail2india.org",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_375e65c6c8000d61a616c1f6"
+        ]
+      },
+      {
+        "id": "v_a8f19b72895779df6f1f",
+        "vendor_domain": "nlsmtp.com",
+        "vendor_name": "nlsmtp.com",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1b9aa7533b3550048cb27f90"
+        ]
+      },
+      {
+        "id": "v_10331c42f382b0f9dc33",
+        "vendor_domain": "ocmail.in",
+        "vendor_name": "ocmail.in",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961"
+        ]
+      },
+      {
+        "id": "v_0a875a04474adac5ce27",
+        "vendor_domain": "outlook.com",
+        "vendor_name": "Microsoft 365 Mail",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961"
+        ]
+      },
+      {
+        "id": "v_479b56918ea2c0d17a53",
+        "vendor_domain": "outlook.com",
+        "vendor_name": "Microsoft 365 Mail",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_8dd41d26e5d425a687cd5998"
+        ]
+      },
+      {
+        "id": "v_3a173e0b00eb87b14445",
+        "vendor_domain": "transmail.net.in",
+        "vendor_name": "transmail.net.in",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961"
+        ]
+      },
+      {
+        "id": "v_3cae7d3b103586efda9b",
+        "vendor_domain": "transmail.net.in",
+        "vendor_name": "transmail.net.in",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_8dd41d26e5d425a687cd5998"
+        ]
+      },
+      {
+        "id": "v_a6caa4ed453def369f52",
+        "vendor_domain": "trendmicro.com",
+        "vendor_name": "trendmicro.com",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "mx_record",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_14d5a7ca5da4836b01743b39"
+        ]
+      },
+      {
+        "id": "v_67da870a1830cab3d66d",
+        "vendor_domain": "trendmicro.com",
+        "vendor_name": "trendmicro.com",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961"
+        ]
+      },
+      {
+        "id": "v_2e3f47923d0638a6624a",
+        "vendor_domain": "trendmicro.com",
+        "vendor_name": "trendmicro.com",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "mx_record",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_67a601987b1d4b9efc953529"
+        ]
+      },
+      {
+        "id": "v_56f92760a98e054385db",
+        "vendor_domain": "trendmicro.com",
+        "vendor_name": "trendmicro.com",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_8dd41d26e5d425a687cd5998"
+        ]
+      },
+      {
+        "id": "v_d3503a867c5df5affc32",
+        "vendor_domain": "trsmtp.com",
+        "vendor_name": "trsmtp.com",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961"
+        ]
+      },
+      {
+        "id": "v_be249123fd360ba33d12",
+        "vendor_domain": "trsmtp.com",
+        "vendor_name": "trsmtp.com",
+        "tier": 3,
+        "category": "email",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1b9aa7533b3550048cb27f90"
+        ]
+      },
+      {
+        "id": "v_3c3b0aed84907ae1837c",
+        "vendor_domain": "ves.io",
+        "vendor_name": "ves.io",
+        "tier": 3,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_f1ba6021898998fc713ed44b"
+        ]
+      },
+      {
+        "id": "v_6b733e7b27276dd37bdb",
+        "vendor_domain": "zoho.in",
+        "vendor_name": "zoho.in",
+        "tier": 3,
+        "category": "crm_chat",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961"
+        ]
+      },
+      {
+        "id": "v_4eda4405c0fa821108f3",
+        "vendor_domain": "zoho.in",
+        "vendor_name": "zoho.in",
+        "tier": 3,
+        "category": "crm_chat",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_8dd41d26e5d425a687cd5998"
+        ]
+      },
+      {
+        "id": "v_f33ecc980f8639256694",
+        "vendor_domain": "zsend.in",
+        "vendor_name": "zsend.in",
+        "tier": 3,
+        "category": "kyc",
+        "anchor_type": "spf_include",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_8dd41d26e5d425a687cd5998"
+        ]
+      },
+      {
+        "id": "v_bbdaae1752a76fdcda87",
+        "vendor_domain": "akamai.net",
+        "vendor_name": "Akamai",
+        "tier": 4,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_9ec9b0fad0d79d17fc868ad2"
+        ]
+      },
+      {
+        "id": "v_232150e2f2d212d9aa0f",
+        "vendor_domain": "as35280",
+        "vendor_name": "F5 F5 Networks SARL",
+        "tier": 4,
+        "category": "cloud",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_4add2d788c5781283a7d856f"
+        ]
+      },
+      {
+        "id": "v_6f37704836452801969e",
+        "vendor_domain": "as44273",
+        "vendor_name": "GODADDY-DNS Host Europe GmbH",
+        "tier": 4,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_8f83d4e161ae9c4a443187b7",
+          "ev_cbd4d01ba444870740e1a3d7"
+        ]
+      },
+      {
+        "id": "v_50b0394f5a5494c1196a",
+        "vendor_domain": "googledomains.com",
+        "vendor_name": "googledomains.com",
+        "tier": 4,
+        "category": "cdn_waf",
+        "anchor_type": "dns_cname",
+        "confidence": 0.9525741268224334,
+        "evidence_ids": [
+          "ev_5f6b046c0da1d6ddaa521b16"
+        ]
+      }
+    ],
+    "visual_fingerprints": [
+      {
+        "id": "vf_a71ec993669a51629e78",
+        "asset_id": "e20658868a7374f4",
+        "page_title": null,
+        "phash": "c4d698d0e2f5e2a6",
+        "similarity_score": 1.0,
+        "evidence_ids": [
+          "ev_f81986bdf3b3695075210c2d",
+          "ev_018d045151f6a997fbd4ff9d"
+        ]
+      },
+      {
+        "id": "vf_dc0e5e984825c8d9b0ae",
+        "asset_id": "e20658868a7374f4",
+        "page_title": "Attention Required! | Cloudflare",
+        "phash": "b622b8bc96b2bcc8",
+        "similarity_score": null,
+        "evidence_ids": [
+          "ev_80684e605c55d5c75d79ec6d",
+          "ev_5cc9d0197778f799e8e6e9c5"
+        ]
+      }
+    ],
+    "react_flow_graph": {
+      "nodes": [
+        {
+          "id": "n_6ea934c99577f29ab7df",
+          "type": "BankAsset",
+          "data": {
+            "label": "boardpac.au.bank.in",
+            "nodeType": "BankAsset",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "asset_id": "64a3f1f96011a936",
+              "ownership": "CONFIRMED_OWNED",
+              "seed": {}
+            }
+          }
+        },
+        {
+          "id": "n_fb97d0a0168d7541f626",
+          "type": "BankAsset",
+          "data": {
+            "label": "aubank.in",
+            "nodeType": "BankAsset",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "asset_id": "a63fd2b009a5b70f",
+              "ownership": "CONFIRMED_OWNED",
+              "seed": {}
+            }
+          }
+        },
+        {
+          "id": "n_a5bf30ea98272f61fe52",
+          "type": "BankAsset",
+          "data": {
+            "label": "smtprelay.aubank.in",
+            "nodeType": "BankAsset",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "asset_id": "d216ca3d3dd7fed1",
+              "ownership": "SHADOW_CANDIDATE",
+              "seed": {}
+            }
+          }
+        },
+        {
+          "id": "n_3bea100af823e2f6b297",
+          "type": "BankAsset",
+          "data": {
+            "label": "strapi-netbanking.cug.au.bank.in",
+            "nodeType": "BankAsset",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "asset_id": "cc25b04712e6cda4",
+              "ownership": "CONFIRMED_OWNED",
+              "seed": {}
+            }
+          }
+        },
+        {
+          "id": "n_667b98bdacd3f67d7101",
+          "type": "BankingJourney",
+          "data": {
+            "label": "NetBanking",
+            "nodeType": "BankingJourney",
+            "journeyWeight": 1.0,
+            "metadata": {
+              "seed": {}
+            }
+          }
+        },
+        {
+          "id": "n_4a547d9a507fc2d1b35a",
+          "type": "FourthPartyProvider",
+          "data": {
+            "label": "akamai.net",
+            "nodeType": "FourthPartyProvider",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "category": "cdn_waf",
+              "name": "Akamai",
+              "seed": {
+                "compromise": 0.02,
+                "outage": 0.01
+              }
+            }
+          }
+        },
+        {
+          "id": "n_8f47877950bc95ab7b7f",
+          "type": "FourthPartyProvider",
+          "data": {
+            "label": "as44273",
+            "nodeType": "FourthPartyProvider",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "category": "cdn_waf",
+              "name": "GODADDY-DNS Host Europe GmbH",
+              "seed": {
+                "compromise": 0.02,
+                "outage": 0.01
+              }
+            }
+          }
+        },
+        {
+          "id": "n_a70eea3fb63b73ac72e6",
+          "type": "FourthPartyProvider",
+          "data": {
+            "label": "googledomains.com",
+            "nodeType": "FourthPartyProvider",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "category": "cdn_waf",
+              "name": "googledomains.com",
+              "seed": {
+                "compromise": 0.02,
+                "outage": 0.01
+              }
+            }
+          }
+        },
+        {
+          "id": "n_221c92f5a12808209e2d",
+          "type": "FourthPartyProvider",
+          "data": {
+            "label": "as35280",
+            "nodeType": "FourthPartyProvider",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "category": "cloud",
+              "name": "F5 F5 Networks SARL",
+              "seed": {
+                "compromise": 0.02,
+                "outage": 0.01
+              }
+            }
+          }
+        },
+        {
+          "id": "n_9fa57484f2753a670507",
+          "type": "ThirdPartyVendor",
+          "data": {
+            "label": "ves.io",
+            "nodeType": "ThirdPartyVendor",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "category": "cdn_waf",
+              "name": "ves.io",
+              "seed": {
+                "compromise": 0.02,
+                "outage": 0.02
+              }
+            }
+          }
+        },
+        {
+          "id": "n_dd23123d86706d42d067",
+          "type": "ThirdPartyVendor",
+          "data": {
+            "label": "domaincontrol.com",
+            "nodeType": "ThirdPartyVendor",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "category": "cdn_waf",
+              "name": "domaincontrol.com",
+              "redundancy_groups": {
+                "dns:domaincontrol.com": [
+                  "e_35ac473d0dfd67dd51e6"
+                ]
+              },
+              "seed": {
+                "compromise": 0.02,
+                "outage": 0.02
+              }
+            }
+          }
+        },
+        {
+          "id": "n_44d2f98c977929e172e2",
+          "type": "Vulnerability",
+          "data": {
+            "label": "CVE-2015-9251",
+            "nodeType": "Vulnerability",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "seed": {
+                "compromise": 0.29726
+              },
+              "source_id": "vuln_9913a812ab65c75dc0fd77a5",
+              "verdict": "POSSIBLE"
+            }
+          }
+        },
+        {
+          "id": "n_05190e90e8b645936dd7",
+          "type": "Vulnerability",
+          "data": {
+            "label": "CVE-2019-11358",
+            "nodeType": "Vulnerability",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "seed": {
+                "compromise": 0.8682
+              },
+              "source_id": "vuln_5c8138e4bce669a3f6876d3d",
+              "verdict": "POSSIBLE"
+            }
+          }
+        },
+        {
+          "id": "n_80d089584a287180d535",
+          "type": "Vulnerability",
+          "data": {
+            "label": "CVE-2020-11022",
+            "nodeType": "Vulnerability",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "seed": {
+                "compromise": 0.99215
+              },
+              "source_id": "vuln_263212be6996d44a20dedb4f",
+              "verdict": "POSSIBLE"
+            }
+          }
+        },
+        {
+          "id": "n_ac1154cd397e7df62964",
+          "type": "Vulnerability",
+          "data": {
+            "label": "CVE-2020-11023",
+            "nodeType": "Vulnerability",
+            "journeyWeight": 0.0,
+            "metadata": {
+              "seed": {
+                "compromise": 0.84887
+              },
+              "source_id": "vuln_b53a0527b8c4e81de9c0053f",
+              "verdict": "POSSIBLE"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e_c5d41b476bff9affd8a2",
+          "source": "n_3bea100af823e2f6b297",
+          "target": "n_05190e90e8b645936dd7",
+          "label": "has_vuln",
+          "data": {
+            "propagationMode": "compromise",
+            "probability": 0.6456234560474255,
+            "evidenceIds": [
+              "ev_ccdd4401bc2ec19984253184",
+              "ev_f8f51eeeb6b20058424585fc"
+            ]
+          }
+        },
+        {
+          "id": "e_561e50b7df2a4cfa9c43",
+          "source": "n_3bea100af823e2f6b297",
+          "target": "n_44d2f98c977929e172e2",
+          "label": "has_vuln",
+          "data": {
+            "propagationMode": "compromise",
+            "probability": 0.6456234560474255,
+            "evidenceIds": [
+              "ev_b239458d47628f2e7a7e3b59",
+              "ev_f8f51eeeb6b20058424585fc"
+            ]
+          }
+        },
+        {
+          "id": "e_80302d3556fe378e8ba5",
+          "source": "n_3bea100af823e2f6b297",
+          "target": "n_80d089584a287180d535",
+          "label": "has_vuln",
+          "data": {
+            "propagationMode": "compromise",
+            "probability": 0.6456234560474255,
+            "evidenceIds": [
+              "ev_2f6a97de37d0b2d5cbb932f6",
+              "ev_f8f51eeeb6b20058424585fc"
+            ]
+          }
+        },
+        {
+          "id": "e_e636d7cec07abdaeb9b2",
+          "source": "n_3bea100af823e2f6b297",
+          "target": "n_ac1154cd397e7df62964",
+          "label": "has_vuln",
+          "data": {
+            "propagationMode": "compromise",
+            "probability": 0.6456234560474255,
+            "evidenceIds": [
+              "ev_1c9b5da7823538b5c4e34e5e",
+              "ev_f8f51eeeb6b20058424585fc"
+            ]
+          }
+        },
+        {
+          "id": "e_d7ec0d5a6911469a28fb",
+          "source": "n_667b98bdacd3f67d7101",
+          "target": "n_3bea100af823e2f6b297",
+          "label": "hosting",
+          "data": {
+            "propagationMode": "both",
+            "probability": 1.0,
+            "evidenceIds": [
+              "ev_0ac33f4306b50c93caf5b08f",
+              "ev_1c9b5da7823538b5c4e34e5e",
+              "ev_2f6a97de37d0b2d5cbb932f6"
+            ]
+          }
+        },
+        {
+          "id": "e_c9d4a9d944568fae3f9a",
+          "source": "n_6ea934c99577f29ab7df",
+          "target": "n_9fa57484f2753a670507",
+          "label": "hosting",
+          "data": {
+            "propagationMode": "outage",
+            "probability": 0.9049454204813117,
+            "evidenceIds": [
+              "ev_f1ba6021898998fc713ed44b"
+            ]
+          }
+        },
+        {
+          "id": "e_e1f73c7eb90f8108ef3c",
+          "source": "n_9fa57484f2753a670507",
+          "target": "n_221c92f5a12808209e2d",
+          "label": "hosting",
+          "data": {
+            "propagationMode": "outage",
+            "probability": 0.9525741268224334,
+            "evidenceIds": [
+              "ev_4add2d788c5781283a7d856f"
+            ]
+          }
+        },
+        {
+          "id": "e_b8bda839b8d06fe94d22",
+          "source": "n_9fa57484f2753a670507",
+          "target": "n_a70eea3fb63b73ac72e6",
+          "label": "dns",
+          "data": {
+            "propagationMode": "outage",
+            "probability": 0.9525741268224334,
+            "evidenceIds": [
+              "ev_5f6b046c0da1d6ddaa521b16"
+            ]
+          }
+        },
+        {
+          "id": "e_52982dd74620bc01a549",
+          "source": "n_a5bf30ea98272f61fe52",
+          "target": "n_dd23123d86706d42d067",
+          "label": "dns",
+          "data": {
+            "propagationMode": "outage",
+            "probability": 0.6668018887757033,
+            "evidenceIds": [
+              "ev_ed201ccb1d4f707927148282"
+            ]
+          }
+        },
+        {
+          "id": "e_35ac473d0dfd67dd51e6",
+          "source": "n_dd23123d86706d42d067",
+          "target": "n_4a547d9a507fc2d1b35a",
+          "label": "dns",
+          "data": {
+            "propagationMode": "outage",
+            "probability": 0.9525741268224334,
+            "evidenceIds": [
+              "ev_9ec9b0fad0d79d17fc868ad2"
+            ]
+          }
+        },
+        {
+          "id": "e_dd33156c2b713130b53a",
+          "source": "n_dd23123d86706d42d067",
+          "target": "n_8f47877950bc95ab7b7f",
+          "label": "hosting",
+          "data": {
+            "propagationMode": "outage",
+            "probability": 0.9525741268224334,
+            "evidenceIds": [
+              "ev_8f83d4e161ae9c4a443187b7",
+              "ev_cbd4d01ba444870740e1a3d7"
+            ]
+          }
+        },
+        {
+          "id": "e_3a903480dbefec54db6f",
+          "source": "n_fb97d0a0168d7541f626",
+          "target": "n_dd23123d86706d42d067",
+          "label": "dns",
+          "data": {
+            "propagationMode": "outage",
+            "probability": 0.9049454204813117,
+            "evidenceIds": [
+              "ev_ed201ccb1d4f707927148282"
+            ]
+          }
+        }
+      ],
+      "chokepoints": [
+        {
+          "id": "c_cd1b16c6c0f6b1726293",
+          "target_node_id": "n_80d089584a287180d535",
+          "intervention_type": "patch_cve",
+          "propagation_mode": "compromise",
+          "baseline_loss": 0.9423092131115842,
+          "mitigated_loss": 0.8395002380027744,
+          "leverage_delta": 0.10280897510880982,
+          "affected_journeys": [
+            "NetBanking"
+          ]
+        },
+        {
+          "id": "c_743a220e550ad40adfec",
+          "target_node_id": "n_05190e90e8b645936dd7",
+          "intervention_type": "patch_cve",
+          "propagation_mode": "compromise",
+          "baseline_loss": 0.9423092131115842,
+          "mitigated_loss": 0.8687263653012378,
+          "leverage_delta": 0.07358284781034641,
+          "affected_journeys": [
+            "NetBanking"
+          ]
+        },
+        {
+          "id": "c_f5ea4c94b06a12e17cdd",
+          "target_node_id": "n_ac1154cd397e7df62964",
+          "intervention_type": "patch_cve",
+          "propagation_mode": "compromise",
+          "baseline_loss": 0.9423092131115842,
+          "mitigated_loss": 0.8723512871001159,
+          "leverage_delta": 0.06995792601146833,
+          "affected_journeys": [
+            "NetBanking"
+          ]
+        },
+        {
+          "id": "c_8f65d702f6e46d9714a7",
+          "target_node_id": "n_44d2f98c977929e172e2",
+          "intervention_type": "patch_cve",
+          "propagation_mode": "compromise",
+          "baseline_loss": 0.9423092131115842,
+          "mitigated_loss": 0.9286077540072877,
+          "leverage_delta": 0.013701459104296543,
+          "affected_journeys": [
+            "NetBanking"
+          ]
+        }
+      ]
+    },
+    "prioritized_findings": [
+      {
+        "id": "pf_0b24d239c7d975ea",
+        "finding_type": "vendor_risk",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 68.37,
+        "ssvc_decision": "Act",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.6,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.7,
+          "p_belief": 0.9526,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_vendor_chokepoint",
+          "title": "Mitigate upstream vendor risk on trendmicro.com",
+          "ssvc_decision": "Act",
+          "sla": "24-72 hrs",
+          "owner_team": "Third-Party Risk Management (TPRM) & Architecture",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+            "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.",
+            "Test failover or graceful degradation path for dependent banking journeys."
+          ],
+          "config_snippet": "# Vendor Risk & Concentration Control for trendmicro.com\n# 1. Issue formal security inquiry referencing evidence IDs: ev_14d5a7ca5da4836b01743b39, ev_d992524a42d4848a765d386e\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+          "verification_step": "Confirm vendor attestation or failover validation is logged and re-evaluate Phase 3/4 graph risk on trendmicro.com.",
+          "rollback_note": "Maintain primary route configuration during failover drills with automated health-check fallback.",
+          "evidence_ids": [
+            "ev_14d5a7ca5da4836b01743b39",
+            "ev_d992524a42d4848a765d386e"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_14d5a7ca5da4836b01743b39",
+          "ev_d992524a42d4848a765d386e"
+        ]
+      },
+      {
+        "id": "pf_ae573cf3c4eb857d",
+        "finding_type": "vendor_risk",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 68.37,
+        "ssvc_decision": "Act",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.6,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.7,
+          "p_belief": 0.9526,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_vendor_chokepoint",
+          "title": "Mitigate upstream vendor risk on domaincontrol.com",
+          "ssvc_decision": "Act",
+          "sla": "24-72 hrs",
+          "owner_team": "Third-Party Risk Management (TPRM) & Architecture",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Notify domaincontrol.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+            "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around domaincontrol.com integration.",
+            "Test failover or graceful degradation path for dependent banking journeys."
+          ],
+          "config_snippet": "# Vendor Risk & Concentration Control for domaincontrol.com\n# 1. Issue formal security inquiry referencing evidence IDs: ev_ed201ccb1d4f707927148282, ev_190cedadd786d404c6ce4010, ev_112485e20a1c5b4acf9fc442\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+          "verification_step": "Confirm vendor attestation or failover validation is logged and re-evaluate Phase 3/4 graph risk on domaincontrol.com.",
+          "rollback_note": "Maintain primary route configuration during failover drills with automated health-check fallback.",
+          "evidence_ids": [
+            "ev_ed201ccb1d4f707927148282",
+            "ev_190cedadd786d404c6ce4010",
+            "ev_112485e20a1c5b4acf9fc442"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_ed201ccb1d4f707927148282",
+          "ev_190cedadd786d404c6ce4010",
+          "ev_112485e20a1c5b4acf9fc442"
+        ]
+      },
+      {
+        "id": "pf_d3d65e413da865e8",
+        "finding_type": "vendor_risk",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 68.37,
+        "ssvc_decision": "Act",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.6,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.7,
+          "p_belief": 0.9526,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_vendor_chokepoint",
+          "title": "Mitigate upstream vendor risk on zoho.in",
+          "ssvc_decision": "Act",
+          "sla": "24-72 hrs",
+          "owner_team": "Third-Party Risk Management (TPRM) & Architecture",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Notify zoho.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+            "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zoho.in integration.",
+            "Test failover or graceful degradation path for dependent banking journeys."
+          ],
+          "config_snippet": "# Vendor Risk & Concentration Control for zoho.in\n# 1. Issue formal security inquiry referencing evidence IDs: ev_1fca0de9fdee74cc24e65961, ev_faa38471abc75297fe96a5a4\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+          "verification_step": "Confirm vendor attestation or failover validation is logged and re-evaluate Phase 3/4 graph risk on zoho.in.",
+          "rollback_note": "Maintain primary route configuration during failover drills with automated health-check fallback.",
+          "evidence_ids": [
+            "ev_1fca0de9fdee74cc24e65961",
+            "ev_faa38471abc75297fe96a5a4"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961",
+          "ev_faa38471abc75297fe96a5a4"
+        ]
+      },
+      {
+        "id": "pf_fd8252330be590a3",
+        "finding_type": "vendor_risk",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 68.37,
+        "ssvc_decision": "Act",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.6,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.7,
+          "p_belief": 0.9526,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_vendor_chokepoint",
+          "title": "Mitigate upstream vendor risk on amazonses.com",
+          "ssvc_decision": "Act",
+          "sla": "24-72 hrs",
+          "owner_team": "Third-Party Risk Management (TPRM) & Architecture",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Notify amazonses.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+            "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around amazonses.com integration.",
+            "Test failover or graceful degradation path for dependent banking journeys."
+          ],
+          "config_snippet": "# Vendor Risk & Concentration Control for amazonses.com\n# 1. Issue formal security inquiry referencing evidence IDs: ev_1fca0de9fdee74cc24e65961, ev_1e8777fdec02eefc87dd476c\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+          "verification_step": "Confirm vendor attestation or failover validation is logged and re-evaluate Phase 3/4 graph risk on amazonses.com.",
+          "rollback_note": "Maintain primary route configuration during failover drills with automated health-check fallback.",
+          "evidence_ids": [
+            "ev_1fca0de9fdee74cc24e65961",
+            "ev_1e8777fdec02eefc87dd476c"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961",
+          "ev_1e8777fdec02eefc87dd476c"
+        ]
+      },
+      {
+        "id": "pf_8d4ae202fe50e4b7",
+        "finding_type": "vendor_risk",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 66.51,
+        "ssvc_decision": "Act",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.6,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.79,
+          "cvss": 0.7,
+          "p_belief": 0.9526,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_vendor_chokepoint",
+          "title": "Mitigate upstream vendor risk on transmail.net.in",
+          "ssvc_decision": "Act",
+          "sla": "24-72 hrs",
+          "owner_team": "Third-Party Risk Management (TPRM) & Architecture",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Notify transmail.net.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+            "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around transmail.net.in integration.",
+            "Test failover or graceful degradation path for dependent banking journeys."
+          ],
+          "config_snippet": "# Vendor Risk & Concentration Control for transmail.net.in\n# 1. Issue formal security inquiry referencing evidence IDs: ev_1fca0de9fdee74cc24e65961, ev_9b3d6cca29176d0975c61d11\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+          "verification_step": "Confirm vendor attestation or failover validation is logged and re-evaluate Phase 3/4 graph risk on transmail.net.in.",
+          "rollback_note": "Maintain primary route configuration during failover drills with automated health-check fallback.",
+          "evidence_ids": [
+            "ev_1fca0de9fdee74cc24e65961",
+            "ev_9b3d6cca29176d0975c61d11"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961",
+          "ev_9b3d6cca29176d0975c61d11"
+        ]
+      },
+      {
+        "id": "pf_c833c22431cda0ba",
+        "finding_type": "darkweb_threat",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 63.32,
+        "ssvc_decision": "Act",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.5,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.6,
+          "p_belief": 0.9342,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_darkweb_triage",
+          "title": "Triage CORROBORATED_SIGNAL threat signal for zoho.in (Kudelski)",
+          "ssvc_decision": "Act",
+          "sla": "24-72 hrs",
+          "owner_team": "SOC Threat Intelligence & Incident Response",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Correlate CORROBORATED_SIGNAL claim (Kudelski) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+            "Block confirmed malicious IOCs associated with zoho.in at proxy/DNS/WAF and audit privileged accounts.",
+            "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+          ],
+          "config_snippet": "# SOC Threat Triage Checklist (CORROBORATED_SIGNAL \u2014 zoho.in / Kudelski)\n# 1. Treat as unverified claim until internal telemetry corroborates\n# 2. Hunt SIEM/EDR for related IOCs and enforce MFA/password reset if infostealer exposure exists\n# 3. Prepare CERT-In 6-hour notification draft if internal compromise is confirmed",
+          "verification_step": "Document internal SIEM/EDR hunt conclusion in Owner Verification Queue and close or escalate to IR.",
+          "rollback_note": "DNS/proxy IOC blocks can be reverted via SIEM allowlist if a legitimate vendor domain was falsely flagged.",
+          "evidence_ids": [
+            "ev_968912330653358c19a24ba3",
+            "ev_faa38471abc75297fe96a5a4"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_968912330653358c19a24ba3",
+          "ev_faa38471abc75297fe96a5a4"
+        ]
+      },
+      {
+        "id": "pf_7bdba6d9d2cf8b39",
+        "finding_type": "darkweb_threat",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 63.16,
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "score_breakdown": {
+          "exploit": 0.7,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.85,
+          "p_belief": 0.8253,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "UNVERIFIED_CLAIM"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_darkweb_triage",
+          "title": "Triage UNVERIFIED_CLAIM threat signal for aubank.in (alphv)",
+          "ssvc_decision": "Track*",
+          "sla": "30 days",
+          "owner_team": "SOC Threat Intelligence & Incident Response",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Correlate UNVERIFIED_CLAIM claim (alphv) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+            "Block confirmed malicious IOCs associated with aubank.in at proxy/DNS/WAF and audit privileged accounts.",
+            "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+          ],
+          "config_snippet": "# SOC Threat Triage Checklist (UNVERIFIED_CLAIM \u2014 aubank.in / alphv)\n# 1. Treat as unverified claim until internal telemetry corroborates\n# 2. Hunt SIEM/EDR for related IOCs and enforce MFA/password reset if infostealer exposure exists\n# 3. Prepare CERT-In 6-hour notification draft if internal compromise is confirmed",
+          "verification_step": "Document internal SIEM/EDR hunt conclusion in Owner Verification Queue and close or escalate to IR.",
+          "rollback_note": "DNS/proxy IOC blocks can be reverted via SIEM allowlist if a legitimate vendor domain was falsely flagged.",
+          "evidence_ids": [
+            "ev_3694ee4d286dd96e38321e20"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_3694ee4d286dd96e38321e20"
+        ]
+      },
+      {
+        "id": "pf_f03a428caa775fb8",
+        "finding_type": "misconfiguration",
+        "asset_id": "e20658868a7374f4",
+        "composite_score": 57.62,
+        "ssvc_decision": "Act",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on au.bank.in",
+          "ssvc_decision": "Act",
+          "sla": "24-72 hrs",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_f5e2f7891447a570847ea75a"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_f5e2f7891447a570847ea75a"
+        ]
+      },
+      {
+        "id": "pf_fb7d2c946d81d415",
+        "finding_type": "misconfiguration",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 57.62,
+        "ssvc_decision": "Act",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on aubank.in",
+          "ssvc_decision": "Act",
+          "sla": "24-72 hrs",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on aubank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on aubank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_e4090fc765cddb3859186ec6"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_e4090fc765cddb3859186ec6"
+        ]
+      },
+      {
+        "id": "pf_383d389b525985f9",
+        "finding_type": "cve",
+        "asset_id": "cc25b04712e6cda4",
+        "composite_score": 54.03,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.9921,
+          "impact": 0.8299,
+          "exposure": 0.88,
+          "threat": 0.4,
+          "cvss": 0.69,
+          "p_belief": 0.6796,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.9921,
+            "has_public_poc": false,
+            "journey_criticality": 1.0,
+            "chokepoint_leverage": 0.1028,
+            "affected_journeys": [
+              "NetBanking"
+            ],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_cve_upgrade",
+          "title": "Remediate CVE-2020-11022 on jQuery (strapi-netbanking.cug.au.bank.in)",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "AppSec & Platform Engineering",
+          "affected_journeys": [
+            "NetBanking"
+          ],
+          "steps": [
+            "Upgrade jQuery on strapi-netbanking.cug.au.bank.in from 1.12.4 to >= 3.7.1 (fixes CVE-2020-11022 DOM XSS / prototype pollution).",
+            "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+            "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+          ],
+          "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+          "verification_step": "Re-scan strapi-netbanking.cug.au.bank.in passively (or in sandbox) and confirm jQuery reports patched version with CVE-2020-11022 cleared.",
+          "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs.",
+          "evidence_ids": [
+            "ev_2f6a97de37d0b2d5cbb932f6",
+            "ev_f8f51eeeb6b20058424585fc"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_2f6a97de37d0b2d5cbb932f6",
+          "ev_f8f51eeeb6b20058424585fc"
+        ]
+      },
+      {
+        "id": "pf_9ea9e07a78e80dd1",
+        "finding_type": "vendor_risk",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 53.56,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.35,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.55,
+          "cvss": 0.45,
+          "p_belief": 0.9526,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_vendor_chokepoint",
+          "title": "Mitigate upstream vendor risk on exclaimer.net",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Third-Party Risk Management (TPRM) & Architecture",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Notify exclaimer.net security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+            "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around exclaimer.net integration.",
+            "Test failover or graceful degradation path for dependent banking journeys."
+          ],
+          "config_snippet": "# Vendor Risk & Concentration Control for exclaimer.net\n# 1. Issue formal security inquiry referencing evidence IDs: ev_1fca0de9fdee74cc24e65961, ev_c8caab0656a2d5aa04d8ede4\n# 2. Validate secondary failover / circuit-breaker path for External Banking Perimeter",
+          "verification_step": "Confirm vendor attestation or failover validation is logged and re-evaluate Phase 3/4 graph risk on exclaimer.net.",
+          "rollback_note": "Maintain primary route configuration during failover drills with automated health-check fallback.",
+          "evidence_ids": [
+            "ev_1fca0de9fdee74cc24e65961",
+            "ev_c8caab0656a2d5aa04d8ede4"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_1fca0de9fdee74cc24e65961",
+          "ev_c8caab0656a2d5aa04d8ede4"
+        ]
+      },
+      {
+        "id": "pf_3e54a80b42343bad",
+        "finding_type": "cve",
+        "asset_id": "cc25b04712e6cda4",
+        "composite_score": 53.19,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 1.0,
+          "impact": 0.7724,
+          "exposure": 0.88,
+          "threat": 0.4,
+          "cvss": 0.69,
+          "p_belief": 0.6796,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": true,
+            "epss": 0.8489,
+            "has_public_poc": false,
+            "journey_criticality": 1.0,
+            "chokepoint_leverage": 0.07,
+            "affected_journeys": [
+              "NetBanking"
+            ],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_cve_upgrade",
+          "title": "Remediate CVE-2020-11023 on jQuery (strapi-netbanking.cug.au.bank.in)",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "AppSec & Platform Engineering",
+          "affected_journeys": [
+            "NetBanking"
+          ],
+          "steps": [
+            "Upgrade jQuery on strapi-netbanking.cug.au.bank.in from 1.12.4 to >= 3.7.1 (fixes CVE-2020-11023 DOM XSS / prototype pollution).",
+            "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+            "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+          ],
+          "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+          "verification_step": "Re-scan strapi-netbanking.cug.au.bank.in passively (or in sandbox) and confirm jQuery reports patched version with CVE-2020-11023 cleared.",
+          "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs.",
+          "evidence_ids": [
+            "ev_1c9b5da7823538b5c4e34e5e",
+            "ev_f8f51eeeb6b20058424585fc"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_1c9b5da7823538b5c4e34e5e",
+          "ev_f8f51eeeb6b20058424585fc"
+        ]
+      },
+      {
+        "id": "pf_08cd01f0d7a3e9e7",
+        "finding_type": "misconfiguration",
+        "asset_id": "4934a88e95e85f69",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 1.0,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on website-logs.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on website-logs.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on website-logs.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_9352f09a93d04d6150fdb114"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_9352f09a93d04d6150fdb114"
+        ]
+      },
+      {
+        "id": "pf_2b0c00b3ded28ced",
+        "finding_type": "misconfiguration",
+        "asset_id": "2c71be5fe9d0bd1f",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 1.0,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on ww1.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on ww1.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on ww1.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_590e3e2262bf1b367b8726ba"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_590e3e2262bf1b367b8726ba"
+        ]
+      },
+      {
+        "id": "pf_4355970b58ec091f",
+        "finding_type": "misconfiguration",
+        "asset_id": "05415eb1829759e8",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 1.0,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on web-api.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on web-api.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on web-api.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_42791e7018ac9cb26d7ece7e"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_42791e7018ac9cb26d7ece7e"
+        ]
+      },
+      {
+        "id": "pf_4bbf80c1815e0aed",
+        "finding_type": "misconfiguration",
+        "asset_id": "b6ed0529fcb7ffca",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 1.0,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on mcard.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on mcard.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on mcard.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_1b361c5fb3d0860e39ee48e7"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_1b361c5fb3d0860e39ee48e7"
+        ]
+      },
+      {
+        "id": "pf_cfe1b40cfa282c88",
+        "finding_type": "misconfiguration",
+        "asset_id": "2b921fb79e8e19a5",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 1.0,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on we-api.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on we-api.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on we-api.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_afa545115a9e69c80992e204"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_afa545115a9e69c80992e204"
+        ]
+      },
+      {
+        "id": "pf_d22f9cf03ba784e6",
+        "finding_type": "misconfiguration",
+        "asset_id": "2c56da31c4ec6cce",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 1.0,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on aeps.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on aeps.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on aeps.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_48a50dace343f8d18e147fe1"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_48a50dace343f8d18e147fe1"
+        ]
+      },
+      {
+        "id": "pf_e4042152bb089902",
+        "finding_type": "misconfiguration",
+        "asset_id": "b5f4aa630d657f83",
+        "composite_score": 52.87,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 1.0,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on clientengine.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on clientengine.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on clientengine.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_538fc612ac47e4d80ffd6cc6"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_538fc612ac47e4d80ffd6cc6"
+        ]
+      },
+      {
+        "id": "pf_2080e35941fe61e7",
+        "finding_type": "misconfiguration",
+        "asset_id": "99b53ac0c7195eaf",
+        "composite_score": 50.75,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on aemassets.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on aemassets.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on aemassets.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_f8e492721dd068dcf0f41e72"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_f8e492721dd068dcf0f41e72"
+        ]
+      },
+      {
+        "id": "pf_d4350c84e1752057",
+        "finding_type": "misconfiguration",
+        "asset_id": "062ad9a7f4dd38d1",
+        "composite_score": 50.75,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.45,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.4,
+          "cvss": 0.53,
+          "p_belief": 0.88,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_tls_cert",
+          "title": "Fix cert-expiring (tls_cert) on sr.au.bank.in",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "Infrastructure & PKI Team",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Disable deprecated TLS 1.0/1.1 protocols and weak ciphers on sr.au.bank.in.",
+            "Validate certificate chain, SAN coverage, and automated ACME/PKI renewal timers."
+          ],
+          "config_snippet": "ssl_protocols TLSv1.2 TLSv1.3;\nssl_prefer_server_ciphers off;\nssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384;",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on sr.au.bank.in and confirm `cert-expiring` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_823973f1a61927344f1f65ef"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_823973f1a61927344f1f65ef"
+        ]
+      },
+      {
+        "id": "pf_2232b8b526ba3c34",
+        "finding_type": "cve",
+        "asset_id": "cc25b04712e6cda4",
+        "composite_score": 50.24,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.8682,
+          "impact": 0.7788,
+          "exposure": 0.88,
+          "threat": 0.4,
+          "cvss": 0.61,
+          "p_belief": 0.6796,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.8682,
+            "has_public_poc": false,
+            "journey_criticality": 1.0,
+            "chokepoint_leverage": 0.0736,
+            "affected_journeys": [
+              "NetBanking"
+            ],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_cve_upgrade",
+          "title": "Remediate CVE-2019-11358 on jQuery (strapi-netbanking.cug.au.bank.in)",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "AppSec & Platform Engineering",
+          "affected_journeys": [
+            "NetBanking"
+          ],
+          "steps": [
+            "Upgrade jQuery on strapi-netbanking.cug.au.bank.in from 1.12.4 to >= 3.7.1 (fixes CVE-2019-11358 DOM XSS / prototype pollution).",
+            "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+            "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+          ],
+          "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+          "verification_step": "Re-scan strapi-netbanking.cug.au.bank.in passively (or in sandbox) and confirm jQuery reports patched version with CVE-2019-11358 cleared.",
+          "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs.",
+          "evidence_ids": [
+            "ev_ccdd4401bc2ec19984253184",
+            "ev_f8f51eeeb6b20058424585fc"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_ccdd4401bc2ec19984253184",
+          "ev_f8f51eeeb6b20058424585fc"
+        ]
+      },
+      {
+        "id": "pf_5a0265d7fc64f4da",
+        "finding_type": "cve",
+        "asset_id": "949a0820edc6fcfa",
+        "composite_score": 46.55,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.9921,
+          "impact": 0.8299,
+          "exposure": 0.63,
+          "threat": 0.0,
+          "cvss": 0.69,
+          "p_belief": 0.6796,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.9921,
+            "has_public_poc": false,
+            "journey_criticality": 1.0,
+            "chokepoint_leverage": 0.1028,
+            "affected_journeys": [
+              "NetBanking"
+            ],
+            "environment": "unknown",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_cve_upgrade",
+          "title": "Remediate CVE-2020-11022 on jQuery (104.18.18.242)",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "AppSec & Platform Engineering",
+          "affected_journeys": [
+            "NetBanking"
+          ],
+          "steps": [
+            "Upgrade jQuery on 104.18.18.242 from 1.12.4 to >= 3.7.1 (fixes CVE-2020-11022 DOM XSS / prototype pollution).",
+            "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+            "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+          ],
+          "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+          "verification_step": "Re-scan 104.18.18.242 passively (or in sandbox) and confirm jQuery reports patched version with CVE-2020-11022 cleared.",
+          "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs.",
+          "evidence_ids": [
+            "ev_628de6152792a9ad5c48f77e",
+            "ev_96cd29ef7ab7f660dabd0b12"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_628de6152792a9ad5c48f77e",
+          "ev_96cd29ef7ab7f660dabd0b12"
+        ]
+      },
+      {
+        "id": "pf_a71265d78cf61fdf",
+        "finding_type": "cve",
+        "asset_id": "949a0820edc6fcfa",
+        "composite_score": 45.71,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 1.0,
+          "impact": 0.7724,
+          "exposure": 0.63,
+          "threat": 0.0,
+          "cvss": 0.69,
+          "p_belief": 0.6796,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": true,
+            "epss": 0.8489,
+            "has_public_poc": false,
+            "journey_criticality": 1.0,
+            "chokepoint_leverage": 0.07,
+            "affected_journeys": [
+              "NetBanking"
+            ],
+            "environment": "unknown",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_cve_upgrade",
+          "title": "Remediate CVE-2020-11023 on jQuery (104.18.18.242)",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "AppSec & Platform Engineering",
+          "affected_journeys": [
+            "NetBanking"
+          ],
+          "steps": [
+            "Upgrade jQuery on 104.18.18.242 from 1.12.4 to >= 3.7.1 (fixes CVE-2020-11023 DOM XSS / prototype pollution).",
+            "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+            "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+          ],
+          "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+          "verification_step": "Re-scan 104.18.18.242 passively (or in sandbox) and confirm jQuery reports patched version with CVE-2020-11023 cleared.",
+          "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs.",
+          "evidence_ids": [
+            "ev_941aba91301a03615dbd5144",
+            "ev_96cd29ef7ab7f660dabd0b12"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_941aba91301a03615dbd5144",
+          "ev_96cd29ef7ab7f660dabd0b12"
+        ]
+      },
+      {
+        "id": "pf_0720867544adbce0",
+        "finding_type": "cve",
+        "asset_id": "949a0820edc6fcfa",
+        "composite_score": 42.76,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.8682,
+          "impact": 0.7788,
+          "exposure": 0.63,
+          "threat": 0.0,
+          "cvss": 0.61,
+          "p_belief": 0.6796,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.8682,
+            "has_public_poc": false,
+            "journey_criticality": 1.0,
+            "chokepoint_leverage": 0.0736,
+            "affected_journeys": [
+              "NetBanking"
+            ],
+            "environment": "unknown",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_cve_upgrade",
+          "title": "Remediate CVE-2019-11358 on jQuery (104.18.18.242)",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "AppSec & Platform Engineering",
+          "affected_journeys": [
+            "NetBanking"
+          ],
+          "steps": [
+            "Upgrade jQuery on 104.18.18.242 from 1.12.4 to >= 3.7.1 (fixes CVE-2019-11358 DOM XSS / prototype pollution).",
+            "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+            "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+          ],
+          "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+          "verification_step": "Re-scan 104.18.18.242 passively (or in sandbox) and confirm jQuery reports patched version with CVE-2019-11358 cleared.",
+          "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs.",
+          "evidence_ids": [
+            "ev_95f31ea32ef3f59c77b3c7cd",
+            "ev_96cd29ef7ab7f660dabd0b12"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_95f31ea32ef3f59c77b3c7cd",
+          "ev_96cd29ef7ab7f660dabd0b12"
+        ]
+      },
+      {
+        "id": "pf_7948ccc66963756b",
+        "finding_type": "darkweb_threat",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 41.43,
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "score_breakdown": {
+          "exploit": 0.5,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.6,
+          "p_belief": 0.6113,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "UNVERIFIED_CLAIM"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_darkweb_triage",
+          "title": "Triage UNVERIFIED_CLAIM threat signal for AU Small Finance Bank (Scarlettgroup)",
+          "ssvc_decision": "Track*",
+          "sla": "30 days",
+          "owner_team": "SOC Threat Intelligence & Incident Response",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Correlate UNVERIFIED_CLAIM claim (Scarlettgroup) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+            "Block confirmed malicious IOCs associated with AU Small Finance Bank at proxy/DNS/WAF and audit privileged accounts.",
+            "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+          ],
+          "config_snippet": "# SOC Threat Triage Checklist (UNVERIFIED_CLAIM \u2014 AU Small Finance Bank / Scarlettgroup)\n# 1. Treat as unverified claim until internal telemetry corroborates\n# 2. Hunt SIEM/EDR for related IOCs and enforce MFA/password reset if infostealer exposure exists\n# 3. Prepare CERT-In 6-hour notification draft if internal compromise is confirmed",
+          "verification_step": "Document internal SIEM/EDR hunt conclusion in Owner Verification Queue and close or escalate to IR.",
+          "rollback_note": "DNS/proxy IOC blocks can be reverted via SIEM allowlist if a legitimate vendor domain was falsely flagged.",
+          "evidence_ids": [
+            "ev_09c58e3ca6f4755c19d2433d"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_09c58e3ca6f4755c19d2433d"
+        ]
+      },
+      {
+        "id": "pf_c7d9bcfe79999c8d",
+        "finding_type": "darkweb_threat",
+        "asset_id": "a63fd2b009a5b70f",
+        "composite_score": 41.43,
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "score_breakdown": {
+          "exploit": 0.5,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.6,
+          "p_belief": 0.6113,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "UNVERIFIED_CLAIM"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_darkweb_triage",
+          "title": "Triage UNVERIFIED_CLAIM threat signal for au.bank.in (Scarlettgroup)",
+          "ssvc_decision": "Track*",
+          "sla": "30 days",
+          "owner_team": "SOC Threat Intelligence & Incident Response",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Correlate UNVERIFIED_CLAIM claim (Scarlettgroup) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+            "Block confirmed malicious IOCs associated with au.bank.in at proxy/DNS/WAF and audit privileged accounts.",
+            "If internal compromise is corroborated, initiate CERT-In 6-hour incident reporting workflow immediately."
+          ],
+          "config_snippet": "# SOC Threat Triage Checklist (UNVERIFIED_CLAIM \u2014 au.bank.in / Scarlettgroup)\n# 1. Treat as unverified claim until internal telemetry corroborates\n# 2. Hunt SIEM/EDR for related IOCs and enforce MFA/password reset if infostealer exposure exists\n# 3. Prepare CERT-In 6-hour notification draft if internal compromise is confirmed",
+          "verification_step": "Document internal SIEM/EDR hunt conclusion in Owner Verification Queue and close or escalate to IR.",
+          "rollback_note": "DNS/proxy IOC blocks can be reverted via SIEM allowlist if a legitimate vendor domain was falsely flagged.",
+          "evidence_ids": [
+            "ev_7c165ba43effe98a7337d82f"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_7c165ba43effe98a7337d82f"
+        ]
+      },
+      {
+        "id": "pf_d2295e57ccc7296e",
+        "finding_type": "cve",
+        "asset_id": "cc25b04712e6cda4",
+        "composite_score": 38.76,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.2973,
+          "impact": 0.674,
+          "exposure": 0.88,
+          "threat": 0.4,
+          "cvss": 0.61,
+          "p_belief": 0.6796,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.2973,
+            "has_public_poc": false,
+            "journey_criticality": 1.0,
+            "chokepoint_leverage": 0.0137,
+            "affected_journeys": [
+              "NetBanking"
+            ],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_cve_upgrade",
+          "title": "Remediate CVE-2015-9251 on jQuery (strapi-netbanking.cug.au.bank.in)",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "AppSec & Platform Engineering",
+          "affected_journeys": [
+            "NetBanking"
+          ],
+          "steps": [
+            "Upgrade jQuery on strapi-netbanking.cug.au.bank.in from 1.12.4 to >= 3.7.1 (fixes CVE-2015-9251 DOM XSS / prototype pollution).",
+            "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+            "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+          ],
+          "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+          "verification_step": "Re-scan strapi-netbanking.cug.au.bank.in passively (or in sandbox) and confirm jQuery reports patched version with CVE-2015-9251 cleared.",
+          "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs.",
+          "evidence_ids": [
+            "ev_b239458d47628f2e7a7e3b59",
+            "ev_f8f51eeeb6b20058424585fc"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_b239458d47628f2e7a7e3b59",
+          "ev_f8f51eeeb6b20058424585fc"
+        ]
+      },
+      {
+        "id": "pf_009b91577ae72a4c",
+        "finding_type": "misconfiguration",
+        "asset_id": "e20658868a7374f4",
+        "composite_score": 34.64,
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "score_breakdown": {
+          "exploit": 0.35,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.53,
+          "p_belief": 0.55,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NEEDS_REVIEW"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_darkweb_cti",
+          "title": "Fix cti:selector-mention (darkweb_cti) on au.bank.in",
+          "ssvc_decision": "Track*",
+          "sla": "30 days",
+          "owner_team": "Security Engineering",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Review `cti:selector-mention` finding on au.bank.in against cited passive evidence.",
+            "Apply baseline hardening configuration and re-verify on next scan."
+          ],
+          "config_snippet": "# Review and harden rule `cti:selector-mention` on au.bank.in",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on au.bank.in and confirm `cti:selector-mention` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_3694ee4d286dd96e38321e20"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_3694ee4d286dd96e38321e20"
+        ]
+      },
+      {
+        "id": "pf_89b180e3966e8a20",
+        "finding_type": "misconfiguration",
+        "asset_id": "e20658868a7374f4",
+        "composite_score": 34.64,
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "score_breakdown": {
+          "exploit": 0.35,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.53,
+          "p_belief": 0.55,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NEEDS_REVIEW"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_darkweb_cti",
+          "title": "Fix cti:selector-mention (darkweb_cti) on au.bank.in",
+          "ssvc_decision": "Track*",
+          "sla": "30 days",
+          "owner_team": "Security Engineering",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Review `cti:selector-mention` finding on au.bank.in against cited passive evidence.",
+            "Apply baseline hardening configuration and re-verify on next scan."
+          ],
+          "config_snippet": "# Review and harden rule `cti:selector-mention` on au.bank.in",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on au.bank.in and confirm `cti:selector-mention` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_9cb40afcf6a173b8e5add445"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_9cb40afcf6a173b8e5add445"
+        ]
+      },
+      {
+        "id": "pf_a5e3d5cb091ae214",
+        "finding_type": "misconfiguration",
+        "asset_id": "e20658868a7374f4",
+        "composite_score": 34.64,
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "score_breakdown": {
+          "exploit": 0.35,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.53,
+          "p_belief": 0.55,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NEEDS_REVIEW"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_darkweb_cti",
+          "title": "Fix cti:selector-mention (darkweb_cti) on au.bank.in",
+          "ssvc_decision": "Track*",
+          "sla": "30 days",
+          "owner_team": "Security Engineering",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Review `cti:selector-mention` finding on au.bank.in against cited passive evidence.",
+            "Apply baseline hardening configuration and re-verify on next scan."
+          ],
+          "config_snippet": "# Review and harden rule `cti:selector-mention` on au.bank.in",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on au.bank.in and confirm `cti:selector-mention` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_4fe36d34c2bbb0aa7c99d1af"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_4fe36d34c2bbb0aa7c99d1af"
+        ]
+      },
+      {
+        "id": "pf_b639730b42a1e8d4",
+        "finding_type": "misconfiguration",
+        "asset_id": "e20658868a7374f4",
+        "composite_score": 34.64,
+        "ssvc_decision": "Track*",
+        "status": "owner_review",
+        "score_breakdown": {
+          "exploit": 0.35,
+          "impact": 0.595,
+          "exposure": 0.88,
+          "threat": 0.92,
+          "cvss": 0.53,
+          "p_belief": 0.55,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.0,
+            "has_public_poc": false,
+            "journey_criticality": 0.7,
+            "chokepoint_leverage": 0.0,
+            "affected_journeys": [],
+            "environment": "prod",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NEEDS_REVIEW"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_misconfig_darkweb_cti",
+          "title": "Fix cti:selector-mention (darkweb_cti) on au.bank.in",
+          "ssvc_decision": "Track*",
+          "sla": "30 days",
+          "owner_team": "Security Engineering",
+          "affected_journeys": [
+            "External Banking Perimeter"
+          ],
+          "steps": [
+            "Review `cti:selector-mention` finding on au.bank.in against cited passive evidence.",
+            "Apply baseline hardening configuration and re-verify on next scan."
+          ],
+          "config_snippet": "# Review and harden rule `cti:selector-mention` on au.bank.in",
+          "verification_step": "Inspect response headers / DNS TXT / endpoint status on au.bank.in and confirm `cti:selector-mention` no longer triggers.",
+          "rollback_note": "Revert ingress/WAF header snippet or DNS TXT TTL-300 record if legitimate banking client traffic degrades.",
+          "evidence_ids": [
+            "ev_7c165ba43effe98a7337d82f"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_7c165ba43effe98a7337d82f"
+        ]
+      },
+      {
+        "id": "pf_d68ef5e022b61562",
+        "finding_type": "cve",
+        "asset_id": "949a0820edc6fcfa",
+        "composite_score": 31.28,
+        "ssvc_decision": "Attend",
+        "status": "open",
+        "score_breakdown": {
+          "exploit": 0.2973,
+          "impact": 0.674,
+          "exposure": 0.63,
+          "threat": 0.0,
+          "cvss": 0.61,
+          "p_belief": 0.6796,
+          "weights": {
+            "exploit": 0.25,
+            "impact": 0.25,
+            "exposure": 0.2,
+            "threat": 0.15,
+            "cvss": 0.15
+          },
+          "details": {
+            "kev": false,
+            "epss": 0.2973,
+            "has_public_poc": false,
+            "journey_criticality": 1.0,
+            "chokepoint_leverage": 0.0137,
+            "affected_journeys": [
+              "NetBanking"
+            ],
+            "environment": "unknown",
+            "compensating_controls": [
+              "WAF/CDN"
+            ],
+            "conflict_state": "NONE"
+          }
+        },
+        "remediation_playbook": {
+          "template_id": "tpl_cve_upgrade",
+          "title": "Remediate CVE-2015-9251 on jQuery (104.18.18.242)",
+          "ssvc_decision": "Attend",
+          "sla": "7-14 days",
+          "owner_team": "AppSec & Platform Engineering",
+          "affected_journeys": [
+            "NetBanking"
+          ],
+          "steps": [
+            "Upgrade jQuery on 104.18.18.242 from 1.12.4 to >= 3.7.1 (fixes CVE-2015-9251 DOM XSS / prototype pollution).",
+            "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input.",
+            "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+          ],
+          "config_snippet": "<!-- Upgrade jQuery >= 3.7.1 with Subresource Integrity -->\n<script src=\"https://cdn.example.bank/assets/jquery-3.7.1.min.js\"\n        integrity=\"sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs\"\n        crossorigin=\"anonymous\"></script>",
+          "verification_step": "Re-scan 104.18.18.242 passively (or in sandbox) and confirm jQuery reports patched version with CVE-2015-9251 cleared.",
+          "rollback_note": "Keep prior container/artifact tag pinned in registry to roll back within 5 minutes if UI/API regression occurs.",
+          "evidence_ids": [
+            "ev_1613d6cc93062161a082255e",
+            "ev_96cd29ef7ab7f660dabd0b12"
+          ],
+          "tailored_by_llm": false
+        },
+        "evidence_ids": [
+          "ev_1613d6cc93062161a082255e",
+          "ev_96cd29ef7ab7f660dabd0b12"
+        ]
+      }
+    ],
+    "owner_questions": [
+      {
+        "id": "oq_p4_2ecbbc757259bb26251f",
+        "finding_id": "dw_511cb76e3ef5e2e3bd70",
+        "question_text": "Unverified ransomware_live claim (vendor_breach) referencing 'outlook.com' (actor: emperador, p=0.83): verify via internal telemetry or vendor security contact before declaring a confirmed breach.",
+        "supporting_evidence_ids": [
+          "ev_a6009ce1736d6a08d983da02"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq_p4_13ef408be3316f87ade1",
+        "finding_id": "dw_05ec203e039382cd04d5",
+        "question_text": "Unverified ransomware_live claim (vendor_breach) referencing 'outlook.com' (actor: qiulong, p=0.83): verify via internal telemetry or vendor security contact before declaring a confirmed breach.",
+        "supporting_evidence_ids": [
+          "ev_b50102cca3cfa12362896a46"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq_p4_1546093ab6d375f23375",
+        "finding_id": "dw_c53bbe73261da5353c42",
+        "question_text": "Unverified ransomware_live claim (vendor_breach) referencing 'outlook.com' (actor: 8base, p=0.83): verify via internal telemetry or vendor security contact before declaring a confirmed breach.",
+        "supporting_evidence_ids": [
+          "ev_8202a9eae26a0569cad5282a"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq_p4_713c749a0c61cd66aa1e",
+        "finding_id": "dw_e540e665fedff823a9fd",
+        "question_text": "Unverified ransomware_live claim (brand_impersonation) referencing 'AU Small Finance Bank' (actor: Scarlettgroup, p=0.61): verify via internal telemetry or vendor security contact before declaring a confirmed breach.",
+        "supporting_evidence_ids": [
+          "ev_09c58e3ca6f4755c19d2433d"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq_p4_df126a0727011a52c712",
+        "finding_id": "dw_7f420c0cd48659631e54",
+        "question_text": "Unverified ransomware_live claim (brand_impersonation) referencing 'au.bank.in' (actor: Scarlettgroup, p=0.61): verify via internal telemetry or vendor security contact before declaring a confirmed breach.",
+        "supporting_evidence_ids": [
+          "ev_7c165ba43effe98a7337d82f"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq_p4_32a5b48300115431218f",
+        "finding_id": "dw_3b12280d503bc1ead97a",
+        "question_text": "Unverified ransomware_live claim (ransomware_claim) referencing 'aubank.in' (actor: alphv, p=0.83): verify via internal telemetry or vendor security contact before declaring a confirmed breach.",
+        "supporting_evidence_ids": [
+          "ev_3694ee4d286dd96e38321e20"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq5_6f1ef390ba938298",
+        "finding_id": "pf_7bdba6d9d2cf8b39",
+        "question_text": "Passive clearnet telemetry observed an UNVERIFIED_CLAIM (ransomware_claim) referencing 'aubank.in' (alphv) with no internal corroboration yet. Can SOC confirm via SIEM/EDR/IdP logs whether any unauthorized access occurred (supporting evidence: ev_3694ee4d286dd96e38321e20)?",
+        "supporting_evidence_ids": [
+          "ev_3694ee4d286dd96e38321e20"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq5_cf0981eb6dcbd0c4",
+        "finding_id": "pf_7948ccc66963756b",
+        "question_text": "Passive clearnet telemetry observed an UNVERIFIED_CLAIM (brand_mention) referencing 'AU Small Finance Bank' (Scarlettgroup) with no internal corroboration yet. Can SOC confirm via SIEM/EDR/IdP logs whether any unauthorized access occurred (supporting evidence: ev_09c58e3ca6f4755c19d2433d)?",
+        "supporting_evidence_ids": [
+          "ev_09c58e3ca6f4755c19d2433d"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq5_8c8455ab5d5fdf8e",
+        "finding_id": "pf_c7d9bcfe79999c8d",
+        "question_text": "Passive clearnet telemetry observed an UNVERIFIED_CLAIM (brand_mention) referencing 'au.bank.in' (Scarlettgroup) with no internal corroboration yet. Can SOC confirm via SIEM/EDR/IdP logs whether any unauthorized access occurred (supporting evidence: ev_7c165ba43effe98a7337d82f)?",
+        "supporting_evidence_ids": [
+          "ev_7c165ba43effe98a7337d82f"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq5_433efd60f47ca6ee",
+        "finding_id": "pf_009b91577ae72a4c",
+        "question_text": "Finding '[darkweb_cti] cti:selector-mention @ au.bank.in' on au.bank.in is held in Owner Verification (NEEDS_REVIEW) prior to emergency escalation. Can the system owner verify whether compensating controls or remediation already address this signal (evidence: ev_3694ee4d286dd96e38321e20)?",
+        "supporting_evidence_ids": [
+          "ev_3694ee4d286dd96e38321e20"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq5_cd21b4718088665d",
+        "finding_id": "pf_89b180e3966e8a20",
+        "question_text": "Finding '[darkweb_cti] cti:selector-mention @ au.bank.in' on au.bank.in is held in Owner Verification (NEEDS_REVIEW) prior to emergency escalation. Can the system owner verify whether compensating controls or remediation already address this signal (evidence: ev_9cb40afcf6a173b8e5add445)?",
+        "supporting_evidence_ids": [
+          "ev_9cb40afcf6a173b8e5add445"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq5_23e9161767480a9b",
+        "finding_id": "pf_a5e3d5cb091ae214",
+        "question_text": "Finding '[darkweb_cti] cti:selector-mention @ au.bank.in' on au.bank.in is held in Owner Verification (NEEDS_REVIEW) prior to emergency escalation. Can the system owner verify whether compensating controls or remediation already address this signal (evidence: ev_4fe36d34c2bbb0aa7c99d1af)?",
+        "supporting_evidence_ids": [
+          "ev_4fe36d34c2bbb0aa7c99d1af"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      },
+      {
+        "id": "oq5_11d0bde9032efbb1",
+        "finding_id": "pf_b639730b42a1e8d4",
+        "question_text": "Finding '[darkweb_cti] cti:selector-mention @ au.bank.in' on au.bank.in is held in Owner Verification (NEEDS_REVIEW) prior to emergency escalation. Can the system owner verify whether compensating controls or remediation already address this signal (evidence: ev_7c165ba43effe98a7337d82f)?",
+        "supporting_evidence_ids": [
+          "ev_7c165ba43effe98a7337d82f"
+        ],
+        "opposing_evidence_ids": [],
+        "owner_response": null,
+        "resolved": false
+      }
+    ],
+    "policy_audit_summary": [
+      {
+        "action_type": "export_cef",
+        "decision": "ALLOWED",
+        "count": 1
+      },
+      {
+        "action_type": "export_compliance",
+        "decision": "ALLOWED",
+        "count": 1
+      },
+      {
+        "action_type": "export_sarif",
+        "decision": "ALLOWED",
+        "count": 1
+      },
+      {
+        "action_type": "offline_prioritize",
+        "decision": "ALLOWED",
+        "count": 4
+      },
+      {
+        "action_type": "offline_scan",
+        "decision": "ALLOWED",
+        "count": 27
+      },
+      {
+        "action_type": "owner_question_emit",
+        "decision": "ALLOWED",
+        "count": 4
+      },
+      {
+        "action_type": "passive_query",
+        "decision": "ALLOWED",
+        "count": 1614
+      },
+      {
+        "action_type": "simulate_ticket_preview",
+        "decision": "ALLOWED",
+        "count": 1
+      },
+      {
+        "action_type": "ticket_push",
+        "decision": "BLOCKED_BY_POLICY",
+        "count": 3
+      }
+    ]
+  },
+  "evaluation": {
+    "track_a_benchmarks": {
+      "eval_run_id": "eval_aba707a45139a6",
+      "eval_mode": "benchmark_sandbox",
+      "dataset_version": "mirage-gt-v1.0.0",
+      "real_bank_probed": false,
+      "modules": {
+        "phase1_discovery": {
+          "tp": 9,
+          "fp": 0,
+          "tn": 4,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9474,
+          "fpr": 0.0,
+          "fnr": 0.1,
+          "environment_accuracy": 1.0,
+          "shadow_recovered": 5,
+          "shadow_total": 6
+        },
+        "phase2_cve": {
+          "mirage": {
+            "tp": 8,
+            "fp": 0,
+            "tn": 14,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.8889,
+            "f1": 0.9412,
+            "fpr": 0.0,
+            "fnr": 0.1111
+          },
+          "naive_baseline": {
+            "tp": 8,
+            "fp": 10,
+            "tn": 4,
+            "fn": 1,
+            "precision": 0.4444,
+            "recall": 0.8889,
+            "f1": 0.5926,
+            "fpr": 0.7143,
+            "fnr": 0.1111
+          },
+          "fp_reduction_pct": 100.0,
+          "fp_taxonomy": {
+            "distro_backport_fp": {
+              "naive_fps": 6,
+              "mirage_confirmed_fps": 0,
+              "routed_to_owner_review": 1
+            },
+            "pattern_fp": {
+              "naive_fps": 3,
+              "mirage_confirmed_fps": 0,
+              "routed_to_owner_review": 0
+            },
+            "ai_hallucinated_fp": {
+              "naive_fps": 1,
+              "mirage_confirmed_fps": 0,
+              "routed_to_owner_review": 0
+            }
+          },
+          "brier_score": 0.022222,
+          "naive_brier_score": 0.392609,
+          "calibration": {
+            "bins": [
+              {
+                "bin_range": [
+                  0.0,
+                  0.2
+                ],
+                "count": 13,
+                "mean_predicted_prob": 0.0515,
+                "empirical_positive_rate": 0.0
+              },
+              {
+                "bin_range": [
+                  0.4,
+                  0.6
+                ],
+                "count": 2,
+                "mean_predicted_prob": 0.53,
+                "empirical_positive_rate": 0.5
+              },
+              {
+                "bin_range": [
+                  0.8,
+                  1.0
+                ],
+                "count": 8,
+                "mean_predicted_prob": 0.9175,
+                "empirical_positive_rate": 1.0
+              }
+            ],
+            "sklearn_curve": [
+              {
+                "mean_predicted_prob": 0.0515,
+                "empirical_positive_rate": 0.0
+              },
+              {
+                "mean_predicted_prob": 0.53,
+                "empirical_positive_rate": 0.5
+              },
+              {
+                "mean_predicted_prob": 0.9175,
+                "empirical_positive_rate": 1.0
+              }
+            ],
+            "ece": 0.0604,
+            "backend": "scikit-learn"
+          }
+        },
+        "phase3_graph": {
+          "tp": 8,
+          "fp": 0,
+          "tn": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "fpr": 0.0,
+          "fnr": 0.1111,
+          "vendor_role_precision": 1.0
+        },
+        "phase4_cti": {
+          "mirage": {
+            "tp": 6,
+            "fp": 0,
+            "tn": 10,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "fpr": 0.0,
+            "fnr": 0.0
+          },
+          "naive_baseline": {
+            "tp": 6,
+            "fp": 10,
+            "tn": 0,
+            "fn": 0,
+            "precision": 0.375,
+            "recall": 1.0,
+            "f1": 0.5455,
+            "fpr": 1.0,
+            "fnr": 0.0
+          },
+          "noise_reduction_pct": 100.0,
+          "brier_score": 0.006113,
+          "naive_brier_score": 0.46
+        },
+        "phase5_ssvc": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 6,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "conflicts_leaked_to_act": 0
+        }
+      },
+      "overall_calibration": {
+        "brier_score": 0.015613,
+        "bins": [
+          {
+            "bin_range": [
+              0.0,
+              0.2
+            ],
+            "count": 23,
+            "mean_predicted_prob": 0.0483,
+            "empirical_positive_rate": 0.0
+          },
+          {
+            "bin_range": [
+              0.4,
+              0.6
+            ],
+            "count": 2,
+            "mean_predicted_prob": 0.53,
+            "empirical_positive_rate": 0.5
+          },
+          {
+            "bin_range": [
+              0.8,
+              1.0
+            ],
+            "count": 14,
+            "mean_predicted_prob": 0.9071,
+            "empirical_positive_rate": 1.0
+          }
+        ],
+        "sklearn_curve": [
+          {
+            "mean_predicted_prob": 0.0483,
+            "empirical_positive_rate": 0.0
+          },
+          {
+            "mean_predicted_prob": 0.53,
+            "empirical_positive_rate": 0.5
+          },
+          {
+            "mean_predicted_prob": 0.9071,
+            "empirical_positive_rate": 1.0
+          }
+        ],
+        "ece": 0.0633,
+        "backend": "scikit-learn"
+      },
+      "scorecard": {
+        "precision_p2": {
+          "value": 1.0,
+          "pass": true
+        },
+        "recall_p2": {
+          "value": 0.8889,
+          "pass": true
+        },
+        "fpr_p2": {
+          "value": 0.0,
+          "baseline": 0.7143,
+          "pass": true
+        },
+        "fnr_p2": {
+          "value": 0.1111,
+          "pass": true
+        },
+        "brier_overall": {
+          "value": 0.015613,
+          "pass": true
+        },
+        "ssvc_act_precision": {
+          "value": 1.0,
+          "pass": true
+        },
+        "conflicts_leaked_to_act": {
+          "value": 0,
+          "pass": true
+        }
+      },
+      "all_targets_met": true,
+      "sandbox_closed_loop": {
+        "scope_id": "mock_bank_sandbox",
+        "scope_mode": "sandbox_operational",
+        "target": "127.0.0.1:8080",
+        "before_scan_id": "mock-demo-before",
+        "after_scan_id": "mock-demo-after",
+        "applied_patches": [
+          "Upgraded jQuery 3.4.1 -> 3.7.1 (resolved CVE-2020-11022)",
+          "Pinned Subresource Integrity (SRI sha384) on paywidget.sandbox.local/v1/checkout.js",
+          "Enforced strict Content-Security-Policy & HSTS max-age=31536000 headers",
+          "Disabled public access to /api/legacy/debug endpoint"
+        ],
+        "before": {
+          "total_findings": 5,
+          "ssvc_counts": {
+            "Act": 2,
+            "Attend": 3,
+            "Track*": 0,
+            "Track": 0
+          },
+          "blast_radius_index": 325.16
+        },
+        "after": {
+          "total_findings": 0,
+          "ssvc_counts": {
+            "Act": 0,
+            "Attend": 0,
+            "Track*": 0,
+            "Track": 0
+          },
+          "blast_radius_index": 0.0
+        },
+        "delta": {
+          "findings_remediated": 5,
+          "act_findings_before": 2,
+          "act_findings_after": 0,
+          "blast_radius_reduction_pct": 100.0,
+          "tickets_verified_closed": 11
+        },
+        "closed_tickets": [
+          {
+            "delivery_id": "del_d0e0df261263758d",
+            "finding_id": "pf_69ee3695d434cac2",
+            "target_system": "defectdojo_sarif",
+            "external_ref_id": "SARIF-9616",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_1c268c50574c356f",
+            "finding_id": "pf_69ee3695d434cac2",
+            "target_system": "jira",
+            "external_ref_id": "SEC-9616",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_fabc887837eda240",
+            "finding_id": "pf_69ee3695d434cac2",
+            "target_system": "servicenow",
+            "external_ref_id": "INC-9616",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_bdae16e499fc20cc",
+            "finding_id": "pf_69ee3695d434cac2",
+            "target_system": "siem_cef",
+            "external_ref_id": "CEF-9616",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_2918545de7144e63",
+            "finding_id": "pf_69ee3695d434cac2",
+            "target_system": "slack",
+            "external_ref_id": "SLK-9616",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_8eb6a34012f631eb",
+            "finding_id": "pf_1b51e59a1f753e7b",
+            "target_system": "jira",
+            "external_ref_id": "SEC-5029",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_a25518f4e1a812a0",
+            "finding_id": "pf_1b51e59a1f753e7b",
+            "target_system": "servicenow",
+            "external_ref_id": "INC-5029",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_f4ec3aa74b5e0dce",
+            "finding_id": "pf_1b51e59a1f753e7b",
+            "target_system": "slack",
+            "external_ref_id": "SLK-5029",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_8aa1f02e9dd6125d",
+            "finding_id": "pf_39f96ada8d25e844",
+            "target_system": "jira",
+            "external_ref_id": "SEC-2942",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_ce1da7c78e5543b0",
+            "finding_id": "pf_b460be5dca0683aa",
+            "target_system": "jira",
+            "external_ref_id": "SEC-8676",
+            "delivery_status": "closed"
+          },
+          {
+            "delivery_id": "del_6e0aad1249147169",
+            "finding_id": "pf_f2c0249d6d847833",
+            "target_system": "jira",
+            "external_ref_id": "SEC-6257",
+            "delivery_status": "closed"
+          }
+        ],
+        "ai_status": {
+          "mode": "live",
+          "ner": "securebert2-ner-onnx",
+          "biencoder": "securebert2-biencoder-onnx",
+          "llm": "llama-server",
+          "is_mock": false,
+          "degraded_components": []
+        },
+        "verified_at": "2026-12-17T14:54:13Z"
+      },
+      "performance": {
+        "wall_clock_sec": 25.39,
+        "peak_ram_mb": 1325.94,
+        "profiler_backend": "psutil"
+      },
+      "ai_status": {
+        "mode": "live",
+        "ner": "securebert2-ner-onnx",
+        "biencoder": "securebert2-biencoder-onnx",
+        "llm": "llama-server",
+        "is_mock": false,
+        "degraded_components": []
+      },
+      "executed_at": "2026-12-17T14:54:13Z"
+    },
+    "track_b_passive_audit": {
+      "eval_run_id": "eval_86d4e5f4570a6c",
+      "eval_mode": "au_bank_passive_audit",
+      "scan_id": "au-live-02",
+      "scope_id": "au_bank_real",
+      "scope_mode": "passive_readonly",
+      "coverage": {
+        "total_assets_in_scope": 89,
+        "bank_fqdns_discovered": 22,
+        "bank_fqdns_corroborated_ge2_groups": 22,
+        "coverage_ratio": 1.0,
+        "evidenced_assets_corroboration_ratio": 0.7931,
+        "dual_apex_breakdown": {
+          "au.bank.in": 20,
+          "aubank.in": 2
+        },
+        "ownership_breakdown": {
+          "CONFIRMED_OWNED": 10,
+          "SHADOW_CANDIDATE": 12
+        },
+        "environment_breakdown": {
+          "prod": 21,
+          "unknown": 1
+        },
+        "migrated_to_aliases": 0,
+        "evidence_source_groups": {
+          "dns_records": 92,
+          "ct_logs": 57,
+          "ip_asn": 41,
+          "urlscan_render": 2,
+          "visual:phash": 2,
+          "vuln_db": 8,
+          "darkweb_cti": 13,
+          "cti_feed": 28,
+          "wayback_archive": 1
+        },
+        "vendors": {
+          "total": 26,
+          "tier3": 22,
+          "tier4": 4
+        },
+        "policy_compliance_proof": {
+          "total_audit_log_entries": 1656,
+          "active_operational_actions_allowed": 0,
+          "blocked_policy_attempts_logged": 3,
+          "zero_active_packets_proven": true
+        }
+      },
+      "freshness": {
+        "reference_timestamp": "2026-12-17T08:34:08Z",
+        "evidence_records_audited": 244,
+        "overall_p50_hours": 2.424,
+        "overall_p95_hours": 8246.569,
+        "capture_p50_hours": 2.423,
+        "capture_p95_hours": 8127.769,
+        "capture_sla_hours": 168.0,
+        "feed_p50_hours": 2478.9,
+        "feed_p95_hours": 8694.429,
+        "feed_sla_hours": 24.0,
+        "stale_evidence_count": 96,
+        "stale_evidence_sample": [
+          {
+            "evidence_id": "ev_19f5588e72d3483d93631b88",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2059.25,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_1d0ca1c18082f8c933d86189",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2059.26,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_8aca02ed6c618afbe9e6b85f",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2058.99,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_f5e2f7891447a570847ea75a",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2058.99,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_1defd32f04dce8b558c2e1a0",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2058.94,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_753ab8ac1bd4f1b6fd4820e7",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2058.95,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_d466b502b1fa60c833c93b65",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2058.75,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_34a9e8099c86c6cef86b03cc",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2058.76,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_e952cea8c1a9526729567203",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2045.97,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_d06c66e9765a3b71b2307061",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2045.97,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_73823ee8b72cf4048d0da608",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2045.97,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_7162905bb73cad95afccdc93",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2045.96,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_aa124c724bc9a15b41be1bb0",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2045.93,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_69078820b3d000c0d5c6e87c",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2045.9,
+            "sla_hours": 168.0
+          },
+          {
+            "evidence_id": "ev_9aea25b57381a95a608ce5b7",
+            "source_name": "certspotter",
+            "source_group": "ct_logs",
+            "age_hours": 2045.93,
+            "sla_hours": 168.0
+          }
+        ],
+        "by_source_group": {
+          "ct_logs": {
+            "count": 57,
+            "p50_hours": 2140.323,
+            "p95_hours": 8312.569
+          },
+          "cti_feed": {
+            "count": 28,
+            "p50_hours": 4253.308,
+            "p95_hours": 9028.725
+          },
+          "darkweb_cti": {
+            "count": 13,
+            "p50_hours": 1168.814,
+            "p95_hours": 30369.484
+          },
+          "dns_records": {
+            "count": 92,
+            "p50_hours": 2.044,
+            "p95_hours": 2.435
+          },
+          "ip_asn": {
+            "count": 41,
+            "p50_hours": 2.423,
+            "p95_hours": 2.424
+          },
+          "urlscan_render": {
+            "count": 2,
+            "p50_hours": 1330.995,
+            "p95_hours": 2014.043
+          },
+          "visual:phash": {
+            "count": 2,
+            "p50_hours": 1330.995,
+            "p95_hours": 2014.043
+          },
+          "vuln_db": {
+            "count": 8,
+            "p50_hours": 1.726,
+            "p95_hours": 1.728
+          },
+          "wayback_archive": {
+            "count": 1,
+            "p50_hours": 0.043,
+            "p95_hours": 0.043
+          }
+        }
+      },
+      "grounding": {
+        "scan_id": "au-live-02",
+        "total_citations_checked": 237,
+        "valid_citations": 237,
+        "citation_grounding_rate": 1.0,
+        "llm_json_outputs_checked": 59,
+        "llm_json_schema_valid": 59,
+        "fabricated_cves_detected": [],
+        "violation_count": 0,
+        "violations": [],
+        "table_summary": {
+          "technologies": {
+            "rows": 23,
+            "citations": 30,
+            "valid_citations": 30
+          },
+          "vulnerabilities": {
+            "rows": 8,
+            "citations": 16,
+            "valid_citations": 16
+          },
+          "misconfigurations": {
+            "rows": 15,
+            "citations": 15,
+            "valid_citations": 15
+          },
+          "vendors": {
+            "rows": 26,
+            "citations": 27,
+            "valid_citations": 27
+          },
+          "script_inventory": {
+            "rows": 0,
+            "citations": 0,
+            "valid_citations": 0
+          },
+          "graph_edges": {
+            "rows": 12,
+            "citations": 19,
+            "valid_citations": 19
+          },
+          "ioc_enrichments": {
+            "rows": 5,
+            "citations": 5,
+            "valid_citations": 5
+          },
+          "darkweb_mentions": {
+            "rows": 26,
+            "citations": 27,
+            "valid_citations": 27
+          },
+          "infostealer_telemetry": {
+            "rows": 7,
+            "citations": 7,
+            "valid_citations": 7
+          },
+          "drift_events": {
+            "rows": 20,
+            "citations": 29,
+            "valid_citations": 29
+          },
+          "prioritized_findings": {
+            "rows": 33,
+            "citations": 49,
+            "valid_citations": 49
+          },
+          "owner_questions": {
+            "rows": 13,
+            "citations": 13,
+            "valid_citations": 13
+          }
+        },
+        "passed_100pct_grounding": true
+      },
+      "performance": {
+        "wall_clock_sec": 1.703,
+        "peak_ram_mb": 1326.44,
+        "profiler_backend": "psutil",
+        "sqlite_size_mb": 1.098,
+        "live_llm_throughput": {
+          "endpoint": "http://127.0.0.1:8080",
+          "latency_sec": 1.682,
+          "completion_tokens": 25,
+          "tokens_per_sec": 14.86
+        }
+      },
+      "scorecard": {
+        "zero_active_packets": {
+          "value": true,
+          "pass": true
+        },
+        "coverage_ratio": {
+          "value": 1.0,
+          "pass": true
+        },
+        "capture_freshness_p50_hrs": {
+          "value": 2.423,
+          "pass": true
+        },
+        "feed_freshness_p50_hrs": {
+          "value": 2478.9,
+          "pass": false
+        },
+        "citation_grounding_rate": {
+          "value": 1.0,
+          "pass": true
+        },
+        "peak_ram_mb": {
+          "value": 1326.44,
+          "pass": true
+        }
+      },
+      "ai_status": {
+        "mode": "live",
+        "ner": "securebert2-ner-onnx",
+        "biencoder": "securebert2-biencoder-onnx",
+        "llm": "llama-server",
+        "is_mock": false,
+        "degraded_components": []
+      },
+      "executed_at": "2026-12-17T14:54:15Z"
+    },
+    "usability_trial": {
+      "eval_run_id": "eval_f9510fce2e030c",
+      "eval_mode": "usability_trial",
+      "trial_source": "structured_rubric_simulation",
+      "scenario_count": 6,
+      "mttt_raw_sec": 405.0,
+      "mttt_mirage_sec": 115.0,
+      "mttt_reduction_pct": 71.6,
+      "sus_score": 84.17,
+      "targets_met": {
+        "mttt_reduction_pct": true,
+        "sus_score": true
+      },
+      "scenarios": [
+        {
+          "scenario": "S1: Triage distro-backported OpenSSL CVE false alarm",
+          "raw_table_sec": 420.0,
+          "mirage_sec": 110.0
+        },
+        {
+          "scenario": "S2: Trace NetBanking chokepoint vendor blast radius",
+          "raw_table_sec": 540.0,
+          "mirage_sec": 135.0
+        },
+        {
+          "scenario": "S3: Filter 'AU' Australia dark-web noise collisions",
+          "raw_table_sec": 360.0,
+          "mirage_sec": 75.0
+        },
+        {
+          "scenario": "S4: Verify PCI DSS 6.4.3 missing SRI on checkout script",
+          "raw_table_sec": 310.0,
+          "mirage_sec": 95.0
+        },
+        {
+          "scenario": "S5: Draft CERT-In 6-hour evidence-cited SOC brief",
+          "raw_table_sec": 600.0,
+          "mirage_sec": 160.0
+        },
+        {
+          "scenario": "S6: Resolve unverified ransomware claim via Owner Question",
+          "raw_table_sec": 390.0,
+          "mirage_sec": 120.0
+        }
+      ],
+      "executed_at": "2026-12-17T14:54:15Z"
+    }
+  },
+  "bundle_sha256": "a9aa836737252dcba3cc33938f693ff0f413ed91d62a36aa14bb829ec0d8281b"
+}

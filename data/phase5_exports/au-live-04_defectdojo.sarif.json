@@ -1,0 +1,859 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Mirage EASM",
+          "version": "1.0.0",
+          "informationUri": "https://mirage.local/phase5",
+          "rules": [
+            {
+              "id": "MIRAGE-DARKWEB_THREAT-ACT",
+              "name": "Mirage darkweb_threat (Act)",
+              "shortDescription": {
+                "text": "Mirage deterministic darkweb_threat finding classified SSVC Act"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "darkweb_threat"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-VENDOR_RISK-ACT",
+              "name": "Mirage vendor_risk (Act)",
+              "shortDescription": {
+                "text": "Mirage deterministic vendor_risk finding classified SSVC Act"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "vendor_risk"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-VENDOR_RISK-ATTEND",
+              "name": "Mirage vendor_risk (Attend)",
+              "shortDescription": {
+                "text": "Mirage deterministic vendor_risk finding classified SSVC Attend"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "vendor_risk"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+              "name": "Mirage darkweb_threat (Track*)",
+              "shortDescription": {
+                "text": "Mirage deterministic darkweb_threat finding classified SSVC Track*"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "darkweb_threat"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-ACT",
+          "level": "error",
+          "message": {
+            "text": "[CORROBORATED_SIGNAL] phishing_kit targeting zoho.in (Kudelski) \u2014 Source=otx_pulse, claim_status=CORROBORATED_SIGNAL, p_belief=0.97. The snippet describes a social engineering campaign where threat actors impersonate IT support staff via Microsoft Teams, using vishing techniques to manipulate employees into installing remote-access software. This aligns with phishing_kit behavior, specifically brand impersonation and remote access exploitation. The target organization (AU Small Finance Bank) is relevant as it involves corporate networks and IT support staff. Evidence_id ev_729afc0ed5ce2557225cc900 is cited and directly supports this analysis."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_9bd3b680d565ed38"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_9bd3b680d565ed38",
+            "source_finding_id": "dw_f287d512e039f0afc55c",
+            "composite_score": 77.22,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.75,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.8,
+              "p_belief": 0.9722,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_729afc0ed5ce2557225cc900",
+              "ev_45ea9c4b8f898003eafafbfe"
+            ],
+            "remediation_steps": [
+              "Correlate CORROBORATED_SIGNAL claim (Kudelski) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with zoho.in at proxy/DNS/WAF and audit privileged accounts.",
+              "No internal compromise is confirmed; no escalation to CERT-In required."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-ACT",
+          "level": "error",
+          "message": {
+            "text": "[CORROBORATED_SIGNAL] ransomware_claim targeting zoho.in (Unknown APT Group(s) / Threat Actor (s)) \u2014 Source=otx_pulse, claim_status=CORROBORATED_SIGNAL, p_belief=0.98. The darkweb snippet mentions Zoho.in as a Phase-3 vendor of AU Small Finance Bank, and the threat network infrastructure includes TELUS Communications (Network & Mobile infrastructure), which is a vendor-related entity. The targets listed include vendor infrastructure, indicating a potential breach within the vendor ecosystem. The evidence_id ev_b110f523a9da5a307527c764 is tied to this context."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_d90a9600bf3eb31d"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_d90a9600bf3eb31d",
+            "source_finding_id": "dw_c73d19571cc218fd7245",
+            "composite_score": 77.12,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.7,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.85,
+              "p_belief": 0.9771,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_b110f523a9da5a307527c764",
+              "ev_45ea9c4b8f898003eafafbfe"
+            ],
+            "remediation_steps": [
+              "Correlate CORROBORATED_SIGNAL claim (Unknown APT Group(s) / Threat Actor(s)) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with zoho.in at proxy/DNS/WAF and audit privileged accounts.",
+              "Given the threat context involving vendor infrastructure, assess potential lateral movement or compromise via vendor ecosystem links using evidence_id ev_b110f523a9da5a307527c764."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Upstream vendor threat exposure: trendmicro.com (Tier 3 cdn_waf) \u2014 Anchored to aubank.in via mx_record; CTI IOC score=0.92, infostealer_users=0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_35e2755d641b12a3"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_35e2755d641b12a3",
+            "source_finding_id": "v_75d41a5e20c9900ed3c6",
+            "composite_score": 70.66,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.6,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.7,
+              "p_belief": 0.9526,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_2fcb0a9c137c5e3bd2cf689c",
+              "ev_3ae9b638e607fae985021102"
+            ],
+            "remediation_steps": [
+              "Notify trendmicro.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around trendmicro.com integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Upstream vendor threat exposure: domaincontrol.com (Tier 3 cdn_waf) \u2014 Anchored to aubank.in via dns_cname; CTI IOC score=0.92, infostealer_users=7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_43f76fa4f523cec0"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_43f76fa4f523cec0",
+            "source_finding_id": "v_81f5a4285379ef7a6153",
+            "composite_score": 70.66,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.6,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.7,
+              "p_belief": 0.9526,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_6f710b53237dcc8988d7f488",
+              "ev_44bde79d811f07e507a6d3f7",
+              "ev_63f5262931ab203fe7697e62"
+            ],
+            "remediation_steps": [
+              "Notify domaincontrol.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around domaincontrol.com integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Upstream vendor threat exposure: amazonses.com (Tier 3 email) \u2014 Anchored to aubank.in via spf_include; CTI IOC score=0.92, infostealer_users=0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_92a65bcad2d6361c"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_92a65bcad2d6361c",
+            "source_finding_id": "v_9684f1086d4e8cc50197",
+            "composite_score": 70.66,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.6,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.7,
+              "p_belief": 0.9526,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_6b250bad248f66becf0676f6",
+              "ev_836349768bd32125dcaa07b5"
+            ],
+            "remediation_steps": [
+              "Notify amazonses.com security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around amazonses.com integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Upstream vendor threat exposure: zoho.in (Tier 3 crm_chat) \u2014 Anchored to aubank.in via spf_include; CTI IOC score=0.92, infostealer_users=0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_fbf79705716c0570"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_fbf79705716c0570",
+            "source_finding_id": "v_ac8a9e9809bfb6179b96",
+            "composite_score": 70.66,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.6,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.7,
+              "p_belief": 0.9526,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_6b250bad248f66becf0676f6",
+              "ev_45ea9c4b8f898003eafafbfe"
+            ],
+            "remediation_steps": [
+              "Notify zoho.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around zoho.in integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ACT",
+          "level": "error",
+          "message": {
+            "text": "Upstream vendor threat exposure: transmail.net.in (Tier 3 email) \u2014 Anchored to aubank.in via spf_include; CTI IOC score=0.79, infostealer_users=0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_aaa0ec1c32a0f90c"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_aaa0ec1c32a0f90c",
+            "source_finding_id": "v_0dc5490f4489ce398ef0",
+            "composite_score": 68.8,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.6,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.79,
+              "cvss": 0.7,
+              "p_belief": 0.9526,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_6b250bad248f66becf0676f6",
+              "ev_1f63aeb9d5303c5f192c5f73"
+            ],
+            "remediation_steps": [
+              "Notify transmail.net.in security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around transmail.net.in integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-VENDOR_RISK-ATTEND",
+          "level": "warning",
+          "message": {
+            "text": "Upstream vendor threat exposure: exclaimer.net (Tier 3 email) \u2014 Anchored to aubank.in via spf_include; CTI IOC score=0.00, infostealer_users=13"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_29ba888b292ebdbe"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_29ba888b292ebdbe",
+            "source_finding_id": "v_cb0656231dc5eba5e2e5",
+            "composite_score": 55.84,
+            "ssvc_decision": "Attend",
+            "sla": "7-14 days",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.35,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.55,
+              "cvss": 0.45,
+              "p_belief": 0.9526,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_6b250bad248f66becf0676f6",
+              "ev_83f73e417c461829266150de"
+            ],
+            "remediation_steps": [
+              "Notify exclaimer.net security contact under RBI IT Outsourcing SLA and request IOC/patch attestation.",
+              "Verify compensating controls (SPF/DMARC scoping, CSP/SRI pinning, egress allowlisting) around exclaimer.net integration.",
+              "Test failover or graceful degradation path for dependent banking journeys."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] ransomware_claim targeting aubank.in (alphv) \u2014 Source=ransomware_live, claim_status=UNVERIFIED_CLAIM, p_belief=0.83. The snippet mentions a victim named 'ambitco - finvestambitco Private Banking' with a website 'ambit.co' and references data involving 'aubank.in', which matches the target AU Small Finance Bank. The claim includes a threat of public exposure of client data and references a ransomware group 'alphv', indicating a ransomware claim targeting the bank's operations and clients."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_8aebfc179d5cc45d"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_8aebfc179d5cc45d",
+            "source_finding_id": "dw_1c4530e06d2741de7643",
+            "composite_score": 65.14,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.7,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.85,
+              "p_belief": 0.8253,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_0f24f20a7e8c4d2a0ed30ed9"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (alphv) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "Block confirmed malicious IOCs associated with aubank.in at proxy/DNS/WAF and audit privileged accounts.",
+              "No internal compromise is corroborated; no immediate CERT-In incident reporting required."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] brand_mention targeting AU Small Finance Bank (Scarlettgroup) \u2014 Source=ransomware_live, claim_status=UNVERIFIED_CLAIM, p_belief=0.61. The untrusted snippet mentions 'au.bank.in' as a victim and associates it with 'AU Small Finance Bank', which is an Indian financial institution. The presence of 'au.bank.in' in the context of a victim and a threat group (Scarlettgroup) suggests potential brand impersonation or misuse of the bank's domain or identity. However, no direct evidence of a ransomware claim, phishing kit, credential stealer, or vendor breach is provided. The domain 'au.bank.in' is not a valid or known domain for AU Small Finance Bank, indicating a possible spoofing or impersonation attempt."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_32421b0b94e94661"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_32421b0b94e94661",
+            "source_finding_id": "dw_283e70d75640693bf92c",
+            "composite_score": 42.9,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.6,
+              "p_belief": 0.6113,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_73f5ad85d58ac7983911e74e"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (Scarlettgroup) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "No action required for IOCs as no confirmed malicious activity is supported by evidence.",
+              "Verify domain 'au.bank.in' usage and intent through internal records and threat intelligence\u2014no evidence of active compromise."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-DARKWEB_THREAT-TRACKSTAR",
+          "level": "note",
+          "message": {
+            "text": "[UNVERIFIED_CLAIM] brand_mention targeting au.bank.in (Scarlettgroup) \u2014 Source=ransomware_live, claim_status=UNVERIFIED_CLAIM, p_belief=0.61. The untrusted snippet mentions 'au.bank.in' as a victim and associates it with 'Scarlettgroup', while stating that AU Small Finance Bank is an Indian financial institution offering digital banking services. This suggests a potential brand impersonation attempt, where the domain 'au.bank.in' is being used to mimic or confuse the target bank. The domain 'au.bank.in' is not a valid or known domain for AU Small Finance Bank, indicating a spoofing or impersonation effort. The evidence directly references the target organization in the context of a threat actor's activity."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://aubank.in"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "aubank.in",
+                  "kind": "asset",
+                  "fullyQualifiedName": "passive_readonly/aubank.in"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_a92a3ecc924ff42b"
+          },
+          "properties": {
+            "scan_id": "au-live-04",
+            "finding_id": "pf_a92a3ecc924ff42b",
+            "source_finding_id": "dw_2f9ef52ee04ce47b9844",
+            "composite_score": 42.9,
+            "ssvc_decision": "Track*",
+            "sla": "30 days",
+            "status": "owner_review",
+            "score_breakdown": {
+              "exploit": 0.5,
+              "impact": 0.595,
+              "exposure": 1.0,
+              "threat": 0.92,
+              "cvss": 0.6,
+              "p_belief": 0.6113,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 0.7,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "UNVERIFIED_CLAIM"
+              }
+            },
+            "evidence_ids": [
+              "ev_4326752b009321e93781f702"
+            ],
+            "remediation_steps": [
+              "Correlate UNVERIFIED_CLAIM claim (Scarlettgroup) against internal SIEM, VPN/IdP auth logs, and EDR\u2014do NOT assume breach without internal confirmation.",
+              "No action required to block IOCs as no confirmed malicious activity is established.",
+              "Maintain current security posture and monitor for further indicators of compromise."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

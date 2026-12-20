@@ -1,0 +1,429 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Mirage EASM",
+          "version": "1.0.0",
+          "informationUri": "https://mirage.local/phase5",
+          "rules": [
+            {
+              "id": "MIRAGE-SCRIPT_DRIFT-ACT",
+              "name": "Mirage script_drift (Act)",
+              "shortDescription": {
+                "text": "Mirage deterministic script_drift finding classified SSVC Act"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "script_drift"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-CVE-ACT",
+              "name": "Mirage cve (Act)",
+              "shortDescription": {
+                "text": "Mirage deterministic cve finding classified SSVC Act"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "cve"
+                ]
+              }
+            },
+            {
+              "id": "MIRAGE-MISCONFIGURATION-ATTEND",
+              "name": "Mirage misconfiguration (Attend)",
+              "shortDescription": {
+                "text": "Mirage deterministic misconfiguration finding classified SSVC Attend"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "mirage",
+                  "ssvc",
+                  "misconfiguration"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "MIRAGE-SCRIPT_DRIFT-ACT",
+          "level": "error",
+          "message": {
+            "text": "Third-party script risk (ESCALATE) on 127.0.0.1:8080: https://paywidget.sandbox.local/v1/checkout.js \u2014 SRI=MISSING, CSP=MISSING, hash_changed=True, behavior=form_access_suspected"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://127.0.0.1:8080"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "127.0.0.1:8080",
+                  "kind": "asset",
+                  "fullyQualifiedName": "sandbox_operational/127.0.0.1:8080"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_69ee3695d434cac2"
+          },
+          "properties": {
+            "scan_id": "mock-demo-before",
+            "finding_id": "pf_69ee3695d434cac2",
+            "source_finding_id": "scr_mock-demo-before_paywidget",
+            "composite_score": 78.26,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.85,
+              "impact": 0.85,
+              "exposure": 1.0,
+              "threat": 0.75,
+              "cvss": 0.88,
+              "p_belief": 0.9,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [
+                  "Payments_UPI"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_67e252f1daf6f3f0f06aa18b"
+            ],
+            "remediation_steps": [
+              "Verify business justification and vendor authorization for https://paywidget.sandbox.local/v1/checkout.js (PCI DSS v4.0.1 Req 6.4.3).",
+              "Pin exact Subresource Integrity (SRI) hash and restrict script execution via strict CSP header.",
+              "Enable automated header/script hash drift alerts (PCI DSS v4.0.1 Req 11.6.1) and investigate unexpected hash changes."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-CVE-ACT",
+          "level": "error",
+          "message": {
+            "text": "CVE-2020-11022 on jQuery (3.4.1) @ 127.0.0.1:8080 \u2014 Verdict=CONFIRMED_AFFECTED, CVSS=8.2, EPSS=0.720, KEV=True, backport=unfixed, p_belief=0.94"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://127.0.0.1:8080"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "127.0.0.1:8080",
+                  "kind": "asset",
+                  "fullyQualifiedName": "sandbox_operational/127.0.0.1:8080"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_1b51e59a1f753e7b"
+          },
+          "properties": {
+            "scan_id": "mock-demo-before",
+            "finding_id": "pf_1b51e59a1f753e7b",
+            "source_finding_id": "vuln_mock-demo-before_cve_2020_11022",
+            "composite_score": 77.36,
+            "ssvc_decision": "Act",
+            "sla": "24-72 hrs",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 1.0,
+              "impact": 1.0,
+              "exposure": 1.0,
+              "threat": 0.0,
+              "cvss": 0.82,
+              "p_belief": 0.94,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": true,
+                "epss": 0.72,
+                "has_public_poc": true,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.68,
+                "affected_journeys": [
+                  "Payments_UPI"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_e4d1921cd22f5dbe25bdc8e3",
+              "ev_13fb27b89120c0882ead663f"
+            ],
+            "remediation_steps": [
+              "Upgrade jQuery on 127.0.0.1:8080 from 3.4.1 to >= 3.7.1 (fixes CVE-2020-11022 DOM XSS / prototype pollution).",
+              "Audit custom jQuery.htmlPrefilter / $.extend callers for untrusted HTML input using evidence ev_e4d1921cd22f5dbe25bdc8e3.",
+              "Enforce a strict Content-Security-Policy (script-src 'self') and WAF XSS virtual patch until deployment completes."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-ATTEND",
+          "level": "warning",
+          "message": {
+            "text": "[exposed_doc] exposed-legacy-debug-endpoint @ 127.0.0.1:8080 \u2014 Unauthenticated /api/legacy/debug endpoint exposed on payment host."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://127.0.0.1:8080"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "127.0.0.1:8080",
+                  "kind": "asset",
+                  "fullyQualifiedName": "sandbox_operational/127.0.0.1:8080"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_39f96ada8d25e844"
+          },
+          "properties": {
+            "scan_id": "mock-demo-before",
+            "finding_id": "pf_39f96ada8d25e844",
+            "source_finding_id": "mis_mock-demo-before_debug",
+            "composite_score": 63.14,
+            "ssvc_decision": "Attend",
+            "sla": "7-14 days",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.65,
+              "impact": 0.85,
+              "exposure": 1.0,
+              "threat": 0.0,
+              "cvss": 0.95,
+              "p_belief": 0.88,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [
+                  "Payments_UPI"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_af3678d62f62f49521718397"
+            ],
+            "remediation_steps": [
+              "Immediately revoke or rotate any secret or token referenced by the exposed-legacy-debug-endpoint on 127.0.0.1:8080.",
+              "Block external access to the /api/legacy/debug endpoint via WAF or reverse proxy.",
+              "Review access logs for unauthorized usage during the exposure window."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-ATTEND",
+          "level": "warning",
+          "message": {
+            "text": "[http_header] missing-hsts @ 127.0.0.1:8080 \u2014 Strict-Transport-Security header not set."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://127.0.0.1:8080"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "127.0.0.1:8080",
+                  "kind": "asset",
+                  "fullyQualifiedName": "sandbox_operational/127.0.0.1:8080"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_b460be5dca0683aa"
+          },
+          "properties": {
+            "scan_id": "mock-demo-before",
+            "finding_id": "pf_b460be5dca0683aa",
+            "source_finding_id": "mis_mock-demo-before_hsts",
+            "composite_score": 53.2,
+            "ssvc_decision": "Attend",
+            "sla": "7-14 days",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.45,
+              "impact": 0.85,
+              "exposure": 1.0,
+              "threat": 0.0,
+              "cvss": 0.53,
+              "p_belief": 0.88,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [
+                  "Payments_UPI"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_13fb27b89120c0882ead663f"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `missing-hsts` at edge proxy / WAF / Nginx for 127.0.0.1:8080.",
+              "Deploy in Report-Only mode briefly (for CSP) on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        },
+        {
+          "ruleId": "MIRAGE-MISCONFIGURATION-ATTEND",
+          "level": "warning",
+          "message": {
+            "text": "[http_header] missing-content-security-policy @ 127.0.0.1:8080 \u2014 Payment portal lacks Content-Security-Policy header."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "asset://127.0.0.1:8080"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "127.0.0.1:8080",
+                  "kind": "asset",
+                  "fullyQualifiedName": "sandbox_operational/127.0.0.1:8080"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "mirageFindingId": "pf_f2c0249d6d847833"
+          },
+          "properties": {
+            "scan_id": "mock-demo-before",
+            "finding_id": "pf_f2c0249d6d847833",
+            "source_finding_id": "mis_mock-demo-before_csp",
+            "composite_score": 53.2,
+            "ssvc_decision": "Attend",
+            "sla": "7-14 days",
+            "status": "open",
+            "score_breakdown": {
+              "exploit": 0.3,
+              "impact": 0.85,
+              "exposure": 1.0,
+              "threat": 0.0,
+              "cvss": 0.78,
+              "p_belief": 0.88,
+              "weights": {
+                "exploit": 0.25,
+                "impact": 0.25,
+                "exposure": 0.2,
+                "threat": 0.15,
+                "cvss": 0.15
+              },
+              "details": {
+                "kev": false,
+                "epss": 0.0,
+                "has_public_poc": false,
+                "journey_criticality": 1.0,
+                "chokepoint_leverage": 0.0,
+                "affected_journeys": [
+                  "Payments_UPI"
+                ],
+                "environment": "prod",
+                "compensating_controls": [],
+                "conflict_state": "NONE"
+              }
+            },
+            "evidence_ids": [
+              "ev_13fb27b89120c0882ead663f"
+            ],
+            "remediation_steps": [
+              "Add hardened security header policy for `missing-content-security-policy` at edge proxy / WAF / Nginx for 127.0.0.1:8080.",
+              "Deploy in Report-Only mode briefly on staging/sandbox to verify no legitimate payment/login script is blocked, then enforce.",
+              "Lock header config in IaC (Terraform/Helm) to prevent drift across deployments."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
